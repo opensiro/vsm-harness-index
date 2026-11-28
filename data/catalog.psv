@@ -1367,3 +1367,4 @@ catalog_position|harness_id|project_name|repository|repository_created_at|source
 1366|win7harness|WIN7Harness|https://github.com/MC5lan/WIN7Harness|2026-11-20T10:22:02Z|index-addition|db83942a00204c129a9eaa585cfc1de1a66e8b31|2026-11-28
 1367|carumine-localharness|LocalHarness|https://github.com/carumine/localharness|2026-11-28T08:47:01Z|index-addition|dae93ff8433035df58598b1a793aa4be2fdf72e0|2026-11-28
 1368|barb|Barb|https://github.com/tdotlab/barb|2026-11-21T16:43:42Z|index-addition|1c911d0a549c99135a67a5a584df556442d47548|2026-11-28
+1369|hrn-lunateque|hrn (lunateque)|https://github.com/lunateque/hrn|2026-11-27T13:47:33Z|index-addition|1b2044d009641dd08b9bf320fa4ee5ad6080c0ad|2026-11-28
