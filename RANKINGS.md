@@ -615,6 +615,7 @@ Harness names link to canonical Index assessments; **source** links open the ups
 | 6 | <a id="vieforge"></a>[VieForge](assessments/vi/vieforge.md) ([source](https://github.com/vieforge/vieforge)) | 2026-Q4 | 1/6 | 0/5 | 1 | 0 | 0 | `A C — — — —` |
 | 6 | <a id="tern-sanyam-wadhwa"></a>[Tern (Sanyam Wadhwa)](assessments/te/tern-sanyam-wadhwa.md) ([source](https://github.com/SanyamWadhwa07/tern)) | 2026-Q4 | 1/6 | 0/5 | 1 | 0 | 0 | `A — — C — —` |
 | 6 | <a id="xarencode"></a>[XarenCode](assessments/xa/xarencode.md) ([source](https://github.com/adamelhadrii/xarencode)) | 2026-Q4 | 1/6 | 0/5 | 0 | 0 | 0 | `A — — — — —` |
+| 6 | <a id="kvalah"></a>[kvalah](assessments/kv/kvalah.md) ([source](https://github.com/AranAragan/kvalah)) | 2026-Q4 | 1/6 | 0/5 | 0 | 1 | 0 | `A — — — P —` |
 | 6 | <a id="pipkin"></a>[Pipkin](assessments/pi/pipkin.md) ([source](https://github.com/garywu000/pipkin)) | 2026-Q4 | 1/6 | 0/5 | 1 | 1 | 0 | `A C P — — —` |
 | 6 | <a id="provable-harness"></a>[provable-harness](assessments/pr/provable-harness.md) ([source](https://github.com/0x471/provable-harness)) | 2026-Q4 | 1/6 | 0/5 | 1 | 0 | 0 | `A — — C — —` |
 | 6 | <a id="barb"></a>[Barb](assessments/ba/barb.md) ([source](https://github.com/tdotlab/barb)) | 2026-Q4 | 1/6 | 0/5 | 0 | 0 | 0 | `A — — — — —` |
