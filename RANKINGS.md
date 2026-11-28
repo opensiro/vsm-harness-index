@@ -611,6 +611,7 @@ Harness names link to canonical Index assessments; **source** links open the ups
 | 6 | <a id="carumine-localharness"></a>[LocalHarness](assessments/ca/carumine-localharness.md) ([source](https://github.com/carumine/localharness)) | 2026-Q4 | 1/6 | 0/5 | 0 | 1 | 0 | `A — P — — —` |
 | 6 | <a id="minimal-code"></a>[Minimal Code](assessments/mi/minimal-code.md) ([source](https://github.com/Undertaker-afk/minimal-code)) | 2026-Q4 | 1/6 | 0/5 | 0 | 0 | 0 | `A — — — — —` |
 | 6 | <a id="ple-harness"></a>[PLE Harness](assessments/pl/ple-harness.md) ([source](https://github.com/afei8732-hub/ple-harness)) | 2026-Q4 | 1/6 | 0/5 | 1 | 0 | 0 | `A — — C — —` |
+| 6 | <a id="clam"></a>[clam](assessments/cl/clam.md) ([source](https://github.com/dh1011/clam)) | 2026-Q4 | 1/6 | 0/5 | 0 | 0 | 0 | `A — — — — —` |
 | 6 | <a id="ai-agent-harness"></a>[AI Agent Harness](assessments/ai/ai-agent-harness.md) ([source](https://github.com/RameshKatla/ai-agent-harness)) | 2026-Q4 | 1/6 | 0/5 | 0 | 0 | 0 | `A — — — — —` |
 | 6 | <a id="vieforge"></a>[VieForge](assessments/vi/vieforge.md) ([source](https://github.com/vieforge/vieforge)) | 2026-Q4 | 1/6 | 0/5 | 1 | 0 | 0 | `A C — — — —` |
 | 6 | <a id="tern-sanyam-wadhwa"></a>[Tern (Sanyam Wadhwa)](assessments/te/tern-sanyam-wadhwa.md) ([source](https://github.com/SanyamWadhwa07/tern)) | 2026-Q4 | 1/6 | 0/5 | 1 | 0 | 0 | `A — — C — —` |
