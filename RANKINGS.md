@@ -321,6 +321,7 @@ Harness names link to canonical Index assessments; **source** links open the ups
 | 5 | <a id="h"></a>[H](assessments/h/h.md) ([source](https://github.com/parlant/harness)) | 2026-Q4 | 2/6 | 1/5 | 1 | 1 | 0 | `A A P C — —` |
 | 5 | <a id="dmoka-mini-harness"></a>[mini-harness](assessments/dm/dmoka-mini-harness.md) ([source](https://github.com/dmoka/mini-harness)) | 2026-Q4 | 2/6 | 1/5 | 0 | 0 | 0 | `A A — — — —` |
 | 5 | <a id="jucode-cli"></a>[JuCode CLI](assessments/ju/jucode-cli.md) ([source](https://github.com/luo-ca/JuCode-CLI-OSS)) | 2026-Q4 | 2/6 | 1/5 | 0 | 1 | 0 | `A — A(P) — — —` |
+| 5 | <a id="win7harness"></a>[WIN7Harness](assessments/wi/win7harness.md) ([source](https://github.com/MC5lan/WIN7Harness)) | 2026-Q4 | 2/6 | 1/5 | 0 | 0 | 0 | `A A — — — —` |
 | 5 | <a id="serra"></a>[Serra](assessments/se/serra.md) ([source](https://github.com/isacssw/serra)) | 2026-Q4 | 2/6 | 1/5 | 1 | 3 | 0 | `A C P A P P` |
 | 5 | <a id="atlas-ade"></a>[Atlas ADE](assessments/at/atlas-ade.md) ([source](https://github.com/The-Anthropocene/ade)) | 2026-Q4 | 2/6 | 1/5 | 2 | 2 | 0 | `A C P A — C(P)` |
 | 5 | <a id="towa"></a>[towa](assessments/to/towa.md) ([source](https://github.com/gfx-labs/towa)) | 2026-Q4 | 2/6 | 1/5 | 0 | 0 | 0 | `A A — — — —` |
