@@ -1283,3 +1283,4 @@ catalog_position|harness_id|signature
 1365|jiaoag|Jiaoag couples durable leased coding sessions and operator cancellation with an opt-in signed feed that changes how future tool actions are supervised.
 1366|win7harness|WIN7Harness runs writable subagents in separate workspace copies, preserves overlapping changes as conflicts, and returns the merge report to the originating coding agent.
 1367|carumine-localharness|LocalHarness from carumine records host-verified coding effects and lets the operator switch a running conversation's model-and-permissions profile without losing its history.
+1368|barb|A single event-driven coding unit can suspend inference while subprocesses run and re-enter the same model transcript through correlated exit and timer events across native Rust and C implementations.
