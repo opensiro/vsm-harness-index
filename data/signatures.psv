@@ -1273,3 +1273,4 @@ catalog_position|harness_id|signature
 1355|wenninghan-omniharness|OmniHarness schedules model tasks by dependency and write scope, returns host-recorded tool evidence to a distinct review stage and can feed supported findings into bounded revision.
 1356|towa|towa's ACP agent owns the tool-feedback loop and lets a model order sibling agents that share a workspace. The dispatcher serializes executing child calls before returning their results.
 1357|vieforge|VieForge installs an agent workflow that adapts local batch execution from compact checkpoint feedback. Its optional shared GPU lock serializes heavy subprocesses across workspaces.
+1358|xarencode|XarenCode closes local coding turns through one session agent whose scoped terminal approvals and configurable development-server or VM tools constrain and extend that same operating unit.
