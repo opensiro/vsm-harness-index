@@ -1282,3 +1282,4 @@ catalog_position|harness_id|signature
 1364|minimal-code|Minimal Code keeps a single coding loop in charge of versioned workspace edits, with compact result feedback and overlap-aware scheduling for the model's tool calls.
 1365|jiaoag|Jiaoag couples durable leased coding sessions and operator cancellation with an opt-in signed feed that changes how future tool actions are supervised.
 1366|win7harness|WIN7Harness runs writable subagents in separate workspace copies, preserves overlapping changes as conflicts, and returns the merge report to the originating coding agent.
+1367|carumine-localharness|LocalHarness from carumine records host-verified coding effects and lets the operator switch a running conversation's model-and-permissions profile without losing its history.
