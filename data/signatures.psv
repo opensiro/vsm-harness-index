@@ -1280,3 +1280,4 @@ catalog_position|harness_id|signature
 1362|chiron|Chiron's session agent closes tool rounds with a conditionally mounted checklist, while its operator can restore selected MCP capacity and return the rebuilt tool registry to waiting prompts.
 1363|dcode|DCode lets the workspace agent choose read-only shared investigations or write-capable worktree delegation, then returns the isolated branch and diff to the originating tool loop.
 1364|minimal-code|Minimal Code keeps a single coding loop in charge of versioned workspace edits, with compact result feedback and overlap-aware scheduling for the model's tool calls.
+1365|jiaoag|Jiaoag couples durable leased coding sessions and operator cancellation with an opt-in signed feed that changes how future tool actions are supervised.
