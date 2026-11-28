@@ -1277,3 +1277,4 @@ catalog_position|harness_id|signature
 1359|ni-agent|Ni runs fresh read-only workspace investigations alongside its main agent, which can inspect all live worker commitments and stop or replace selected investigations within the active run.
 1360|tern-sanyam-wadhwa|Tern separates the model's completion claim from a caller-composed, protected workspace check whose rejection is returned to the same coding run.
 1361|forge-debarshi29|Forge pairs parallel read-only investigation and operator-controlled background commitments with checked goals and two durable adaptation paths through model-authored or operator-authored working memories.
+1362|chiron|Chiron's session agent closes tool rounds with a conditionally mounted checklist, while its operator can restore selected MCP capacity and return the rebuilt tool registry to waiting prompts.
