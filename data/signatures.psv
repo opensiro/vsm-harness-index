@@ -1275,3 +1275,4 @@ catalog_position|harness_id|signature
 1357|vieforge|VieForge installs an agent workflow that adapts local batch execution from compact checkpoint feedback. Its optional shared GPU lock serializes heavy subprocesses across workspaces.
 1358|xarencode|XarenCode closes local coding turns through one session agent whose scoped terminal approvals and configurable development-server or VM tools constrain and extend that same operating unit.
 1359|ni-agent|Ni runs fresh read-only workspace investigations alongside its main agent, which can inspect all live worker commitments and stop or replace selected investigations within the active run.
+1360|tern-sanyam-wadhwa|Tern separates the model's completion claim from a caller-composed, protected workspace check whose rejection is returned to the same coding run.
