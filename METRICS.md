@@ -6,11 +6,11 @@ Deterministic numerical snapshot generated from canonical Index artifacts. Do no
 
 | Metric | Value | Definition |
 | --- | ---: | --- |
-| Included standalone assessments | 1268 | Canonical assessments with `status: included`; this is the public corpus-size milestone counter. |
-| Canonical assessment records | 1365 | Included plus canonical `excluded-no-agentic-vsm` assessment records. |
+| Included standalone assessments | 1269 | Canonical assessments with `status: included`; this is the public corpus-size milestone counter. |
+| Canonical assessment records | 1366 | Included plus canonical `excluded-no-agentic-vsm` assessment records. |
 | Canonical exclusions | 97 | Completed assessments with `status: excluded-no-agentic-vsm`. |
-| Proposed intake assessments | 10 | Assessment files still in `status: proposed`; not counted in the canonical corpus. |
-| Catalog entries | 1365 | Rows in `data/catalog.psv`; this is discovery/order/provenance infrastructure, not a second assessment database. |
+| Proposed intake assessments | 9 | Assessment files still in `status: proposed`; not counted in the canonical corpus. |
+| Catalog entries | 1366 | Rows in `data/catalog.psv`; this is discovery/order/provenance infrastructure, not a second assessment database. |
 | Catalog entries without an included assessment | 97 | `catalog entries - included assessments`; this includes canonical exclusions and is not automatically equivalent to pending work. |
 | Reassessment events | 90 | Recorded events in `data/reassessment-history.psv`. |
 | Full-A assessments | 2 | Included assessments whose base state is autonomous across S1, S2, S3, S3*, S4 and S5. `A(P)` counts as autonomous coverage. |
@@ -25,10 +25,10 @@ Milestones count included completed standalone assessments only. They are corpus
 
 | Target | Status | Progress |
 | ---: | --- | ---: |
-| 100 | Achieved | Achieved (current corpus: 1268) |
-| 250 | Achieved | Achieved (current corpus: 1268) |
-| 500 | Achieved | Achieved (current corpus: 1268) |
-| 1000 | Achieved | Achieved (current corpus: 1268) |
+| 100 | Achieved | Achieved (current corpus: 1269) |
+| 250 | Achieved | Achieved (current corpus: 1269) |
+| 500 | Achieved | Achieved (current corpus: 1269) |
+| 1000 | Achieved | Achieved (current corpus: 1269) |
 
 ## Machine-readable view
 
