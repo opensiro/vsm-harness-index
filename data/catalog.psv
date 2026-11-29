@@ -1377,3 +1377,4 @@ catalog_position|harness_id|project_name|repository|repository_created_at|source
 1376|miyu|Miyu|https://github.com/miyu-agent/miyu|2026-04-24T12:07:08Z|index-addition|2e179f368faf15898acf7ae29bc8e356aa6b988c|2026-11-29
 1377|orb|Orb|https://github.com/OrdalieTech/orb|2026-07-21T08:37:34Z|github-repository-search|446b18253d64b10423d7dd66057eacc622d94fe5|2026-11-29
 1378|don-t-be-michael|Don't Be Michael|https://github.com/agentvivekkumar/dontbemichael|2026-09-15T03:39:15Z|index-addition|386ca65d09f00b1b89fdcaf94e05ee29dbec70f9|2026-11-29
+1379|vibeframe|VibeFrame|https://github.com/vericontext/vibeframe|2026-02-01T06:58:09Z|index-addition|0eec94c3b44cf3290e28b963aa111ab699db3867|2026-11-29
