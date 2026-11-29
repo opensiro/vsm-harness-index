@@ -1376,3 +1376,4 @@ catalog_position|harness_id|project_name|repository|repository_created_at|source
 1375|eagent|eagent|https://github.com/ericflo/eagent|2026-09-07T01:18:43Z|github-repository-search|4d1f5dc8a10c097f608191b3bb8a1e639d3499c9|2026-11-29
 1376|miyu|Miyu|https://github.com/miyu-agent/miyu|2026-04-24T12:07:08Z|index-addition|2e179f368faf15898acf7ae29bc8e356aa6b988c|2026-11-29
 1377|orb|Orb|https://github.com/OrdalieTech/orb|2026-07-21T08:37:34Z|github-repository-search|446b18253d64b10423d7dd66057eacc622d94fe5|2026-11-29
+1378|don-t-be-michael|Don't Be Michael|https://github.com/agentvivekkumar/dontbemichael|2026-09-15T03:39:15Z|index-addition|386ca65d09f00b1b89fdcaf94e05ee29dbec70f9|2026-11-29
