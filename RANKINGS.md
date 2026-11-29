@@ -14,6 +14,7 @@ Harness names link to canonical Index assessments; **source** links open the ups
 | 2 | <a id="the-harness"></a>[the-harness](assessments/th/the-harness.md) ([source](https://github.com/EvolvingLMMs-Lab/the-harness)) | 2026-Q4 | 5/6 | 4/5 | 0 | 1 | 0 | `A A A(P) A A —` |
 | 2 | <a id="sapper-v2"></a>[sapper-v2](assessments/sa/sapper-v2.md) ([source](https://github.com/N1nEmAn/sapper-v2)) | 2026-Q4 | 5/6 | 4/5 | 0 | 0 | 0 | `A A A A A —` |
 | 2 | <a id="houston"></a>[Houston](assessments/ho/houston.md) ([source](https://github.com/theogmiguel/houston)) | 2026-Q3 | 5/6 | 4/5 | 0 | 3 | 0 | `A A A(P) A A(P) P` |
+| 2 | <a id="everpeace"></a>[Everpeace](assessments/ev/everpeace.md) ([source](https://github.com/VinceTree/Everpeace)) | 2026-Q3 | 5/6 | 4/5 | 0 | 3 | 0 | `A A A(P) A A(P) P` |
 | 2 | <a id="headcount"></a>[Headcount](assessments/he/headcount.md) ([source](https://github.com/cbrock84/headcount)) | 2026-Q3 | 5/6 | 4/5 | 1 | 0 | 0 | `A A A C A A` |
 | 2 | <a id="cluxmate"></a>[CluxMate](assessments/cl/cluxmate.md) ([source](https://github.com/r1c7/CluxMate)) | 2026-Q3 | 5/6 | 4/5 | 0 | 2 | 0 | `A A A(P) A A P` |
 | 2 | <a id="samizdat"></a>[Samizdat](assessments/sa/samizdat.md) ([source](https://github.com/samizdat-code/samizdat)) | 2026-Q3 | 5/6 | 4/5 | 1 | 1 | 0 | `A C A(P) A A A` |
