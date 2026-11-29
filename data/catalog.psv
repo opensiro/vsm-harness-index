@@ -1372,4 +1372,5 @@ catalog_position|harness_id|project_name|repository|repository_created_at|source
 1371|clam|clam|https://github.com/dh1011/clam|2026-11-26T20:46:23Z|index-addition|d19b91eee2654636eac407281c96799f0502263e|2026-11-28
 1372|yonty-bot|Yonty Bot|https://github.com/DwDestiny/yonty-bot|2026-11-21T17:57:06Z|index-addition|b9192a20487e5b94ec9c20a2d39d93f9945fd6e6|2026-11-28
 1373|janus|Janus|https://github.com/janus-sh/Janus|2025-03-09T18:45:54Z|index-addition|d986b349ea73e48a93cf7b905e48a678e2dc674e|2026-11-29
-1374|eagent|eagent|https://github.com/ericflo/eagent|2026-09-07T01:18:43Z|github-repository-search|4d1f5dc8a10c097f608191b3bb8a1e639d3499c9|2026-11-29
+1374|clio|CLIO|https://github.com/SyntheticAutonomicMind/CLIO|2026-01-18T16:28:55Z|index-addition|0ee4bc23bfb730daf2a609e7aaa09dcb9ea6fd88|2026-11-29
+1375|eagent|eagent|https://github.com/ericflo/eagent|2026-09-07T01:18:43Z|github-repository-search|4d1f5dc8a10c097f608191b3bb8a1e639d3499c9|2026-11-29
