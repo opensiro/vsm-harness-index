@@ -1061,6 +1061,7 @@ Harness names link to canonical Index assessments; **source** links open the ups
 | 6 | <a id="mumei-agent"></a>[Mumei Agent](assessments/mu/mumei-agent.md) ([source](https://github.com/mumei-lang/mumei-agent)) | 2026-Q1 | 1/6 | 0/5 | 1 | 0 | 1 | `A C — ? — —` |
 | 6 | <a id="sharpcoder"></a>[SharpCoder](assessments/sh/sharpcoder.md) ([source](https://github.com/robkaandorp/SharpCoder)) | 2026-Q1 | 1/6 | 0/5 | 0 | 0 | 0 | `A — — — — —` |
 | 6 | <a id="optio"></a>[Optio](assessments/op/optio.md) ([source](https://github.com/jonwiggins/optio)) | 2026-Q1 | 1/6 | 0/5 | 1 | 0 | 0 | `A C — — — —` |
+| 6 | <a id="sigit-code"></a>[siGit Code](assessments/si/sigit-code.md) ([source](https://github.com/getsigit/sigit)) | 2026-Q1 | 1/6 | 0/5 | 0 | 1 | 0 | `A — P — — —` |
 | 6 | <a id="autonomouscodingagent"></a>[AutonomousCodingAgent](assessments/au/autonomouscodingagent.md) ([source](https://github.com/robertnathe/AutonomousCodingAgent)) | 2026-Q1 | 1/6 | 0/5 | 0 | 0 | 0 | `A — — — — —` |
 | 6 | <a id="paddles"></a>[Paddles](assessments/pa/paddles.md) ([source](https://github.com/spoke-sh/paddles)) | 2026-Q1 | 1/6 | 0/5 | 0 | 0 | 0 | `A — — — — —` |
 | 6 | <a id="orloj"></a>[Orloj](assessments/or/orloj.md) ([source](https://github.com/OrlojHQ/orloj)) | 2026-Q1 | 1/6 | 0/5 | 0 | 2 | 2 | `A ? P ? — P` |

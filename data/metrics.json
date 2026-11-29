@@ -2,11 +2,11 @@
   "schema_version": 1,
   "snapshot_date": "2026-11-29",
   "corpus": {
-    "included_assessments": 1284,
-    "canonical_assessments": 1383,
+    "included_assessments": 1285,
+    "canonical_assessments": 1384,
     "excluded_assessments": 99,
-    "proposed_assessments": 10,
-    "catalog_entries": 1383,
+    "proposed_assessments": 9,
+    "catalog_entries": 1384,
     "catalog_entries_without_included_assessment": 99,
     "reassessment_events": 90,
     "full_a_assessments": 2
@@ -19,25 +19,25 @@
     {
       "target": 100,
       "status": "achieved",
-      "completed": 1284,
+      "completed": 1285,
       "progress_fraction": 1.0
     },
     {
       "target": 250,
       "status": "achieved",
-      "completed": 1284,
+      "completed": 1285,
       "progress_fraction": 1.0
     },
     {
       "target": 500,
       "status": "achieved",
-      "completed": 1284,
+      "completed": 1285,
       "progress_fraction": 1.0
     },
     {
       "target": 1000,
       "status": "achieved",
-      "completed": 1284,
+      "completed": 1285,
       "progress_fraction": 1.0
     }
   ]
