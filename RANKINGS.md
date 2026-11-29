@@ -228,6 +228,7 @@ Harness names link to canonical Index assessments; **source** links open the ups
 | 4 | <a id="cast"></a>[cast](assessments/ca/cast.md) ([source](https://github.com/aa-blinov/cast)) | 2026-Q3 | 3/6 | 2/5 | 1 | 1 | 0 | `A C P A A —` |
 | 4 | <a id="ada"></a>[Ada](assessments/ad/ada.md) ([source](https://github.com/black141312/ada)) | 2026-Q2 | 3/6 | 2/5 | 1 | 1 | 0 | `A C A(P) — A —` |
 | 4 | <a id="waveloom"></a>[Waveloom](assessments/wa/waveloom.md) ([source](https://github.com/Menfre01/waveloom)) | 2026-Q2 | 3/6 | 2/5 | 0 | 0 | 0 | `A A — A — —` |
+| 4 | <a id="abacus"></a>[Abacus](assessments/ab/abacus.md) ([source](https://github.com/empero-org/abacus)) | 2026-Q2 | 3/6 | 2/5 | 0 | 1 | 0 | `A A A(P) — — —` |
 | 4 | <a id="helpofai"></a>[HelpOfAi](assessments/he/helpofai.md) ([source](https://github.com/helpofai/HelpOfAi-Cli)) | 2026-Q2 | 3/6 | 2/5 | 1 | 0 | 0 | `A C A A — —` |
 | 4 | <a id="pythinker-code"></a>[Pythinker Code](assessments/py/pythinker-code.md) ([source](https://github.com/PyModel/pythinker-code)) | 2026-Q2 | 3/6 | 2/5 | 1 | 0 | 0 | `A C A A — —` |
 | 4 | <a id="tianshu-harness"></a>[Tianshu Harness](assessments/ti/tianshu-harness.md) ([source](https://github.com/huiliyi37/Tianshu-harness)) | 2026-Q2 | 3/6 | 2/5 | 1 | 0 | 0 | `A C A A — —` |
