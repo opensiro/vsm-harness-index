@@ -813,6 +813,7 @@ Harness names link to canonical Index assessments; **source** links open the ups
 | 6 | <a id="gray"></a>[gray](assessments/gr/gray.md) ([source](https://github.com/vstaln/gray)) | 2026-Q3 | 1/6 | 0/5 | 0 | 0 | 0 | `A — — — — —` |
 | 6 | <a id="androidharness"></a>[AndroidHarness](assessments/an/androidharness.md) ([source](https://github.com/Sanuu7/AndroidHarness)) | 2026-Q3 | 1/6 | 0/5 | 0 | 0 | 0 | `A — — — — —` |
 | 6 | <a id="kori"></a>[Kori](assessments/ko/kori.md) ([source](https://github.com/FacileStudio/kori)) | 2026-Q3 | 1/6 | 0/5 | 0 | 0 | 0 | `A — — — — —` |
+| 6 | <a id="mini-coding-agent-go"></a>[Mini Coding Agent Go](assessments/mi/mini-coding-agent-go.md) ([source](https://github.com/aiongo/mini-coding-agent-go)) | 2026-Q3 | 1/6 | 0/5 | 0 | 0 | 0 | `A — — — — —` |
 | 6 | <a id="posse"></a>[posse](assessments/po/posse.md) ([source](https://github.com/ranger360ai/posse)) | 2026-Q3 | 1/6 | 0/5 | 3 | 3 | 0 | `A C C(P) C P P` |
 | 6 | <a id="gyrfalcon"></a>[Gyrfalcon](assessments/gy/gyrfalcon.md) ([source](https://github.com/cargopete/gyrfalcon)) | 2026-Q3 | 1/6 | 0/5 | 0 | 0 | 0 | `A — — — — —` |
 | 6 | <a id="scout"></a>[Scout](assessments/sc/scout.md) ([source](https://github.com/dairycow/scout)) | 2026-Q3 | 1/6 | 0/5 | 0 | 0 | 0 | `A — — — — —` |
