@@ -1196,6 +1196,7 @@ Harness names link to canonical Index assessments; **source** links open the ups
 | 6 | <a id="omnicoreagent"></a>[OmniCoreAgent](assessments/om/omnicoreagent.md) ([source](https://github.com/omnirexflora-labs/omnicoreagent)) | 2025-Q1 | 1/6 | 0/5 | 0 | 0 | 0 | `A — — — — —` |
 | 6 | <a id="openai-agents-sdk"></a>[OpenAI Agents SDK](assessments/op/openai-agents-sdk.md) ([source](https://github.com/openai/openai-agents-python)) | 2025-Q1 | 1/6 | 0/5 | 0 | 0 | 0 | `A — — — — —` |
 | 6 | <a id="claude-squad"></a>[Claude Squad](assessments/cl/claude-squad.md) ([source](https://github.com/smtg-ai/claude-squad)) | 2025-Q1 | 1/6 | 0/5 | 1 | 0 | 0 | `A C — — — —` |
+| 6 | <a id="janus"></a>[Janus](assessments/ja/janus.md) ([source](https://github.com/janus-sh/Janus)) | 2025-Q1 | 1/6 | 0/5 | 0 | 0 | 0 | `A — — — — —` |
 | 6 | <a id="openmanus"></a>[OpenManus](assessments/op/openmanus.md) ([source](https://github.com/FoundationAgents/OpenManus)) | 2025-Q1 | 1/6 | 0/5 | 0 | 0 | 0 | `A — — — — —` |
 | 6 | <a id="langgraph-bigtool"></a>[LangGraph BigTool](assessments/la/langgraph-bigtool.md) ([source](https://github.com/langchain-ai/langgraph-bigtool)) | 2025-Q1 | 1/6 | 0/5 | 0 | 0 | 0 | `A — — — — —` |
 | 6 | <a id="agentarea"></a>[AgentArea](assessments/ag/agentarea.md) ([source](https://github.com/agentarea/agentarea)) | 2025-Q1 | 1/6 | 0/5 | 1 | 2 | 0 | `A — C(P) — — P` |
