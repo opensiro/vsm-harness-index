@@ -1385,3 +1385,4 @@ catalog_position|harness_id|project_name|repository|repository_created_at|source
 1384|sigit-code|siGit Code|https://github.com/getsigit/sigit|2026-03-19T11:51:12Z|github-repository-search|a34c74e5279858972818a58d747d60d853f43557|2026-11-29
 1385|voff|voff|https://github.com/orhun/voff|2026-09-05T23:22:13Z|github-repository-search|412f7bc0686fdbd596f72db3adb2cb9490ee3129|2026-11-29
 1386|tycho|Tycho|https://github.com/XaineChaeson/tycho|2026-11-26T10:37:23Z|github-repository-search|ff9794547bfdd46d94dd1f36bced67ce311433dc|2026-11-29
+1387|sarto|Sarto|https://github.com/Rladmsrl/Sarto|2026-11-26T06:39:11Z|github-repository-search|1962d517eca920f77d198db9a9eabf1b7b9d6312|2026-11-29
