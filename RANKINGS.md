@@ -416,6 +416,7 @@ Harness names link to canonical Index assessments; **source** links open the ups
 | 5 | <a id="ucode"></a>[ucode](assessments/uc/ucode.md) ([source](https://github.com/sppideey/ucode-agent)) | 2026-Q3 | 2/6 | 1/5 | 1 | 0 | 0 | `A C — A — —` |
 | 5 | <a id="orgtree"></a>[Orgtree](assessments/or/orgtree.md) ([source](https://github.com/Maurdekye/orgtree)) | 2026-Q3 | 2/6 | 1/5 | 1 | 0 | 3 | `A C A ? ? ?` |
 | 5 | <a id="show-harness"></a>[Show-Harness](assessments/sh/show-harness.md) ([source](https://github.com/showlab/Show-Harness)) | 2026-Q3 | 2/6 | 1/5 | 0 | 0 | 0 | `A A — — — —` |
+| 5 | <a id="eagent"></a>[eagent](assessments/ea/eagent.md) ([source](https://github.com/ericflo/eagent)) | 2026-Q3 | 2/6 | 1/5 | 0 | 1 | 0 | `A — A(P) — — —` |
 | 5 | <a id="multi-agent-orchestration"></a>[Multi-Agent Orchestration Engine](assessments/mu/multi-agent-orchestration.md) ([source](https://github.com/Vinay-veeragani/Multi-Agent-Orchestration)) | 2026-Q3 | 2/6 | 1/5 | 0 | 0 | 0 | `A — A — — —` |
 | 5 | <a id="atlas-agent"></a>[Atlas Agent](assessments/at/atlas-agent.md) ([source](https://github.com/Omerfaruk-aydn/Atlas-Agent)) | 2026-Q3 | 2/6 | 1/5 | 1 | 0 | 0 | `A C — A — —` |
 | 5 | <a id="primusclaw"></a>[PrimusClaw](assessments/pr/primusclaw.md) ([source](https://github.com/AMD-AGI/PrimusClaw)) | 2026-Q3 | 2/6 | 1/5 | 1 | 0 | 0 | `A — C — A —` |
