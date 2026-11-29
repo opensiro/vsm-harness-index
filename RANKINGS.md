@@ -60,6 +60,7 @@ Harness names link to canonical Index assessments; **source** links open the ups
 | 3 | <a id="pragmatic-orchestration"></a>[Pragmatic Orchestration](assessments/pr/pragmatic-orchestration.md) ([source](https://github.com/CodeAlive-AI/pragmatic-orchestration)) | 2026-Q3 | 4/6 | 3/5 | 0 | 0 | 0 | `A A A A — —` |
 | 3 | <a id="aeven"></a>[Aeven](assessments/ae/aeven.md) ([source](https://github.com/Aeven-AI/Aeven)) | 2026-Q3 | 4/6 | 3/5 | 0 | 0 | 0 | `A A A A — —` |
 | 3 | <a id="steepy-apex"></a>[Steepy Apex](assessments/st/steepy-apex.md) ([source](https://github.com/steepy-it/steepy-apex)) | 2026-Q3 | 4/6 | 3/5 | 0 | 2 | 0 | `A A A A P P` |
+| 3 | <a id="don-t-be-michael"></a>[Don't Be Michael](assessments/do/don-t-be-michael.md) ([source](https://github.com/agentvivekkumar/dontbemichael)) | 2026-Q3 | 4/6 | 3/5 | 0 | 3 | 0 | `A A A(P) A P P` |
 | 3 | <a id="harness-for-codex"></a>[Harness for Codex](assessments/ha/harness-for-codex.md) ([source](https://github.com/revfactory/codex-harness)) | 2026-Q3 | 4/6 | 3/5 | 0 | 0 | 0 | `A A A A — —` |
 | 3 | <a id="alphacode"></a>[AlphaCode](assessments/al/alphacode.md) ([source](https://github.com/dragonked2/alphacode)) | 2026-Q3 | 4/6 | 3/5 | 0 | 0 | 0 | `A A A A — —` |
 | 3 | <a id="horse-code"></a>[Horse Code](assessments/ho/horse-code.md) ([source](https://github.com/hizliemre/horse-code)) | 2026-Q3 | 4/6 | 3/5 | 0 | 2 | 0 | `A A P A A P` |
