@@ -1298,3 +1298,4 @@ catalog_position|harness_id|signature
 1382|abacus|Abacus isolates parallel coding workers in per-worker worktrees, reports patch collisions to the main agent, and carries a persistent session goal across turns under agent or operator current control.
 1383|nightgauge|Nightgauge rewinds conflicting issue branches to coding agents, applies independently checked workspace backlog judgments alongside operator dispatch control, gates changes on fresh-context review and turns upstream release assessments into ready adaptation work.
 1384|sigit-code|siGit Code closes a native workspace tool loop with on-device or cloud inference, and lets the ACP operator change the active session's action envelope mid-turn.
+1385|voff|voff assigns explicit nonoverlapping write scopes, independently verifies combined work in its integration mode, and lets the operator install a workspace-derived team design.
