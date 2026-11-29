@@ -1304,3 +1304,4 @@ catalog_position|harness_id|signature
 1388|mini-coding-agent-go|A Go Ollama action loop feeds file and tool results into the next decision, with synchronous read-only investigation and a separate operator consent path for risky calls.
 1390|atrox|Atrox lets the operator extend or reopen a goal across fresh agent sessions and tests completion through a caller-composed pristine verifier in a separate container before accepting the claim.
 1391|kander|A task-card coordinator serializes conflicting worktree commitments from versioned receipts, while separately launched reviewers bind findings to author repair and parent-only recovery.
+1392|kelir|kelir exposes the live descendant registry to the root model through its shell CLI, with selective subtree termination and settlement returning to the root and a separate owner-token terminal control path.
