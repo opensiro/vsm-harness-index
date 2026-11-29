@@ -6,6 +6,7 @@ Harness names link to canonical Index assessments; **source** links open the ups
 
 | Harness | Period | S1 | S2 | S3 | S3* | S4 | S5 | Signature |
 | --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| <a id="atrox"></a>[Atrox](assessments/at/atrox.md) ([source](https://github.com/se4thvin/Atrox)) | 2026-Q4 | A | — | P | C | — | — | Atrox lets the operator extend or reopen a goal across fresh agent sessions and tests completion through a caller-composed pristine verifier in a separate container before accepting the claim. |
 | <a id="dcode"></a>[DCode](assessments/dc/dcode.md) ([source](https://github.com/dikaofcx/dcode)) | 2026-Q4 | A | A | — | — | — | — | DCode lets the workspace agent choose read-only shared investigations or write-capable worktree delegation, then returns the isolated branch and diff to the originating tool loop. |
 | <a id="carumine-localharness"></a>[LocalHarness](assessments/ca/carumine-localharness.md) ([source](https://github.com/carumine/localharness)) | 2026-Q4 | A | — | P | — | — | — | LocalHarness from carumine records host-verified coding effects and lets the operator switch a running conversation's model-and-permissions profile without losing its history. |
 | <a id="minimal-code"></a>[Minimal Code](assessments/mi/minimal-code.md) ([source](https://github.com/Undertaker-afk/minimal-code)) | 2026-Q4 | A | — | — | — | — | — | Minimal Code keeps a single coding loop in charge of versioned workspace edits, with compact result feedback and overlap-aware scheduling for the model's tool calls. |

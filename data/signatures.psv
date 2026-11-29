@@ -1302,3 +1302,4 @@ catalog_position|harness_id|signature
 1386|tycho|Tycho governs native agent runs through a project Router, version-bound delivery clarifications and non-writer reviews, and returns approved knowledge changes into later task snapshots.
 1387|sarto|Sarto's shipped session tools let a native agent start an independently configured session, receive its end signal, and steer its next work while the owner retains standing host access policy.
 1388|mini-coding-agent-go|A Go Ollama action loop feeds file and tool results into the next decision, with synchronous read-only investigation and a separate operator consent path for risky calls.
+1390|atrox|Atrox lets the operator extend or reopen a goal across fresh agent sessions and tests completion through a caller-composed pristine verifier in a separate container before accepting the claim.
