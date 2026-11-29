@@ -1374,3 +1374,4 @@ catalog_position|harness_id|project_name|repository|repository_created_at|source
 1373|janus|Janus|https://github.com/janus-sh/Janus|2025-03-09T18:45:54Z|index-addition|d986b349ea73e48a93cf7b905e48a678e2dc674e|2026-11-29
 1374|clio|CLIO|https://github.com/SyntheticAutonomicMind/CLIO|2026-01-18T16:28:55Z|index-addition|0ee4bc23bfb730daf2a609e7aaa09dcb9ea6fd88|2026-11-29
 1375|eagent|eagent|https://github.com/ericflo/eagent|2026-09-07T01:18:43Z|github-repository-search|4d1f5dc8a10c097f608191b3bb8a1e639d3499c9|2026-11-29
+1376|miyu|Miyu|https://github.com/miyu-agent/miyu|2026-04-24T12:07:08Z|index-addition|2e179f368faf15898acf7ae29bc8e356aa6b988c|2026-11-29
