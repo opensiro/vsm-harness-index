@@ -65,6 +65,7 @@ Harness names link to canonical Index assessments; **source** links open the ups
 | 3 | <a id="don-t-be-michael"></a>[Don't Be Michael](assessments/do/don-t-be-michael.md) ([source](https://github.com/agentvivekkumar/dontbemichael)) | 2026-Q3 | 4/6 | 3/5 | 0 | 3 | 0 | `A A A(P) A P P` |
 | 3 | <a id="harness-for-codex"></a>[Harness for Codex](assessments/ha/harness-for-codex.md) ([source](https://github.com/revfactory/codex-harness)) | 2026-Q3 | 4/6 | 3/5 | 0 | 0 | 0 | `A A A A — —` |
 | 3 | <a id="voff"></a>[voff](assessments/vo/voff.md) ([source](https://github.com/orhun/voff)) | 2026-Q3 | 4/6 | 3/5 | 0 | 2 | 0 | `A A A(P) A P —` |
+| 3 | <a id="kander"></a>[Kander](assessments/ka/kander.md) ([source](https://github.com/dualface/kander)) | 2026-Q3 | 4/6 | 3/5 | 0 | 2 | 0 | `A A A(P) A — P` |
 | 3 | <a id="alphacode"></a>[AlphaCode](assessments/al/alphacode.md) ([source](https://github.com/dragonked2/alphacode)) | 2026-Q3 | 4/6 | 3/5 | 0 | 0 | 0 | `A A A A — —` |
 | 3 | <a id="horse-code"></a>[Horse Code](assessments/ho/horse-code.md) ([source](https://github.com/hizliemre/horse-code)) | 2026-Q3 | 4/6 | 3/5 | 0 | 2 | 0 | `A A P A A P` |
 | 3 | <a id="frontieragent"></a>[FrontierAgent](assessments/fr/frontieragent.md) ([source](https://github.com/ApodexAI/FrontierAgent)) | 2026-Q3 | 4/6 | 3/5 | 0 | 0 | 0 | `A A A A — —` |
