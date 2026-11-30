@@ -1058,6 +1058,7 @@ Harness names link to canonical Index assessments; **source** links open the ups
 | 6 | <a id="bash-agent"></a>[bash-agent](assessments/ba/bash-agent.md) ([source](https://github.com/lloydzhou/bash-agent)) | 2026-Q2 | 1/6 | 0/5 | 0 | 0 | 0 | `A — — — — —` |
 | 6 | <a id="politik"></a>[Politik](assessments/po/politik.md) ([source](https://github.com/cordfuse/politik)) | 2026-Q2 | 1/6 | 0/5 | 0 | 1 | 0 | `A — — — — P` |
 | 6 | <a id="mini-ai-harness"></a>[mini-ai-harness](assessments/mi/mini-ai-harness.md) ([source](https://github.com/TejasQ/basically-ai-harness)) | 2026-Q2 | 1/6 | 0/5 | 0 | 0 | 0 | `A — — — — —` |
+| 6 | <a id="gents"></a>[Gents](assessments/ge/gents.md) ([source](https://github.com/gents-ai/gents)) | 2026-Q2 | 1/6 | 0/5 | 1 | 2 | 0 | `A C P — P —` |
 | 6 | <a id="caveman-code"></a>[Caveman Code](assessments/ca/caveman-code.md) ([source](https://github.com/JuliusBrussee/caveman-code)) | 2026-Q2 | 1/6 | 0/5 | 0 | 0 | 0 | `A — — — — —` |
 | 6 | <a id="learn-claude-code-rs"></a>[learn-claude-code-rs](assessments/le/learn-claude-code-rs.md) ([source](https://github.com/wulawulu/learn-claude-code-rs)) | 2026-Q2 | 1/6 | 0/5 | 0 | 0 | 0 | `A — — — — —` |
 | 6 | <a id="phoenix-agent-harness"></a>[Phoenix Agent Harness](assessments/ph/phoenix-agent-harness.md) ([source](https://github.com/Phoenixrr2113/agent-harness)) | 2026-Q2 | 1/6 | 0/5 | 1 | 0 | 0 | `A — C — — —` |
