@@ -1411,3 +1411,4 @@ catalog_position|harness_id|project_name|repository|repository_created_at|source
 1410|liza|Liza|https://github.com/liza-mas/liza|2026-01-17T14:17:24Z|github-repository-search|6d54d61e15d79e5e37c814dfc262ae0e1143ac68|2026-11-30
 1411|kelos|Kelos|https://github.com/kelos-dev/kelos|2026-02-01T04:03:17Z|github-repository-search|a47fae03166104ecabda69d662645f474a681355|2026-11-30
 1412|omp-web|OMP Web|https://github.com/ompweb-dev/ompweb|2026-08-10T13:18:21Z|github-repository-search|b377b0d221c5605860d65634f00c5da68a3666bb|2026-11-30
+1413|quecto-harness|Quecto Harness|https://github.com/jesdga95/quecto-harness|2026-10-13T16:46:37Z|github-repository-search|d42141fa96accbbd748529296a828cf425fcfb82|2026-11-30
