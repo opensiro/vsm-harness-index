@@ -1310,3 +1310,4 @@ catalog_position|harness_id|signature
 1395|mission-agent|The native mission admin drafts portfolio, tool and budget changes across persistent missions, but registry mutations always require owner approval before changing subsequent dispatch.
 1397|overseer|A native Rust turn loop streams model output, executes shell and file calls, records results in conversation, and repeats; server and web remain scaffolds and the separate event store is not wired into the CLI.
 1398|cpervisor|One local llama.cpp tool loop runs in terminal and headless modes. A locked per-invocation exchange history feeds later turns, while telemetry and cancellation remain runtime support.
+1399|rewind|Recorded coding trials can be replayed or forked from snapshots. A separate rubric judge reads sandbox diffs, and a configured baseline carries its verdict into a CI regression gate.

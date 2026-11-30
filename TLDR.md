@@ -6,6 +6,7 @@ Harness names link to canonical Index assessments; **source** links open the ups
 
 | Harness | Period | S1 | S2 | S3 | S3* | S4 | S5 | Signature |
 | --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| <a id="rewind"></a>[Rewind](assessments/re/rewind.md) ([source](https://github.com/Venu005/rewind)) | 2026-Q4 | A | — | — | A | — | — | Recorded coding trials can be replayed or forked from snapshots. A separate rubric judge reads sandbox diffs, and a configured baseline carries its verdict into a CI regression gate. |
 | <a id="cpervisor"></a>[cpervisor](assessments/cp/cpervisor.md) ([source](https://github.com/hoyt-dynamic-laboratories/cpervisor)) | 2026-Q4 | A | — | — | — | — | — | One local llama.cpp tool loop runs in terminal and headless modes. A locked per-invocation exchange history feeds later turns, while telemetry and cancellation remain runtime support. |
 | <a id="atrox"></a>[Atrox](assessments/at/atrox.md) ([source](https://github.com/se4thvin/Atrox)) | 2026-Q4 | A | — | P | C | — | — | Atrox lets the operator extend or reopen a goal across fresh agent sessions and tests completion through a caller-composed pristine verifier in a separate container before accepting the claim. |
 | <a id="dcode"></a>[DCode](assessments/dc/dcode.md) ([source](https://github.com/dikaofcx/dcode)) | 2026-Q4 | A | A | — | — | — | — | DCode lets the workspace agent choose read-only shared investigations or write-capable worktree delegation, then returns the isolated branch and diff to the originating tool loop. |
