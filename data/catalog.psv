@@ -1413,3 +1413,4 @@ catalog_position|harness_id|project_name|repository|repository_created_at|source
 1412|omp-web|OMP Web|https://github.com/ompweb-dev/ompweb|2026-08-10T13:18:21Z|github-repository-search|b377b0d221c5605860d65634f00c5da68a3666bb|2026-11-30
 1413|quecto-harness|Quecto Harness|https://github.com/jesdga95/quecto-harness|2026-10-13T16:46:37Z|github-repository-search|d42141fa96accbbd748529296a828cf425fcfb82|2026-11-30
 1414|mlx-code|mlx-code|https://github.com/JosefAlbers/mlx-code|2026-03-08T20:44:22Z|github-repository-search|35fe28b71d88cb93a46bbe08f6b2acc9a86014a5|2026-11-30
+1415|qqcode|QQcode|https://github.com/qnguyen3/qqcode|2025-12-12T16:17:16Z|github-repository-search|be6a96ce73998b00f12217255d612d907800fe7e|2026-11-30
