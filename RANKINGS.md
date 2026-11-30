@@ -459,6 +459,7 @@ Harness names link to canonical Index assessments; **source** links open the ups
 | 5 | <a id="mist"></a>[mist](assessments/mi/mist.md) ([source](https://github.com/mist-agent-harness/mist-agent)) | 2026-Q3 | 2/6 | 1/5 | 0 | 0 | 0 | `A — — — — A` |
 | 5 | <a id="yagent"></a>[Yagent](assessments/ya/yagent.md) ([source](https://github.com/Mechres/Yagent)) | 2026-Q3 | 2/6 | 1/5 | 1 | 1 | 0 | `A — — C A(P) —` |
 | 5 | <a id="taurus-ai-shell"></a>[Taurus AI Shell](assessments/ta/taurus-ai-shell.md) ([source](https://github.com/Lukeus/taurus)) | 2026-Q3 | 2/6 | 1/5 | 1 | 0 | 0 | `A C — A — —` |
+| 5 | <a id="omp-web"></a>[OMP Web](assessments/om/omp-web.md) ([source](https://github.com/ompweb-dev/ompweb)) | 2026-Q3 | 2/6 | 1/5 | 1 | 2 | 0 | `A A P C P —` |
 | 5 | <a id="snow"></a>[Snow](assessments/sn/snow.md) ([source](https://github.com/elmissouri16/snow-core)) | 2026-Q3 | 2/6 | 1/5 | 2 | 0 | 0 | `A C A C — —` |
 | 5 | <a id="travis234"></a>[Travis234](assessments/tr/travis234.md) ([source](https://github.com/taikkyithar/travis234)) | 2026-Q3 | 2/6 | 1/5 | 0 | 0 | 0 | `A — — A — —` |
 | 5 | <a id="forestcode"></a>[ForestCode](assessments/fo/forestcode.md) ([source](https://github.com/hsghcop/ForestCode)) | 2026-Q3 | 2/6 | 1/5 | 1 | 0 | 0 | `A C A — — —` |

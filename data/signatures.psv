@@ -1322,3 +1322,4 @@ catalog_position|harness_id|signature
 1409|dimetron-pi-go|A Go ADK coding runner delegates slices through a coordinator that scopes concurrent writers, drives corrective work and submits a separate reviewer verdict to a landing gate.
 1410|liza|A project orchestrator repairs inter-task dependencies and regulates sprint commitments; separate reviewer claims bind verdicts, with a distinct operator checkpoint mode.
 1411|kelos|Kubernetes worker images execute coding tasks, with branch-scoped coordination primitives, operator-owned namespace budget control and a composable matrix source-review pipeline.
+1412|omp-web|A release-pinned coding runner supplies model tools and sibling-file coordination; the web operator owns host maintenance and prospective upgrade decisions, with a bundled reviewer constructor.
