@@ -1313,3 +1313,4 @@ catalog_position|harness_id|signature
 1399|rewind|Recorded coding trials can be replayed or forked from snapshots. A separate rubric judge reads sandbox diffs, and a configured baseline carries its verdict into a CI regression gate.
 1400|dot|Peer-write traces reject stale edits and return them to session agents for replanning or handoff. The window operator sees all active sessions and can change their shared tool authorization.
 1401|oi|A root coding agent selects worktree isolation for parallel writers and can steer or cancel current child tasks. The interactive operator can inspect the same cohort and cancel work directly.
+1403|entropy|A local-first Rust coding loop coordinates worktree patch returns, exposes individual child cancellation to its operator, and supplies a separate diff-review session.
