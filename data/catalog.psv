@@ -1417,3 +1417,4 @@ catalog_position|harness_id|project_name|repository|repository_created_at|source
 1416|codesmith|CodeSmith|https://github.com/camilesing/CodeSmith|2026-06-08T09:21:21Z|github-repository-search|95d409df404800b20816eb4143d0652536e32cc0|2026-11-30
 1417|gents|Gents|https://github.com/gents-ai/gents|2026-04-08T22:19:17Z|github-repository-search|47070b580b22e79750ebeded0ef8ef05b2e74dd7|2026-11-30
 1418|mini-coding-agent-python|Mini Coding Agent (Python)|https://github.com/ARUNAGIRINATHAN-K/mini-coding-agent|2026-09-29T05:19:01Z|github-repository-search|7ae8081b14c839ff5b17d5cb607cd52f84b4bb8b|2026-11-30
+1419|apinex-cli|APInex CLI|https://github.com/Apinex-AI/APInex-CLI|2026-10-22T10:46:31Z|github-repository-search|a12aa71e8baa867d68476824073d8330294283cb|2026-11-30
