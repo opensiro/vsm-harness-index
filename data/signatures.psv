@@ -1332,3 +1332,4 @@ catalog_position|harness_id|signature
 1419|apinex-cli|The interactive workspace loop returns tool outcomes to a single model history and exposes upstream release changes through an operator-invoked package update.
 1420|crowbot|Shared stale-write guards expose cross-run conflicts, the operator can change a whole plan's execution mode, and a configured workspace verifier can reopen completion.
 1421|codemini-cli|The model coordinator repairs Crew scope and base conflicts, commit-pinned reviewer verdicts gate landing, and future sessions reuse model-selected lessons or operator-approved skills.
+1422|ob-1|Optional writer lanes return scope conflicts before dispatch, while a separate read-only diff reviewer can generate repairs and stored learning can guide later turns.

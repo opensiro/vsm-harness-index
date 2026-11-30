@@ -1420,3 +1420,4 @@ catalog_position|harness_id|project_name|repository|repository_created_at|source
 1419|apinex-cli|APInex CLI|https://github.com/Apinex-AI/APInex-CLI|2026-10-22T10:46:31Z|github-repository-search|a12aa71e8baa867d68476824073d8330294283cb|2026-11-30
 1420|crowbot|crowbot|https://github.com/emlinhax/crowbot-cli|2026-10-02T22:19:46Z|github-repository-search|1a47b44cfa4c007dfe21fb1e5af2613f59835f7b|2026-11-30
 1421|codemini-cli|Codemini CLI|https://github.com/havingautism/Codemini-CLI|2026-03-27T16:44:26Z|github-repository-search|8392bb7a1a9c9b43de6415ee2e0a14af0a81a80c|2026-11-30
+1422|ob-1|OB-1|https://github.com/Overbrilliant/ob-1|2026-06-25T12:27:44Z|github-repository-search|e2dace7f56528887342afcc4338324b762c86869|2026-11-30
