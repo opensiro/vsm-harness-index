@@ -1312,3 +1312,4 @@ catalog_position|harness_id|signature
 1398|cpervisor|One local llama.cpp tool loop runs in terminal and headless modes. A locked per-invocation exchange history feeds later turns, while telemetry and cancellation remain runtime support.
 1399|rewind|Recorded coding trials can be replayed or forked from snapshots. A separate rubric judge reads sandbox diffs, and a configured baseline carries its verdict into a CI regression gate.
 1400|dot|Peer-write traces reject stale edits and return them to session agents for replanning or handoff. The window operator sees all active sessions and can change their shared tool authorization.
+1401|oi|A root coding agent selects worktree isolation for parallel writers and can steer or cancel current child tasks. The interactive operator can inspect the same cohort and cancel work directly.
