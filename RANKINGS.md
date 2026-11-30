@@ -1241,6 +1241,7 @@ Harness names link to canonical Index assessments; **source** links open the ups
 | 6 | <a id="autono"></a>[Autono](assessments/au/autono.md) ([source](https://github.com/vortezwohl/Autono)) | 2024-Q4 | 1/6 | 0/5 | 0 | 0 | 0 | `A — — — — —` |
 | 6 | <a id="superagentx"></a>[SuperAgentX](assessments/su/superagentx.md) ([source](https://github.com/superagentxai/superagentx)) | 2024-Q4 | 1/6 | 0/5 | 0 | 0 | 0 | `A — — — — —` |
 | 6 | <a id="humanlayer-agent-control-plane"></a>[Agent Control Plane](assessments/hu/humanlayer-agent-control-plane.md) ([source](https://github.com/humanlayer/agentcontrolplane)) | 2024-Q4 | 1/6 | 0/5 | 0 | 0 | 0 | `A — — — — —` |
+| 6 | <a id="codai"></a>[Codai](assessments/co/codai.md) ([source](https://github.com/meysamhadeli/codai)) | 2024-Q4 | 1/6 | 0/5 | 1 | 0 | 0 | `A — — C — —` |
 | 6 | <a id="agent-s"></a>[Agent S](assessments/ag/agent-s.md) ([source](https://github.com/simular-ai/Agent-S)) | 2024-Q4 | 1/6 | 0/5 | 0 | 0 | 0 | `A — — — — —` |
 | 6 | <a id="toolgen"></a>[ToolGen](assessments/to/toolgen.md) ([source](https://github.com/Reason-Wang/ToolGen)) | 2024-Q4 | 1/6 | 0/5 | 0 | 0 | 0 | `A — — — — —` |
 | 6 | <a id="swarms-rust"></a>[Swarms Rust](assessments/sw/swarms-rust.md) ([source](https://github.com/The-Swarm-Corporation/swarms-rs)) | 2024-Q3 | 1/6 | 0/5 | 1 | 0 | 0 | `A C — — — —` |
