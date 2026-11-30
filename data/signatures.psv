@@ -1315,3 +1315,4 @@ catalog_position|harness_id|signature
 1401|oi|A root coding agent selects worktree isolation for parallel writers and can steer or cancel current child tasks. The interactive operator can inspect the same cohort and cancel work directly.
 1403|entropy|A local-first Rust coding loop coordinates worktree patch returns, exposes individual child cancellation to its operator, and supplies a separate diff-review session.
 1404|long|A localhost coding loop keeps its original transcript during compaction and gives the session operator a run-bound recovery decision when tool effects are uncertain.
+1405|harness-lab|A local feature loop routes raw workspace diffs to a fresh reviewer and lets the operator carry recurring project failures into future session guides.
