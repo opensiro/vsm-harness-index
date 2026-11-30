@@ -766,6 +766,7 @@ Harness names link to canonical Index assessments; **source** links open the ups
 | 6 | <a id="deepseek-bot"></a>[deepseek-bot](assessments/de/deepseek-bot.md) ([source](https://github.com/rlaope/deepseek-bot)) | 2026-Q4 | 1/6 | 0/5 | 0 | 1 | 0 | `A — — — — P` |
 | 6 | <a id="cyber-frost-harness"></a>[Cyber-Frost Harness](assessments/cy/cyber-frost-harness.md) ([source](https://github.com/Blackfrost-AI/Cyber-Frost-Harness)) | 2026-Q4 | 1/6 | 0/5 | 1 | 0 | 0 | `A — — C — —` |
 | 6 | <a id="arestrix"></a>[Arestrix](assessments/ar/arestrix.md) ([source](https://github.com/frankalcantara/Arestrix)) | 2026-Q4 | 1/6 | 0/5 | 1 | 2 | 0 | `A C P — P —` |
+| 6 | <a id="crowbot"></a>[crowbot](assessments/cr/crowbot.md) ([source](https://github.com/emlinhax/crowbot-cli)) | 2026-Q4 | 1/6 | 0/5 | 2 | 1 | 0 | `A C P C — —` |
 | 6 | <a id="smart"></a>[SMART](assessments/sm/smart.md) ([source](https://github.com/awslabs/social-messaging-agent-runtime-toolkit)) | 2026-Q4 | 1/6 | 0/5 | 0 | 1 | 0 | `A — P — — —` |
 | 6 | <a id="cloud-coding-agent-node"></a>[Cloud Coding Agent Node](assessments/cl/cloud-coding-agent-node.md) ([source](https://github.com/fred1433/cloud-coding-agent-node)) | 2026-Q3 | 1/6 | 0/5 | 2 | 0 | 0 | `A C — C — —` |
 | 6 | <a id="mini-coding-agent-python"></a>[Mini Coding Agent (Python)](assessments/mi/mini-coding-agent-python.md) ([source](https://github.com/ARUNAGIRINATHAN-K/mini-coding-agent)) | 2026-Q3 | 1/6 | 0/5 | 0 | 0 | 0 | `A — — — — —` |
