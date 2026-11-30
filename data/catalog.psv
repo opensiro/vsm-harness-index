@@ -1397,3 +1397,4 @@ catalog_position|harness_id|project_name|repository|repository_created_at|source
 1396|cnoc|Cnoc|https://github.com/finbheara/cnoc|2026-11-26T20:26:15Z|github-repository-search|71747e8b3c424aafb916276369694c8b67ffc30b|2026-11-29
 1397|overseer|overseer|https://github.com/Ephasme/overseer|2026-11-24T13:52:20Z|github-repository-search|595e28c35ade764cc30171e1c3c16396b9a6f9b9|2026-11-29
 1398|cpervisor|cpervisor|https://github.com/hoyt-dynamic-laboratories/cpervisor|2026-11-29T16:59:18Z|github-repository-search|e17ba4d552dc18ebabb6a5d9bccf5dd44139bb80|2026-11-30
+1399|rewind|Rewind|https://github.com/Venu005/rewind|2026-11-30T06:58:02Z|github-repository-search|8b26523619806a821a7d1bbe64317816002ed065|2026-11-30
