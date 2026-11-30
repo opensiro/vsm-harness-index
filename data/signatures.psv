@@ -1327,3 +1327,4 @@ catalog_position|harness_id|signature
 1414|mlx-code|A Git-ledger coding agent commits tool-mediated work into isolated branch sessions. The TUI operator inspects and interrupts branch work and selects what joins the parent workspace.
 1415|qqcode|The installed CLI and ACP client run the same model-owned coding loop, with a whole-task planning gate that lets the operator choose approval intensity or return the proposal for revision.
 1416|codesmith|Bundled batch planning partitions writers, a ticket coordinator can revoke current mandates, and an independent reviewer sends artifact findings back. The model can teach future sessions project-specific run and verification recipes.
+1417|gents|A document-backed node runs model agents, supplies a constructor for exclusive event turns, and lets the operator intervene in jobs or promote a confirmed agent-configuration checkpoint.
