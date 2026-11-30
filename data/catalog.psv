@@ -1408,3 +1408,4 @@ catalog_position|harness_id|project_name|repository|repository_created_at|source
 1407|mosh|mosh|https://github.com/robertguss/mosh|2026-11-28T02:41:47Z|github-repository-search|3a97127e862dd1682137c0212163ad650a0d8eb3|2026-11-30
 1408|codai|Codai|https://github.com/meysamhadeli/codai|2024-10-15T00:07:32Z|github-repository-search|4bcf61110a259dcd2c1c17fe223e70368df2faba|2026-11-30
 1409|dimetron-pi-go|Pi Go|https://github.com/dimetron/pi-go|2026-03-16T11:10:21Z|github-repository-search|660b916773cf40e96b384ac8fccaccaf5ae68e7c|2026-11-30
+1410|liza|Liza|https://github.com/liza-mas/liza|2026-01-17T14:17:24Z|github-repository-search|6d54d61e15d79e5e37c814dfc262ae0e1143ac68|2026-11-30

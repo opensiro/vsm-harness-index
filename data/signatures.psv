@@ -1320,3 +1320,4 @@ catalog_position|harness_id|signature
 1407|mosh|A persistent Mo daemon lets the session model isolate and reconcile agent changes in worlds, exposes a role-scoped verifier, and returns operator-approved extensions to its tool loop.
 1408|codai|A .NET workspace session uses model-selected project tools and exposes a separate read-only diff review path that an operator can compose into complementary audit.
 1409|dimetron-pi-go|A Go ADK coding runner delegates slices through a coordinator that scopes concurrent writers, drives corrective work and submits a separate reviewer verdict to a landing gate.
+1410|liza|A project orchestrator repairs inter-task dependencies and regulates sprint commitments; separate reviewer claims bind verdicts, with a distinct operator checkpoint mode.
