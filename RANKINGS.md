@@ -84,6 +84,7 @@ Harness names link to canonical Index assessments; **source** links open the ups
 | 3 | <a id="aura-code"></a>[Aura Code](assessments/au/aura-code.md) ([source](https://github.com/DusanCar-sudo/aura-code)) | 2026-Q3 | 4/6 | 3/5 | 1 | 1 | 0 | `A A A(P) A C —` |
 | 3 | <a id="pi-fabric"></a>[Pi Fabric](assessments/pi/pi-fabric.md) ([source](https://github.com/fabric-runtime/pi-fabric)) | 2026-Q3 | 4/6 | 3/5 | 0 | 1 | 0 | `A A A(P) A — —` |
 | 3 | <a id="metis"></a>[Metis](assessments/me/metis.md) ([source](https://github.com/Wholiver/metis)) | 2026-Q3 | 4/6 | 3/5 | 0 | 0 | 0 | `A A A A — —` |
+| 3 | <a id="ob-1"></a>[OB-1](assessments/ob/ob-1.md) ([source](https://github.com/Overbrilliant/ob-1)) | 2026-Q2 | 4/6 | 3/5 | 0 | 1 | 0 | `A A P A A —` |
 | 3 | <a id="intentd"></a>[Intentd](assessments/in/intentd.md) ([source](https://github.com/intent-hq/intentd)) | 2026-Q2 | 4/6 | 3/5 | 0 | 1 | 1 | `A A A A ? P` |
 | 3 | <a id="sanook-cli"></a>[Sanook CLI](assessments/sa/sanook-cli.md) ([source](https://github.com/Sir-chawakorn/sanook-cli)) | 2026-Q2 | 4/6 | 3/5 | 0 | 0 | 0 | `A A A — A —` |
 | 3 | <a id="omnigent"></a>[Omnigent](assessments/om/omnigent.md) ([source](https://github.com/omnigent-ai/omnigent)) | 2026-Q2 | 4/6 | 3/5 | 0 | 0 | 0 | `A A A A — —` |
