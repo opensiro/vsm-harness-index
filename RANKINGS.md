@@ -1097,6 +1097,7 @@ Harness names link to canonical Index assessments; **source** links open the ups
 | 6 | <a id="chump"></a>[Chump](assessments/ch/chump.md) ([source](https://github.com/repairman29/chump)) | 2026-Q1 | 1/6 | 0/5 | 3 | 2 | 0 | `A C C(P) C — P` |
 | 6 | <a id="agent-runtime-mattbusel"></a>[agent-runtime](assessments/ag/agent-runtime-mattbusel.md) ([source](https://github.com/Mattbusel/agent-runtime)) | 2026-Q1 | 1/6 | 0/5 | 3 | 0 | 0 | `A C C C — —` |
 | 6 | <a id="evot"></a>[Evot](assessments/ev/evot.md) ([source](https://github.com/evotai/evot)) | 2026-Q1 | 1/6 | 0/5 | 1 | 0 | 0 | `A C — — — —` |
+| 6 | <a id="mlx-code"></a>[mlx-code](assessments/ml/mlx-code.md) ([source](https://github.com/JosefAlbers/mlx-code)) | 2026-Q1 | 1/6 | 0/5 | 0 | 1 | 0 | `A — P — — —` |
 | 6 | <a id="ralphify"></a>[Ralphify](assessments/ra/ralphify.md) ([source](https://github.com/computerlovetech/ralphify)) | 2026-Q1 | 1/6 | 0/5 | 0 | 0 | 0 | `A — — — — —` |
 | 6 | <a id="onecli"></a>[OneCLI](assessments/on/onecli.md) ([source](https://github.com/onecli/onecli)) | 2026-Q1 | 1/6 | 0/5 | 2 | 1 | 0 | `A C P C — —` |
 | 6 | <a id="contemplative-agent"></a>[Contemplative Agent](assessments/co/contemplative-agent.md) ([source](https://github.com/shimo4228/contemplative-agent)) | 2026-Q1 | 1/6 | 0/5 | 0 | 2 | 0 | `A — — — P P` |

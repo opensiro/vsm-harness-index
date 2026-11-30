@@ -1324,3 +1324,4 @@ catalog_position|harness_id|signature
 1411|kelos|Kubernetes worker images execute coding tasks, with branch-scoped coordination primitives, operator-owned namespace budget control and a composable matrix source-review pipeline.
 1412|omp-web|A release-pinned coding runner supplies model tools and sibling-file coordination; the web operator owns host maintenance and prospective upgrade decisions, with a bundled reviewer constructor.
 1413|quecto-harness|A local coding session supplies model-selected tools and assigns one writer per file in a shared-project worker plan, with operator approval returning the project commitment into execution.
+1414|mlx-code|A Git-ledger coding agent commits tool-mediated work into isolated branch sessions. The TUI operator inspects and interrupts branch work and selects what joins the parent workspace.
