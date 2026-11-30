@@ -1149,6 +1149,7 @@ Harness names link to canonical Index assessments; **source** links open the ups
 | 6 | <a id="conductor"></a>[Conductor](assessments/co/conductor.md) ([source](https://github.com/microsoft/conductor)) | 2026-Q1 | 1/6 | 0/5 | 2 | 1 | 0 | `A C P C — —` |
 | 6 | <a id="shep"></a>[Shep](assessments/sh/shep.md) ([source](https://github.com/shep-ai/shep)) | 2026-Q1 | 1/6 | 0/5 | 2 | 2 | 0 | `A C C(P) — — P` |
 | 6 | <a id="nanobot"></a>[nanobot](assessments/na/nanobot.md) ([source](https://github.com/HKUDS/nanobot)) | 2026-Q1 | 1/6 | 0/5 | 1 | 0 | 0 | `A — C — — —` |
+| 6 | <a id="kelos"></a>[Kelos](assessments/ke/kelos.md) ([source](https://github.com/kelos-dev/kelos)) | 2026-Q1 | 1/6 | 0/5 | 2 | 1 | 0 | `A C P C — —` |
 | 6 | <a id="grinta"></a>[Grinta](assessments/gr/grinta.md) ([source](https://github.com/josephsenior/Grinta-Coding-Agent)) | 2026-Q1 | 1/6 | 0/5 | 0 | 0 | 0 | `A — — — — —` |
 | 6 | <a id="agent-runtime"></a>[agent-runtime](assessments/ag/agent-runtime.md) ([source](https://github.com/tsharp/agent-runtime)) | 2026-Q1 | 1/6 | 0/5 | 0 | 0 | 0 | `A — — — — —` |
 | 6 | <a id="trellis"></a>[Trellis](assessments/tr/trellis.md) ([source](https://github.com/mindfold-ai/Trellis)) | 2026-Q1 | 1/6 | 0/5 | 1 | 0 | 0 | `A — C — — —` |
