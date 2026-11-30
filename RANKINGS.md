@@ -767,6 +767,7 @@ Harness names link to canonical Index assessments; **source** links open the ups
 | 6 | <a id="arestrix"></a>[Arestrix](assessments/ar/arestrix.md) ([source](https://github.com/frankalcantara/Arestrix)) | 2026-Q4 | 1/6 | 0/5 | 1 | 2 | 0 | `A C P — P —` |
 | 6 | <a id="smart"></a>[SMART](assessments/sm/smart.md) ([source](https://github.com/awslabs/social-messaging-agent-runtime-toolkit)) | 2026-Q4 | 1/6 | 0/5 | 0 | 1 | 0 | `A — P — — —` |
 | 6 | <a id="cloud-coding-agent-node"></a>[Cloud Coding Agent Node](assessments/cl/cloud-coding-agent-node.md) ([source](https://github.com/fred1433/cloud-coding-agent-node)) | 2026-Q3 | 1/6 | 0/5 | 2 | 0 | 0 | `A C — C — —` |
+| 6 | <a id="mini-coding-agent-python"></a>[Mini Coding Agent (Python)](assessments/mi/mini-coding-agent-python.md) ([source](https://github.com/ARUNAGIRINATHAN-K/mini-coding-agent)) | 2026-Q3 | 1/6 | 0/5 | 0 | 0 | 0 | `A — — — — —` |
 | 6 | <a id="raincode"></a>[RainCode](assessments/ra/raincode.md) ([source](https://github.com/Rainmemery/RainCode)) | 2026-Q3 | 1/6 | 0/5 | 0 | 0 | 0 | `A — — — — —` |
 | 6 | <a id="reinloop"></a>[reinloop](assessments/re/reinloop.md) ([source](https://github.com/aantenore/reinloop)) | 2026-Q3 | 1/6 | 0/5 | 1 | 0 | 0 | `A — — C — —` |
 | 6 | <a id="openoutbound"></a>[OpenOutbound](assessments/op/openoutbound.md) ([source](https://github.com/xyluxx/openoutbound)) | 2026-Q3 | 1/6 | 0/5 | 4 | 3 | 0 | `A C C(P) C C(P) P` |
