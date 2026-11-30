@@ -113,6 +113,7 @@ Harness names link to canonical Index assessments; **source** links open the ups
 | 3 | <a id="nac"></a>[nac](assessments/na/nac.md) ([source](https://github.com/arcee-ai/nac)) | 2026-Q1 | 4/6 | 3/5 | 0 | 0 | 0 | `A A A A — —` |
 | 3 | <a id="frenzymath-archon"></a>[Archon](assessments/fr/frenzymath-archon.md) ([source](https://github.com/frenzymath/Archon)) | 2026-Q1 | 4/6 | 3/5 | 0 | 1 | 0 | `A A A(P) A — —` |
 | 3 | <a id="clawmanager"></a>[ClawManager](assessments/cl/clawmanager.md) ([source](https://github.com/Yuan-lab-LLM/ClawManager)) | 2026-Q1 | 4/6 | 3/5 | 0 | 0 | 0 | `A A A A — —` |
+| 3 | <a id="dimetron-pi-go"></a>[Pi Go](assessments/di/dimetron-pi-go.md) ([source](https://github.com/dimetron/pi-go)) | 2026-Q1 | 4/6 | 3/5 | 0 | 0 | 0 | `A A A A — —` |
 | 3 | <a id="autoresearchclaw"></a>[AutoResearchClaw](assessments/au/autoresearchclaw.md) ([source](https://github.com/aiming-lab/AutoResearchClaw)) | 2026-Q1 | 4/6 | 3/5 | 0 | 0 | 0 | `A — A A A —` |
 | 3 | <a id="clouds-coder"></a>[Clouds Coder](assessments/cl/clouds-coder.md) ([source](https://github.com/FonaTech/Clouds-Coder)) | 2026-Q1 | 4/6 | 3/5 | 1 | 1 | 0 | `A C A A A(P) —` |
 | 3 | <a id="paperclip"></a>[Paperclip](assessments/pa/paperclip.md) ([source](https://github.com/paperclipai/paperclip)) | 2026-Q1 | 4/6 | 3/5 | 0 | 2 | 0 | `A A A(P) A — P` |
