@@ -1401,3 +1401,4 @@ catalog_position|harness_id|project_name|repository|repository_created_at|source
 1400|dot|Dot|https://github.com/BasaltIsBetter/dot|2026-11-27T11:51:47Z|github-repository-search|443c6af5619aa59b799803e0f75501d4d8db9617|2026-11-30
 1401|oi|oi|https://github.com/egoist/oi|2026-11-29T17:20:04Z|github-repository-search|8dd4c80ab72cb823a6ee20a2d3e446b970303ba8|2026-11-30
 1402|q3code|q3code|https://github.com/notque/q3code|2026-11-29T18:00:17Z|github-repository-search|ca7c85bc9bccd7516ff016e23ad2401cc9f47abc|2026-11-30
+1403|entropy|Entropy|https://github.com/aagedal/entropy|2026-11-28T00:06:48Z|github-repository-search|cf12e13b4a13963737bb6a0f0817c25d108e0fc0|2026-11-30
