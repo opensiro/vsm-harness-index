@@ -1174,6 +1174,7 @@ Harness names link to canonical Index assessments; **source** links open the ups
 | 6 | <a id="infiagent"></a>[infiAgent](assessments/in/infiagent.md) ([source](https://github.com/polyuiislab/infiAgent)) | 2025-Q4 | 1/6 | 0/5 | 0 | 0 | 1 | `A — — — ? —` |
 | 6 | <a id="confucius-code-agent"></a>[Confucius Code Agent](assessments/co/confucius-code-agent.md) ([source](https://github.com/facebookresearch/cca-swebench)) | 2025-Q4 | 1/6 | 0/5 | 0 | 0 | 0 | `A — — — — —` |
 | 6 | <a id="wee-orchestrator"></a>[Wee-Orchestrator](assessments/we/wee-orchestrator.md) ([source](https://github.com/leprachuan/Wee-Orchestrator)) | 2025-Q4 | 1/6 | 0/5 | 1 | 1 | 0 | `A C P — — —` |
+| 6 | <a id="qqcode"></a>[QQcode](assessments/qq/qqcode.md) ([source](https://github.com/qnguyen3/qqcode)) | 2025-Q4 | 1/6 | 0/5 | 0 | 1 | 0 | `A — P — — —` |
 | 6 | <a id="cleo"></a>[CLEO](assessments/cl/cleo.md) ([source](https://github.com/kryptobaseddev/cleo)) | 2025-Q4 | 1/6 | 0/5 | 2 | 2 | 0 | `A C P — C(P) —` |
 | 6 | <a id="gitterm"></a>[GitTerm](assessments/gi/gitterm.md) ([source](https://github.com/OpeOginni/gitterm)) | 2025-Q4 | 1/6 | 0/5 | 1 | 0 | 0 | `A — C — — —` |
 | 6 | <a id="openclaw"></a>[OpenClaw](assessments/op/openclaw.md) ([source](https://github.com/openclaw/openclaw)) | 2025-Q4 | 1/6 | 0/5 | 2 | 1 | 0 | `A C C(P) — — —` |
