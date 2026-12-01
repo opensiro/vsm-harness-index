@@ -50,6 +50,7 @@ Harness names link to canonical Index assessments; **source** links open the ups
 | 3 | <a id="tram"></a>[Tram](assessments/tr/tram.md) ([source](https://github.com/taewooyo/tram)) | 2026-Q4 | 4/6 | 3/5 | 0 | 1 | 0 | `A A A(P) A — —` |
 | 3 | <a id="agentic-factory"></a>[Agentic Factory](assessments/ag/agentic-factory.md) ([source](https://github.com/bussard76/agentic-factory)) | 2026-Q4 | 4/6 | 3/5 | 0 | 2 | 0 | `A A A(P) A — P` |
 | 3 | <a id="mariomagdy-foreman"></a>[foreman](assessments/ma/mariomagdy-foreman.md) ([source](https://github.com/MarioMagdy/foreman)) | 2026-Q4 | 4/6 | 3/5 | 0 | 1 | 0 | `A A A(P) A — —` |
+| 3 | <a id="hivemill"></a>[Hivemill](assessments/hi/hivemill.md) ([source](https://github.com/volekerb/hivemill)) | 2026-Q4 | 4/6 | 3/5 | 0 | 2 | 0 | `A A A(P) A — P` |
 | 3 | <a id="devbox"></a>[DevBox](assessments/de/devbox.md) ([source](https://github.com/rudderlabs/devbox)) | 2026-Q4 | 4/6 | 3/5 | 0 | 0 | 0 | `A A A A — —` |
 | 3 | <a id="aris-agent"></a>[aris-agent](assessments/ar/aris-agent.md) ([source](https://github.com/tauhb/aris-agent)) | 2026-Q4 | 4/6 | 3/5 | 0 | 2 | 0 | `A A A — A(P) P` |
 | 3 | <a id="oasis"></a>[OASIS](assessments/oa/oasis.md) ([source](https://github.com/FAHTHIZ/oasis)) | 2026-Q4 | 4/6 | 3/5 | 0 | 0 | 0 | `A A A A — —` |
