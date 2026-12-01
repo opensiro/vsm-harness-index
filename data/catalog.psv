@@ -1425,3 +1425,4 @@ catalog_position|harness_id|project_name|repository|repository_created_at|source
 1424|codethon-cli|CodeThon CLI|https://github.com/zubershk/CodeThon-CLI|2026-05-27T00:10:18Z|github-repository-search|14e4e9f49079d53ab18673ea695e0abd68c2a622|2026-12-01
 1425|ae|ae|https://github.com/clemens33/ae|2026-02-14T20:32:45Z|github-repository-search|04c646b9f5c95898cd1944812c7929143f96e301|2026-12-01
 1426|roasbeef-loom|Loom|https://github.com/Roasbeef/loom|2026-08-23T23:06:35Z|github-repository-search|acbf853d0000171217d618e4b36b0b9693f02606|2026-12-01
+1427|casm|casm|https://github.com/michaloo/casm|2026-08-06T11:43:11Z|github-repository-search|5249830a052bc373e12d9719e14008f4ca72d962|2026-12-01
