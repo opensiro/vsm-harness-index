@@ -125,6 +125,7 @@ Harness names link to canonical Index assessments; **source** links open the ups
 | 3 | <a id="openjiuwen-core"></a>[openJiuwen Core](assessments/op/openjiuwen-core.md) ([source](https://github.com/openJiuwen-ai/agent-core)) | 2026-Q1 | 4/6 | 3/5 | 1 | 1 | 1 | `A C A A A(P) ?` |
 | 3 | <a id="scion"></a>[Scion](assessments/sc/scion.md) ([source](https://github.com/annex-ai/scion)) | 2026-Q1 | 4/6 | 3/5 | 1 | 0 | 0 | `A A A C A —` |
 | 3 | <a id="routa"></a>[Routa](assessments/ro/routa.md) ([source](https://github.com/phodal/routa)) | 2026-Q1 | 4/6 | 3/5 | 0 | 0 | 0 | `A A A A — —` |
+| 3 | <a id="ae"></a>[ae](assessments/ae/ae.md) ([source](https://github.com/clemens33/ae)) | 2026-Q1 | 4/6 | 3/5 | 0 | 2 | 0 | `A A A(P) A — P` |
 | 3 | <a id="agent-orchestrator"></a>[Agent Orchestrator](assessments/ag/agent-orchestrator.md) ([source](https://github.com/Untrivial-ai/agent-orchestrator)) | 2026-Q1 | 4/6 | 3/5 | 0 | 1 | 0 | `A A A(P) A — —` |
 | 3 | <a id="ai-coding-agents-orchestrator"></a>[AI Coding Agents Orchestrator](assessments/ai/ai-coding-agents-orchestrator.md) ([source](https://github.com/Open-Makers/ai-coding-agents-orchestrator)) | 2026-Q1 | 4/6 | 3/5 | 0 | 0 | 0 | `A A A A — —` |
 | 3 | <a id="squad"></a>[Squad](assessments/sq/squad.md) ([source](https://github.com/bradygaster/squad)) | 2026-Q1 | 4/6 | 3/5 | 0 | 2 | 0 | `A A A(P) A — P` |
