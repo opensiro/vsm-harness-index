@@ -672,6 +672,7 @@ Harness names link to canonical Index assessments; **source** links open the ups
 | 6 | <a id="piglet"></a>[Piglet](assessments/pi/piglet.md) ([source](https://github.com/mcpcpc/piglet)) | 2026-Q4 | 1/6 | 0/5 | 0 | 1 | 0 | `A — — — — P` |
 | 6 | <a id="omega"></a>[OMega](assessments/om/omega.md) ([source](https://github.com/code10/OMega)) | 2026-Q4 | 1/6 | 0/5 | 1 | 1 | 0 | `A — P C — —` |
 | 6 | <a id="raxol-agent"></a>[Raxol Agent](assessments/ra/raxol-agent.md) ([source](https://github.com/DROOdotFOO/raxol-agent)) | 2026-Q4 | 1/6 | 0/5 | 2 | 0 | 0 | `A — C — C —` |
+| 6 | <a id="pawagent"></a>[PawAgent](assessments/pa/pawagent.md) ([source](https://github.com/Phoeehnn/PawAgent)) | 2026-Q4 | 1/6 | 0/5 | 0 | 1 | 0 | `A — — — P —` |
 | 6 | <a id="runvil-harness"></a>[runvil-harness](assessments/ru/runvil-harness.md) ([source](https://github.com/cppalliance/runvil-harness)) | 2026-Q4 | 1/6 | 0/5 | 0 | 0 | 0 | `A — — — — —` |
 | 6 | <a id="uh-universal-harness"></a>[UH — Universal Harness](assessments/uh/uh-universal-harness.md) ([source](https://github.com/Antoine-Thomas/UH-Universal-Harness)) | 2026-Q4 | 1/6 | 0/5 | 0 | 2 | 0 | `A — P — — P` |
 | 6 | <a id="wittycode"></a>[WittyCode](assessments/wi/wittycode.md) ([source](https://github.com/WittyRyuji/WittyCode)) | 2026-Q4 | 1/6 | 0/5 | 0 | 0 | 0 | `A — — — — —` |

@@ -1428,3 +1428,4 @@ catalog_position|harness_id|project_name|repository|repository_created_at|source
 1427|casm|casm|https://github.com/michaloo/casm|2026-08-06T11:43:11Z|github-repository-search|5249830a052bc373e12d9719e14008f4ca72d962|2026-12-01
 1428|hivemill|Hivemill|https://github.com/volekerb/hivemill|2026-10-28T10:44:32Z|github-repository-search|9b5f449b212d188fc6235a8d758afe6ffa3ddd92|2026-12-01
 1429|q|q|https://github.com/coinerd/q|2026-04-07T22:32:32Z|github-repository-search|eab4715ce77e897849696388e151459106a7ba7d|2026-12-01
+1430|pawagent|PawAgent|https://github.com/Phoeehnn/PawAgent|2026-11-13T08:43:34Z|github-repository-search|f4af5f7c6bd6eead33d455ff8cc6a89d4436490f|2026-12-01
