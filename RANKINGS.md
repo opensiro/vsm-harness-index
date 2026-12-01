@@ -353,6 +353,7 @@ Harness names link to canonical Index assessments; **source** links open the ups
 | 5 | <a id="win7harness"></a>[WIN7Harness](assessments/wi/win7harness.md) ([source](https://github.com/MC5lan/WIN7Harness)) | 2026-Q4 | 2/6 | 1/5 | 0 | 0 | 0 | `A A — — — —` |
 | 5 | <a id="serra"></a>[Serra](assessments/se/serra.md) ([source](https://github.com/isacssw/serra)) | 2026-Q4 | 2/6 | 1/5 | 1 | 3 | 0 | `A C P A P P` |
 | 5 | <a id="atlas-ade"></a>[Atlas ADE](assessments/at/atlas-ade.md) ([source](https://github.com/The-Anthropocene/ade)) | 2026-Q4 | 2/6 | 1/5 | 2 | 2 | 0 | `A C P A — C(P)` |
+| 5 | <a id="ato"></a>[ATO](assessments/at/ato.md) ([source](https://github.com/Aias00/agent-task-orchestrator)) | 2026-Q4 | 2/6 | 1/5 | 2 | 3 | 0 | `A C C(P) A P P` |
 | 5 | <a id="towa"></a>[towa](assessments/to/towa.md) ([source](https://github.com/gfx-labs/towa)) | 2026-Q4 | 2/6 | 1/5 | 0 | 0 | 0 | `A A — — — —` |
 | 5 | <a id="pine"></a>[PINE](assessments/pi/pine.md) ([source](https://github.com/pmndre/pine)) | 2026-Q4 | 2/6 | 1/5 | 0 | 2 | 0 | `A A P — — P` |
 | 5 | <a id="weora"></a>[Weora](assessments/we/weora.md) ([source](https://github.com/yuzhiyang1/weora)) | 2026-Q4 | 2/6 | 1/5 | 2 | 2 | 1 | `A C A(P) C ? P` |
