@@ -886,6 +886,7 @@ Harness names link to canonical Index assessments; **source** links open the ups
 | 6 | <a id="phone-harness"></a>[Phone Harness](assessments/ph/phone-harness.md) ([source](https://github.com/ShawnPana/phone-harness)) | 2026-Q3 | 1/6 | 0/5 | 1 | 0 | 0 | `A C — — — —` |
 | 6 | <a id="ylva"></a>[Ylva](assessments/yl/ylva.md) ([source](https://github.com/manuel-koch/ylva)) | 2026-Q3 | 1/6 | 0/5 | 1 | 0 | 0 | `A C — — — —` |
 | 6 | <a id="pasclaude"></a>[PasClaude](assessments/pa/pasclaude.md) ([source](https://github.com/seanrobertwright/PasClaude)) | 2026-Q3 | 1/6 | 0/5 | 0 | 0 | 0 | `A — — — — —` |
+| 6 | <a id="casm"></a>[casm](assessments/ca/casm.md) ([source](https://github.com/michaloo/casm)) | 2026-Q3 | 1/6 | 0/5 | 1 | 1 | 1 | `A — C(P) ? — —` |
 | 6 | <a id="xoder"></a>[Xoder](assessments/xo/xoder.md) ([source](https://github.com/BANGHlxbackout/Xoder)) | 2026-Q3 | 1/6 | 0/5 | 0 | 0 | 0 | `A — — — — —` |
 | 6 | <a id="no-human"></a>[no_human](assessments/no/no-human.md) ([source](https://github.com/no-human-ai/no_human)) | 2026-Q3 | 1/6 | 0/5 | 2 | 3 | 0 | `A C P — C(P) P` |
 | 6 | <a id="oar"></a>[OAR](assessments/oa/oar.md) ([source](https://github.com/botiverse/oar)) | 2026-Q3 | 1/6 | 0/5 | 0 | 0 | 0 | `A — — — — —` |
