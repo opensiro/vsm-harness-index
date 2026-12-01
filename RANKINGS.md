@@ -812,6 +812,7 @@ Harness names link to canonical Index assessments; **source** links open the ups
 | 6 | <a id="agent01"></a>[Agent01](assessments/ag/agent01.md) ([source](https://github.com/Babe153/Agent01-from-Scratch)) | 2026-Q3 | 1/6 | 0/5 | 0 | 0 | 0 | `A — — — — —` |
 | 6 | <a id="agentharness-alexandrmotologa"></a>[AgentHarness](assessments/ag/agentharness-alexandrmotologa.md) ([source](https://github.com/alexandrmotologa/agent-harness)) | 2026-Q3 | 1/6 | 0/5 | 1 | 0 | 0 | `A — — C — —` |
 | 6 | <a id="pi-loop-studio-orchestra"></a>[pi-loop-studio-orchestra](assessments/pi/pi-loop-studio-orchestra.md) ([source](https://github.com/LEO001020/pi-loop-studio-orchestra)) | 2026-Q3 | 1/6 | 0/5 | 0 | 0 | 0 | `A — — — — —` |
+| 6 | <a id="formwork"></a>[Formwork](assessments/fo/formwork.md) ([source](https://github.com/makariim/formwork)) | 2026-Q3 | 1/6 | 0/5 | 3 | 3 | 0 | `A C C(P) C P P` |
 | 6 | <a id="zhi"></a>[Zhi](assessments/zh/zhi.md) ([source](https://github.com/mikemikimike/zhi)) | 2026-Q3 | 1/6 | 0/5 | 1 | 0 | 0 | `A — — C — —` |
 | 6 | <a id="hazzel"></a>[Hazzel](assessments/ha/hazzel.md) ([source](https://github.com/mukundzha/hazzel)) | 2026-Q3 | 1/6 | 0/5 | 0 | 0 | 1 | `A — — ? — —` |
 | 6 | <a id="marvis"></a>[Marvis](assessments/ma/marvis.md) ([source](https://github.com/meloer101/Marvis-codingAgent)) | 2026-Q3 | 1/6 | 0/5 | 0 | 0 | 0 | `A — — — — —` |
