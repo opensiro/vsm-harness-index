@@ -23,6 +23,7 @@ Harness names link to canonical Index assessments; **source** links open the ups
 | 2 | <a id="nightgauge"></a>[Nightgauge](assessments/ni/nightgauge.md) ([source](https://github.com/nightgauge/nightgauge)) | 2026-Q3 | 5/6 | 4/5 | 0 | 1 | 0 | `A A A(P) A A —` |
 | 2 | <a id="codesmith"></a>[CodeSmith](assessments/co/codesmith.md) ([source](https://github.com/camilesing/CodeSmith)) | 2026-Q2 | 5/6 | 4/5 | 0 | 1 | 0 | `A A A(P) A A —` |
 | 2 | <a id="dao-code"></a>[Dao Code](assessments/da/dao-code.md) ([source](https://github.com/tigicion/dao-code)) | 2026-Q2 | 5/6 | 4/5 | 0 | 0 | 0 | `A A A A A —` |
+| 2 | <a id="bunny-byte"></a>[Bunny Byte](assessments/bu/bunny-byte.md) ([source](https://github.com/LISAooo1234/Bunny-Byte)) | 2026-Q2 | 5/6 | 4/5 | 0 | 1 | 0 | `A A A A A P` |
 | 2 | <a id="tigrimosr"></a>[TigrimOSR](assessments/ti/tigrimosr.md) ([source](https://github.com/Sompote/TigrimOSR)) | 2026-Q2 | 5/6 | 4/5 | 0 | 1 | 0 | `A A A A A(P) —` |
 | 2 | <a id="codemini-cli"></a>[Codemini CLI](assessments/co/codemini-cli.md) ([source](https://github.com/havingautism/Codemini-CLI)) | 2026-Q1 | 5/6 | 4/5 | 0 | 2 | 0 | `A A A(P) A A(P) —` |
 | 2 | <a id="octos"></a>[Octos](assessments/oc/octos.md) ([source](https://github.com/octos-org/octos)) | 2026-Q1 | 5/6 | 4/5 | 0 | 2 | 0 | `A A A(P) A A P` |
