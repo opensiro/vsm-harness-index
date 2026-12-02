@@ -3,7 +3,7 @@ harness_id: formwork
 project_name: Formwork
 repository: https://github.com/makariim/formwork
 review_ref: 11cf438ccad29a5f4f64e575552bcec3dd34e61f
-reviewed_at: 2026-12-01
+reviewed_at: 2026-12-02
 generated_profile_version: 0.2.4
 generated_assessment_procedure_version: 0.3.8
 profile_version: 0.2.4
@@ -30,7 +30,7 @@ autonomy_s5: P
 - First-party operating / deployment modes considered: Installed Claude Code project, split briefs and parallel lanes, operator-controlled project.
 - Recursion level: One project; no nested viable organization assumed.
 - Reviewed revision: 11cf438ccad29a5f4f64e575552bcec3dd34e61f
-- Observation date: 2026-12-01
+- Observation date: 2026-12-02
 - Generated Profile version: 0.2.4
 - Generated Methodology version: 0.3.8
 - Current Profile version: 0.2.4
@@ -135,11 +135,12 @@ Working sessions deliver a brief; specialist agents edit and test within role bo
 - Supporting / enforcement mechanisms: Upstream commit and licence records, skill-provenance check, role generator and generated-current check.
 - Closure path: Operator selects upstream change or accepts role brief; installation regenerates runtime role definitions and checks them, making capability available for later work.
 - Boundary reachability: Skill binding on Claude Code and role generation are first-party kit operations.
-- Why this is / is not agent-owned: The shipped method explicitly leaves selection to a person; no autonomous external adaptation decision demonstrated.
+- Why this is / is not agent-owned: Same-ref re-review (2026-12-02, [Index #3733](https://github.com/opensiro/vsm-harness-index/issues/3733)) retains P. The project-role constructor exposes general role ownership and tools, and the skill recipe exposes an S4-specific parent selection/install path. Neither exposes a distinct supported autonomous adaptation decision owner. A developer could compose a project role to compare vetted candidate revisions and recommend retain/update; the core rules permit reversible choices but reserve consequential decisions that determine later work. The native brief forbids undecided decisions, the director stops for the human's decision, and the report requires human acceptance before closure. A role choosing a reversible staging option is not yet a binding S4 commitment; later skill binding after a human-selected update demonstrates P, not C. A custom role plus a new delegation policy could be hypothesized, but is not evidence that the first-party boundary already supports that autonomous mode.
 - Evidence: [formwork/bring-a-skill.md L10-L36](https://github.com/makariim/formwork/blob/11cf438ccad29a5f4f64e575552bcec3dd34e61f/formwork/bring-a-skill.md#L10-L36); [formwork/bring-a-skill.md L63-L111](https://github.com/makariim/formwork/blob/11cf438ccad29a5f4f64e575552bcec3dd34e61f/formwork/bring-a-skill.md#L63-L111); [formwork/roles/HOW-TO-ADD-A-ROLE.md L5-L26](https://github.com/makariim/formwork/blob/11cf438ccad29a5f4f64e575552bcec3dd34e61f/formwork/roles/HOW-TO-ADD-A-ROLE.md#L5-L26); [formwork/roles/method/director.md L108-L117](https://github.com/makariim/formwork/blob/11cf438ccad29a5f4f64e575552bcec3dd34e61f/formwork/roles/method/director.md#L108-L117).
+- Additional same-ref evidence: [Core decision rule](https://github.com/makariim/formwork/blob/11cf438ccad29a5f4f64e575552bcec3dd34e61f/formwork/rules/core.md#L29-L44); [project brief authority](https://github.com/makariim/formwork/blob/11cf438ccad29a5f4f64e575552bcec3dd34e61f/formwork/templates/brief.md#L74-L88); [human report acceptance](https://github.com/makariim/formwork/blob/11cf438ccad29a5f4f64e575552bcec3dd34e61f/formwork/templates/report.md#L47-L67); [director decision boundary](https://github.com/makariim/formwork/blob/11cf438ccad29a5f4f64e575552bcec3dd34e61f/formwork/roles/method/director.md#L16-L28); [project role template](https://github.com/makariim/formwork/blob/11cf438ccad29a5f4f64e575552bcec3dd34e61f/formwork/roles/TEMPLATE.md#L1-L31); [skill provenance checker scope](https://github.com/makariim/formwork/blob/11cf438ccad29a5f4f64e575552bcec3dd34e61f/formwork/check/checks/skill-provenance#L6-L26); [current-control rulings versus direction](https://github.com/makariim/formwork/blob/11cf438ccad29a5f4f64e575552bcec3dd34e61f/formwork/operations/README.md#L165-L178); [human-started loop](https://github.com/makariim/formwork/blob/11cf438ccad29a5f4f64e575552bcec3dd34e61f/formwork/loop.md#L3-L36).
 - Basis: explicit
 - Confidence: Medium
-- Caveats: No automatic external skill catalogue or fetcher; product research and maintainer dogfood are not credited.
+- Caveats: No automatic external skill catalogue or fetcher; product research and maintainer dogfood are not credited. Static native-composition counterfactual only: keep current role generator, checks, brief and report machinery but remove the hypothesized adaptation selector; the supported human choice and installation path still works. Removing the human's decisive update choice instead leaves no source-established lawful substitute. A positive C(P) witness would need a first-party supported project-role/brief configuration in which an agent can make and effect either update or retain under predelegated scope, with a returned capability/S3 disposition and no human per-revision selection. Generic role composition and local hash checks are insufficient; no prototype or live Claude Code test performed.
 - External distinction: New external skill revisions and capability needs not met by existing roles.
 - Future / prospective distinction: New capability serves later briefs rather than correcting the current artifact.
 - Adaptation option generated: Director drafts new role; operator evaluates candidate upstream skill or revision.
@@ -174,5 +175,5 @@ Repeated failure, unresolved overlapping work, missing reviewer and red checks h
 
 ## Evidence gaps
 
-Static source and distribution review only. No live Claude Code runs or upstream test execution; no independent autonomous control loop inferred from role instructions. Other runtime adapters are not credited with equivalent enforcement.
+Static source and distribution review only. No live Claude Code runs or upstream test execution; no independent autonomous control loop inferred from role instructions. Other runtime adapters are not credited with equivalent enforcement. Same-ref source re-review retains the six-function vector; no independently executed secondary assessment or native integration test is claimed.
 
