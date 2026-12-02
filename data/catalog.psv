@@ -1432,3 +1432,4 @@ catalog_position|harness_id|project_name|repository|repository_created_at|source
 1431|ato|ATO|https://github.com/Aias00/agent-task-orchestrator|2026-11-16T03:17:00Z|github-repository-search|08d7cfa33d8400da2c56406cd1f5f3d93c221bc0|2026-12-01
 1432|formwork|Formwork|https://github.com/makariim/formwork|2026-09-09T20:32:44Z|github-repository-search|11cf438ccad29a5f4f64e575552bcec3dd34e61f|2026-12-01
 1433|proof-harness|Proof Harness|https://github.com/dionyziuz/proof_harness|2026-10-16T09:35:54Z|github-repository-search|ccd9ac4998666303aac7a293df471be0332404ae|2026-12-02
+1434|mash|mash|https://github.com/diffen/mash-harness|2026-11-28T08:00:23Z|github-repository-search|9ff8e4a77cdacd983fa73990f1dcf824536ce869|2026-12-02
