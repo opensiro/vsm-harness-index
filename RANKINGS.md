@@ -184,6 +184,7 @@ Harness names link to canonical Index assessments; **source** links open the ups
 | 4 | <a id="crossagents"></a>[CrossAgents](assessments/cr/crossagents.md) ([source](https://github.com/L1nkkkk/CrossAgents)) | 2026-Q4 | 3/6 | 2/5 | 1 | 1 | 0 | `A C A(P) A — —` |
 | 4 | <a id="luma-harness"></a>[Luma Harness](assessments/lu/luma-harness.md) ([source](https://github.com/Gavriel-lab/luma-harness)) | 2026-Q4 | 3/6 | 2/5 | 0 | 0 | 0 | `A — A A — —` |
 | 4 | <a id="tkcode"></a>[TKCode](assessments/tk/tkcode.md) ([source](https://github.com/AtomUICommunity/TKCode)) | 2026-Q4 | 3/6 | 2/5 | 0 | 0 | 0 | `A A A — — —` |
+| 4 | <a id="proof-harness"></a>[Proof Harness](assessments/pr/proof-harness.md) ([source](https://github.com/dionyziuz/proof_harness)) | 2026-Q4 | 3/6 | 2/5 | 0 | 1 | 0 | `A — P A A —` |
 | 4 | <a id="pipaya"></a>[pipaya](assessments/pi/pipaya.md) ([source](https://github.com/dohwi/pipaya)) | 2026-Q4 | 3/6 | 2/5 | 0 | 1 | 0 | `A A A(P) — — —` |
 | 4 | <a id="agent-rokartur"></a>[agent (rokartur)](assessments/ag/agent-rokartur.md) ([source](https://github.com/rokartur/agent)) | 2026-Q4 | 3/6 | 2/5 | 1 | 0 | 0 | `A C A A — —` |
 | 4 | <a id="auto-research-agent"></a>[Auto-research agent](assessments/au/auto-research-agent.md) ([source](https://github.com/rohanarun/Auto-research-agent)) | 2026-Q4 | 3/6 | 2/5 | 1 | 2 | 0 | `A A A(P) C — P` |
