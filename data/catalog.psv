@@ -1436,3 +1436,4 @@ catalog_position|harness_id|project_name|repository|repository_created_at|source
 1435|lasso|Lasso|https://github.com/elanmed/lasso|2026-02-17T16:10:17Z|github-repository-search|b8f2a21a3f48b7637f0682eb99f222d5a0781b9a|2026-12-02
 1436|litemiyu|LiteMiyu|https://github.com/miyu-agent/litemiyu|2026-11-20T01:37:30Z|github-repository-search|e20509e243b55aac807b7d7ed0d45cde60262d66|2026-12-02
 1437|concord|Concord|https://github.com/bqp007/concord-agent-harness|2026-11-20T08:36:27Z|github-repository-search|b7cc249fd2c701a96033d5f7bfa5bfe23e7eccfd|2026-12-02
+1438|lovia|Lovia|https://github.com/cymoo/lovia|2026-05-22T17:52:11Z|github-repository-search|6d6714611241c735e5c2da3cd317dd83d3cbc45a|2026-12-03
