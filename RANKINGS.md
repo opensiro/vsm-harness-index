@@ -592,6 +592,7 @@ Harness names link to canonical Index assessments; **source** links open the ups
 | 5 | <a id="openhuman"></a>[OpenHuman](assessments/op/openhuman.md) ([source](https://github.com/tinyhumansai/openhuman)) | 2026-Q1 | 2/6 | 1/5 | 1 | 0 | 3 | `A C A ? ? ?` |
 | 5 | <a id="utah"></a>[Utah](assessments/ut/utah.md) ([source](https://github.com/inngest/utah)) | 2026-Q1 | 2/6 | 1/5 | 0 | 0 | 0 | `A — — — A —` |
 | 5 | <a id="animaworks"></a>[AnimaWorks](assessments/an/animaworks.md) ([source](https://github.com/xuiltul/animaworks)) | 2026-Q1 | 2/6 | 1/5 | 0 | 0 | 4 | `A ? A ? ? ?` |
+| 5 | <a id="lasso"></a>[Lasso](assessments/la/lasso.md) ([source](https://github.com/elanmed/lasso)) | 2026-Q1 | 2/6 | 1/5 | 0 | 0 | 0 | `A — A — — —` |
 | 5 | <a id="codebot"></a>[Codebot](assessments/co/codebot.md) ([source](https://github.com/voocel/codebot)) | 2026-Q1 | 2/6 | 1/5 | 1 | 0 | 0 | `A C A — — —` |
 | 5 | <a id="agent-orchestrator-stefan1294"></a>[Agent Orchestrator (tracks)](assessments/ag/agent-orchestrator-stefan1294.md) ([source](https://github.com/stefan1294/agent-orchestrator)) | 2026-Q1 | 2/6 | 1/5 | 2 | 1 | 0 | `A C C(P) A — —` |
 | 5 | <a id="fleetq"></a>[FleetQ](assessments/fl/fleetq.md) ([source](https://github.com/escapeboy/agent-fleet-o)) | 2026-Q1 | 2/6 | 1/5 | 2 | 1 | 0 | `A C A C P —` |
