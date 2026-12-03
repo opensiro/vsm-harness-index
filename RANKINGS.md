@@ -158,6 +158,7 @@ Harness names link to canonical Index assessments; **source** links open the ups
 | 4 | <a id="zeroburn"></a>[ZeroBurn](assessments/ze/zeroburn.md) ([source](https://github.com/thoufeeque22/zeroburn)) | 2026-Q4 | 3/6 | 2/5 | 1 | 1 | 1 | `A C A(P) A ? —` |
 | 4 | <a id="argentgo"></a>[argentgo](assessments/ar/argentgo.md) ([source](https://github.com/2118505078xyh1/argentgo)) | 2026-Q4 | 3/6 | 2/5 | 1 | 1 | 0 | `A A A C — P` |
 | 4 | <a id="orchestrix"></a>[Orchestrix](assessments/or/orchestrix.md) ([source](https://github.com/aswin-kevin/orchestrix)) | 2026-Q4 | 3/6 | 2/5 | 0 | 1 | 0 | `A A A — — P` |
+| 4 | <a id="zero-harness"></a>[zero-harness](assessments/ze/zero-harness.md) ([source](https://github.com/devinjones812/zero-harness)) | 2026-Q4 | 3/6 | 2/5 | 0 | 2 | 0 | `A A P A P —` |
 | 4 | <a id="hadal"></a>[Hadal](assessments/ha/hadal.md) ([source](https://github.com/T-Crypt/hadal)) | 2026-Q4 | 3/6 | 2/5 | 1 | 2 | 0 | `A C A(P) A P —` |
 | 4 | <a id="wenninghan-omniharness"></a>[OmniHarness](assessments/we/wenninghan-omniharness.md) ([source](https://github.com/WenNinghan/OmniHarness)) | 2026-Q4 | 3/6 | 2/5 | 0 | 1 | 0 | `A A P A — —` |
 | 4 | <a id="penharness"></a>[PenHarness](assessments/pe/penharness.md) ([source](https://github.com/morphllm/PenHarness)) | 2026-Q4 | 3/6 | 2/5 | 0 | 1 | 1 | `A A A(P) ? — —` |
