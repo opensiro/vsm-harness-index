@@ -460,6 +460,7 @@ Harness names link to canonical Index assessments; **source** links open the ups
 | 5 | <a id="primusclaw"></a>[PrimusClaw](assessments/pr/primusclaw.md) ([source](https://github.com/AMD-AGI/PrimusClaw)) | 2026-Q3 | 2/6 | 1/5 | 1 | 0 | 0 | `A — C — A —` |
 | 5 | <a id="pibot"></a>[pibot](assessments/pi/pibot.md) ([source](https://github.com/glebis/pibot)) | 2026-Q3 | 2/6 | 1/5 | 1 | 3 | 0 | `A — P C A(P) P` |
 | 5 | <a id="agent-from-scratch"></a>[Agent From Scratch](assessments/ag/agent-from-scratch.md) ([source](https://github.com/liiiiiiiiil/coding-agent-from-scratch)) | 2026-Q3 | 2/6 | 1/5 | 0 | 0 | 0 | `A — — A — —` |
+| 5 | <a id="wombat-go"></a>[Wombat Go](assessments/wo/wombat-go.md) ([source](https://github.com/hoobean1996/wombat-go)) | 2026-Q3 | 2/6 | 1/5 | 0 | 1 | 0 | `A — P A — —` |
 | 5 | <a id="recuris"></a>[Recuris](assessments/re/recuris.md) ([source](https://github.com/Gen-Verse/Recuris)) | 2026-Q3 | 2/6 | 1/5 | 0 | 0 | 0 | `A — — — A —` |
 | 5 | <a id="shelracode"></a>[ShelraCode](assessments/sh/shelracode.md) ([source](https://github.com/Shelra/ShelraCode)) | 2026-Q3 | 2/6 | 1/5 | 0 | 0 | 0 | `A — — A — —` |
 | 5 | <a id="mission-control"></a>[Mission Control](assessments/mi/mission-control.md) ([source](https://github.com/CosmonautJones/mission-control)) | 2026-Q3 | 2/6 | 1/5 | 1 | 1 | 0 | `A — C(P) A — —` |
