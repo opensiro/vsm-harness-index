@@ -75,6 +75,7 @@ Harness names link to canonical Index assessments; **source** links open the ups
 | 3 | <a id="kander"></a>[Kander](assessments/ka/kander.md) ([source](https://github.com/dualface/kander)) | 2026-Q3 | 4/6 | 3/5 | 0 | 2 | 0 | `A A A(P) A — P` |
 | 3 | <a id="alphacode"></a>[AlphaCode](assessments/al/alphacode.md) ([source](https://github.com/dragonked2/alphacode)) | 2026-Q3 | 4/6 | 3/5 | 0 | 0 | 0 | `A A A A — —` |
 | 3 | <a id="horse-code"></a>[Horse Code](assessments/ho/horse-code.md) ([source](https://github.com/hizliemre/horse-code)) | 2026-Q3 | 4/6 | 3/5 | 0 | 2 | 0 | `A A P A A P` |
+| 3 | <a id="tole"></a>[tole](assessments/to/tole.md) ([source](https://github.com/codecoradev/tole)) | 2026-Q3 | 4/6 | 3/5 | 0 | 1 | 0 | `A A A A P —` |
 | 3 | <a id="frontieragent"></a>[FrontierAgent](assessments/fr/frontieragent.md) ([source](https://github.com/ApodexAI/FrontierAgent)) | 2026-Q3 | 4/6 | 3/5 | 0 | 0 | 0 | `A A A A — —` |
 | 3 | <a id="orch-guria-studio"></a>[Orch (Guria Studio)](assessments/or/orch-guria-studio.md) ([source](https://github.com/Guria-Studio/orch)) | 2026-Q3 | 4/6 | 3/5 | 0 | 1 | 0 | `A A P A A —` |
 | 3 | <a id="kot"></a>[KOT](assessments/ko/kot.md) ([source](https://github.com/Loqira-Labs/agentkot)) | 2026-Q3 | 4/6 | 3/5 | 0 | 0 | 0 | `A A A A — —` |
