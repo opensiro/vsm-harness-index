@@ -1441,3 +1441,4 @@ catalog_position|harness_id|project_name|repository|repository_created_at|source
 1440|anyswarm|AnySwarm|https://github.com/AnySwarm/anyswarm|2026-10-17T13:36:37Z|github-repository-search|fc813766544bda53e602a0c38d1f2515f24aa228|2026-12-03
 1441|mecha|Mecha|https://github.com/ljchang/mecha|2026-08-02T18:34:01Z|github-repository-search|d1db21a6a787ad871fb0c87bbf8468ddebd0707d|2026-12-03
 1442|smolpaw|smolpaw|https://github.com/aurora7795/smolpaw|2026-10-23T22:13:07Z|github-repository-search|344106fb87fc1ac7482f729cde2a41abc72b78df|2026-12-03
+1443|freehand|FreeHand|https://github.com/microsoft/FreeHand|2026-11-17T09:07:41Z|github-repository-search|ba4c0a5cd185b03b1cec4a973429ff9d2a06ff0f|2026-12-03
