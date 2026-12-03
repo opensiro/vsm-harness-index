@@ -1434,3 +1434,4 @@ catalog_position|harness_id|project_name|repository|repository_created_at|source
 1433|proof-harness|Proof Harness|https://github.com/dionyziuz/proof_harness|2026-10-16T09:35:54Z|github-repository-search|ccd9ac4998666303aac7a293df471be0332404ae|2026-12-02
 1434|mash|mash|https://github.com/diffen/mash-harness|2026-11-28T08:00:23Z|github-repository-search|9ff8e4a77cdacd983fa73990f1dcf824536ce869|2026-12-02
 1435|lasso|Lasso|https://github.com/elanmed/lasso|2026-02-17T16:10:17Z|github-repository-search|b8f2a21a3f48b7637f0682eb99f222d5a0781b9a|2026-12-02
+1436|litemiyu|LiteMiyu|https://github.com/miyu-agent/litemiyu|2026-11-20T01:37:30Z|github-repository-search|e20509e243b55aac807b7d7ed0d45cde60262d66|2026-12-02
