@@ -1364,3 +1364,4 @@ catalog_position|harness_id|signature
 1451|nanqiaomi-auto-harness|Worktree-scoped child agents return live task outcomes to a root or operator that can cancel commitments, while a configurable verifier feeds workspace failures back and the operator can adopt eval-informed skills.
 1452|restate-harness|A journaled root run can switch its active specialist or cancel pending work, while composed races suppress redundant branches and a separate evaluator returns artifact-level corrections.
 1453|rheech-harness|Installed review skills reconcile conflicting independent worker findings, regulate document queue commitments with user-controlled exceptions, and require fresh post-edit reviewers before strict closure.
+1454|hearth|A Rust event-log agent executes model-selected tools; revision-checked team task claims reject competing ownership, and an operator can stop outstanding workers or retry incomplete tasks from the team board.
