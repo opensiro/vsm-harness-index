@@ -1456,3 +1456,4 @@ catalog_position|harness_id|project_name|repository|repository_created_at|source
 1455|chaty|Chaty|https://github.com/Fangyuan025/Chaty|2026-06-04T20:07:22Z|github-repository-search|c7600c821aa7f6c84410f83f4615adad8b543f99|2026-12-04
 1456|pyharness|pyharness|https://github.com/Onenightcarnival/pyharness|2026-10-29T17:13:03Z|github-repository-search|c1851cec619ec2fcc34be44445cb61bd10da2ae4|2026-12-04
 1457|vera-harness|Vera Harness|https://github.com/Aiden-ML/Vera-Harness|2026-11-18T04:06:32Z|github-repository-search|f8c21e97230aa7092f6f6cf905d2f134416ec47c|2026-12-04
+1458|stardust-agent|Stardust Agent|https://github.com/zds-xiaoxin/stardust|2026-11-25T12:17:04Z|github-repository-search|91d714dbeea35730162ac6c81b148f831b09f5aa|2026-12-04

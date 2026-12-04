@@ -673,6 +673,7 @@ Harness names link to canonical Index assessments; **source** links open the ups
 | 6 | <a id="mission-agent"></a>[mission-agent](assessments/mi/mission-agent.md) ([source](https://github.com/Gabriele333/mission-agent)) | 2026-Q4 | 1/6 | 0/5 | 0 | 1 | 0 | `A — P — — —` |
 | 6 | <a id="vieforge"></a>[VieForge](assessments/vi/vieforge.md) ([source](https://github.com/vieforge/vieforge)) | 2026-Q4 | 1/6 | 0/5 | 1 | 0 | 0 | `A C — — — —` |
 | 6 | <a id="tern-sanyam-wadhwa"></a>[Tern (Sanyam Wadhwa)](assessments/te/tern-sanyam-wadhwa.md) ([source](https://github.com/SanyamWadhwa07/tern)) | 2026-Q4 | 1/6 | 0/5 | 1 | 0 | 0 | `A — — C — —` |
+| 6 | <a id="stardust-agent"></a>[Stardust Agent](assessments/st/stardust-agent.md) ([source](https://github.com/zds-xiaoxin/stardust)) | 2026-Q4 | 1/6 | 0/5 | 1 | 1 | 0 | `A C P — — —` |
 | 6 | <a id="xarencode"></a>[XarenCode](assessments/xa/xarencode.md) ([source](https://github.com/adamelhadrii/xarencode)) | 2026-Q4 | 1/6 | 0/5 | 0 | 0 | 0 | `A — — — — —` |
 | 6 | <a id="overseer"></a>[overseer](assessments/ov/overseer.md) ([source](https://github.com/Ephasme/overseer)) | 2026-Q4 | 1/6 | 0/5 | 0 | 0 | 0 | `A — — — — —` |
 | 6 | <a id="kvalah"></a>[kvalah](assessments/kv/kvalah.md) ([source](https://github.com/AranAragan/kvalah)) | 2026-Q4 | 1/6 | 0/5 | 0 | 1 | 0 | `A — — — P —` |
