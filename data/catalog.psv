@@ -1450,4 +1450,5 @@ catalog_position|harness_id|project_name|repository|repository_created_at|source
 1449|werkbank|Werkbank|https://github.com/juandroo1/werkbank|2026-12-03T19:24:54Z|github-repository-search|3b4bf9b07064a2cff776c8132d8d2593d8b63902|2026-12-04
 1450|oxide-code|oxide-code|https://github.com/hakulab/oxide-code|2026-04-01T07:42:21Z|github-repository-search|22c4a7dcc0e4dfac1b2b2e9e30fcb9492057107e|2026-12-03
 1451|nanqiaomi-auto-harness|NanQiaoMi Auto Harness|https://github.com/NanQiaoMi/auto-harness|2026-11-14T05:03:43Z|github-repository-search|2312f076a69353d3e0581d3fbb32c2a6a60cb61f|2026-12-04
-1452|rheech-harness|Rheech Harness|https://github.com/rheech22/harness|2026-11-08T14:53:49Z|github-repository-search|6d550f00bc0283c67783fb4f15f4297503f0b24d|2026-12-04
+1452|restate-harness|Restate Harness|https://github.com/restatedev/harness|2026-09-18T10:50:06Z|github-repository-search|08706de553d4f84131df4d8d1559de739aa6e592|2026-12-04
+1453|rheech-harness|Rheech Harness|https://github.com/rheech22/harness|2026-11-08T14:53:49Z|github-repository-search|6d550f00bc0283c67783fb4f15f4297503f0b24d|2026-12-04
