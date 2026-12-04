@@ -1448,3 +1448,4 @@ catalog_position|harness_id|project_name|repository|repository_created_at|source
 1447|jas-agent|jas-agent|https://github.com/jasonli0226/jas-agent|2026-10-27T17:43:45Z|github-repository-search|57a525ccc0489c3a669f747607e26dcab0ca4ef7|2026-12-03
 1448|matthew-jiang-rho|Matthew Jiang Rho|https://github.com/matthewyjiang/rho|2026-06-21T06:30:54Z|github-repository-search|2a1b74fb86b53964081334b12c9abe8eb4d60881|2026-12-03
 1449|werkbank|Werkbank|https://github.com/juandroo1/werkbank|2026-12-03T19:24:54Z|github-repository-search|3b4bf9b07064a2cff776c8132d8d2593d8b63902|2026-12-04
+1450|oxide-code|oxide-code|https://github.com/hakulab/oxide-code|2026-04-01T07:42:21Z|github-repository-search|22c4a7dcc0e4dfac1b2b2e9e30fcb9492057107e|2026-12-03
