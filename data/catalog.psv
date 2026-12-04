@@ -1458,3 +1458,4 @@ catalog_position|harness_id|project_name|repository|repository_created_at|source
 1457|vera-harness|Vera Harness|https://github.com/Aiden-ML/Vera-Harness|2026-11-18T04:06:32Z|github-repository-search|f8c21e97230aa7092f6f6cf905d2f134416ec47c|2026-12-04
 1458|stardust-agent|Stardust Agent|https://github.com/zds-xiaoxin/stardust|2026-11-25T12:17:04Z|github-repository-search|91d714dbeea35730162ac6c81b148f831b09f5aa|2026-12-04
 1459|sillage|Sillage|https://github.com/MarlBurroW/sillage|2026-07-27T22:27:36Z|github-repository-search|9be520a35be61cae3e0c5bfa1573d1d6cac9f8c9|2026-12-04
+1460|oh-my-crab|oh-my-crab|https://github.com/JoakimCarlsson/oh-my-crab|2026-11-02T19:12:04Z|github-repository-search|60d79c1c64482a6f6545530b509e13291ed017a5|2026-12-04
