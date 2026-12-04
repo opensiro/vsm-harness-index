@@ -207,6 +207,7 @@ Harness names link to canonical Index assessments; **source** links open the ups
 | 4 | <a id="feather"></a>[Feather](assessments/fe/feather.md) ([source](https://github.com/paper-instruments/feather-train)) | 2026-Q3 | 3/6 | 2/5 | 0 | 0 | 0 | `A A A — — —` |
 | 4 | <a id="termagent"></a>[TermAgent](assessments/te/termagent.md) ([source](https://github.com/whoops-1/termagent)) | 2026-Q3 | 3/6 | 2/5 | 0 | 1 | 0 | `A A A(P) — — —` |
 | 4 | <a id="bise"></a>[bise](assessments/bi/bise.md) ([source](https://github.com/gvergnaud/bise)) | 2026-Q3 | 3/6 | 2/5 | 0 | 1 | 0 | `A A A(P) — — —` |
+| 4 | <a id="broco"></a>[broco](assessments/br/broco.md) ([source](https://github.com/yanauto/broco)) | 2026-Q3 | 3/6 | 2/5 | 1 | 2 | 0 | `A C A(P) A P —` |
 | 4 | <a id="agentharness-oklahomawhore"></a>[AgentHarness](assessments/ag/agentharness-oklahomawhore.md) ([source](https://github.com/Oklahomawhore/AgentHarness)) | 2026-Q3 | 3/6 | 2/5 | 0 | 0 | 0 | `A A A — — —` |
 | 4 | <a id="suisuicode"></a>[SuisuiCode](assessments/su/suisuicode.md) ([source](https://github.com/Yangtianspike/suisui-code)) | 2026-Q3 | 3/6 | 2/5 | 1 | 0 | 0 | `A C A — A —` |
 | 4 | <a id="codeleveler"></a>[CodeLeveler](assessments/co/codeleveler.md) ([source](https://github.com/dengmengmian/CodeLeveler)) | 2026-Q3 | 3/6 | 2/5 | 0 | 0 | 0 | `A A — A — —` |
