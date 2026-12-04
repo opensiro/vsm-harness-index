@@ -6,6 +6,7 @@ Harness names link to canonical Index assessments; **source** links open the ups
 
 | Harness | Period | S1 | S2 | S3 | S3* | S4 | S5 | Signature |
 | --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| <a id="werkbank"></a>[Werkbank](assessments/we/werkbank.md) ([source](https://github.com/juandroo1/werkbank)) | 2026-Q4 | A | — | P | — | — | — | A native .NET coding loop chooses sandboxed tools from observations; the session operator can revise permission modes and redirect work using live progress and cumulative usage, while benchmark plans stay outside runtime ownership. |
 | <a id="long"></a>[Long](assessments/lo/long.md) ([source](https://github.com/yululiangcmr222-del/long)) | 2026-Q4 | A | — | P | — | — | — | A localhost coding loop keeps its original transcript during compaction and gives the session operator a run-bound recovery decision when tool effects are uncertain. |
 | <a id="rewind"></a>[Rewind](assessments/re/rewind.md) ([source](https://github.com/Venu005/rewind)) | 2026-Q4 | A | — | — | A | — | — | Recorded coding trials can be replayed or forked from snapshots. A separate rubric judge reads sandbox diffs, and a configured baseline carries its verdict into a CI regression gate. |
 | <a id="oi"></a>[oi](assessments/oi/oi.md) ([source](https://github.com/egoist/oi)) | 2026-Q4 | A | A | A(P) | — | — | — | A root coding agent selects worktree isolation for parallel writers and can steer or cancel current child tasks. The interactive operator can inspect the same cohort and cancel work directly. |
