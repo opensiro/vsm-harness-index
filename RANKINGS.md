@@ -391,6 +391,7 @@ Harness names link to canonical Index assessments; **source** links open the ups
 | 5 | <a id="agent-harness-lab"></a>[Agent Harness Lab](assessments/ag/agent-harness-lab.md) ([source](https://github.com/mihazs/agent-harness-lab)) | 2026-Q4 | 2/6 | 1/5 | 1 | 1 | 0 | `A — C(P) A — —` |
 | 5 | <a id="bread-companion"></a>[Bread Companion](assessments/br/bread-companion.md) ([source](https://github.com/ZJUZhiyuCai/bread-companion)) | 2026-Q4 | 2/6 | 1/5 | 0 | 0 | 0 | `A — — A — —` |
 | 5 | <a id="herdsman"></a>[herdsman](assessments/he/herdsman.md) ([source](https://github.com/jirathip-dev/herdsman)) | 2026-Q4 | 2/6 | 1/5 | 1 | 1 | 0 | `A C P A — —` |
+| 5 | <a id="pyharness"></a>[pyharness](assessments/py/pyharness.md) ([source](https://github.com/Onenightcarnival/pyharness)) | 2026-Q4 | 2/6 | 1/5 | 1 | 2 | 0 | `A C P — A(P) —` |
 | 5 | <a id="beyon-control-plane"></a>[Beyon Control Plane](assessments/be/beyon-control-plane.md) ([source](https://github.com/Beyon-Digital/control-plane)) | 2026-Q4 | 2/6 | 1/5 | 1 | 1 | 0 | `A — A(P) C — —` |
 | 5 | <a id="soduwork"></a>[SoduWork](assessments/so/soduwork.md) ([source](https://github.com/mdiri-ai/SoduWork)) | 2026-Q4 | 2/6 | 1/5 | 1 | 1 | 0 | `A C P A — —` |
 | 5 | <a id="7ar-harness"></a>[7ar harness](assessments/7a/7ar-harness.md) ([source](https://github.com/7ar-chat/harness)) | 2026-Q4 | 2/6 | 1/5 | 1 | 2 | 0 | `A C P A — P` |

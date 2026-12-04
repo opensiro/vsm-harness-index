@@ -1454,3 +1454,4 @@ catalog_position|harness_id|project_name|repository|repository_created_at|source
 1453|rheech-harness|Rheech Harness|https://github.com/rheech22/harness|2026-11-08T14:53:49Z|github-repository-search|6d550f00bc0283c67783fb4f15f4297503f0b24d|2026-12-04
 1454|hearth|Hearth|https://github.com/haijiawe/hearth|2026-11-19T12:50:25Z|github-repository-search|693c5cba0cf8f5e5bc139d83504a577b1224c9f8|2026-12-04
 1455|chaty|Chaty|https://github.com/Fangyuan025/Chaty|2026-06-04T20:07:22Z|github-repository-search|c7600c821aa7f6c84410f83f4615adad8b543f99|2026-12-04
+1456|pyharness|pyharness|https://github.com/Onenightcarnival/pyharness|2026-10-29T17:13:03Z|github-repository-search|c1851cec619ec2fcc34be44445cb61bd10da2ae4|2026-12-04
