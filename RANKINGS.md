@@ -1012,6 +1012,7 @@ Harness names link to canonical Index assessments; **source** links open the ups
 | 6 | <a id="apodex-agentharness"></a>[Apodex AgentHarness](assessments/ap/apodex-agentharness.md) ([source](https://github.com/ApodexAI/AgentHarness)) | 2026-Q2 | 1/6 | 0/5 | 0 | 0 | 0 | `A — — — — —` |
 | 6 | <a id="omegacode"></a>[omegacode](assessments/om/omegacode.md) ([source](https://github.com/SawyerHood/omegacode)) | 2026-Q2 | 1/6 | 0/5 | 2 | 1 | 0 | `A C C(P) — — —` |
 | 6 | <a id="ditto-harness"></a>[Ditto Harness](assessments/di/ditto-harness.md) ([source](https://github.com/ditto-assistant/ditto-harness)) | 2026-Q2 | 1/6 | 0/5 | 0 | 0 | 0 | `A — — — — —` |
+| 6 | <a id="chaty"></a>[Chaty](assessments/ch/chaty.md) ([source](https://github.com/Fangyuan025/Chaty)) | 2026-Q2 | 1/6 | 0/5 | 0 | 1 | 0 | `A — P — — —` |
 | 6 | <a id="forgedock"></a>[ForgeDock](assessments/fo/forgedock.md) ([source](https://github.com/RapierCraftStudios/ForgeDock)) | 2026-Q2 | 1/6 | 0/5 | 0 | 0 | 0 | `A — — — — —` |
 | 6 | <a id="deepseekfathom"></a>[DeepSeekFathom](assessments/de/deepseekfathom.md) ([source](https://github.com/ffffff233/DeepSeekFathom)) | 2026-Q2 | 1/6 | 0/5 | 0 | 0 | 0 | `A — — — — —` |
 | 6 | <a id="maref"></a>[MAREF (Multi-Agent Recursive Evolution Framework)](assessments/ma/maref.md) ([source](https://github.com/maref-org/maref)) | 2026-Q2 | 1/6 | 0/5 | 1 | 0 | 0 | `A — — — C —` |
