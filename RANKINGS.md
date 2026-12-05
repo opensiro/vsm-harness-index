@@ -303,6 +303,7 @@ Harness names link to canonical Index assessments; **source** links open the ups
 | 4 | <a id="aivo-code"></a>[Aivo Code](assessments/ai/aivo-code.md) ([source](https://github.com/yuanchuan/aivo)) | 2026-Q1 | 3/6 | 2/5 | 0 | 0 | 0 | `A A — A — —` |
 | 4 | <a id="edict"></a>[Edict](assessments/ed/edict.md) ([source](https://github.com/cft0808/edict)) | 2026-Q1 | 3/6 | 2/5 | 0 | 0 | 0 | `A — A A — —` |
 | 4 | <a id="bamboo"></a>[Bamboo](assessments/ba/bamboo.md) ([source](https://github.com/bigduu/Bamboo-agent)) | 2026-Q1 | 3/6 | 2/5 | 2 | 0 | 0 | `A A A C C —` |
+| 4 | <a id="agentlink"></a>[AgentLink](assessments/ag/agentlink.md) ([source](https://github.com/reefbarman/agentlink)) | 2026-Q1 | 3/6 | 2/5 | 1 | 2 | 0 | `A C A(P) A P —` |
 | 4 | <a id="gruai"></a>[gruAI](assessments/gr/gruai.md) ([source](https://github.com/andrew-yangy/gru-ai)) | 2026-Q1 | 3/6 | 2/5 | 1 | 0 | 0 | `A C A — A —` |
 | 4 | <a id="karimo"></a>[KARIMO](assessments/ka/karimo.md) ([source](https://github.com/opensesh/KARIMO)) | 2026-Q1 | 3/6 | 2/5 | 1 | 0 | 0 | `A C A A — —` |
 | 4 | <a id="zeroclaw"></a>[ZeroClaw](assessments/ze/zeroclaw.md) ([source](https://github.com/zeroclaw-labs/zeroclaw)) | 2026-Q1 | 3/6 | 2/5 | 0 | 0 | 0 | `A — A — A —` |
