@@ -665,6 +665,7 @@ Harness names link to canonical Index assessments; **source** links open the ups
 | 5 | <a id="swarms"></a>[Swarms](assessments/sw/swarms.md) ([source](https://github.com/kyegomez/swarms)) | 2023-Q2 | 2/6 | 1/5 | 1 | 0 | 3 | `A C A ? ? ?` |
 | 5 | <a id="camel-workforce"></a>[CAMEL Workforce](assessments/ca/camel-workforce.md) ([source](https://github.com/camel-ai/camel)) | 2023-Q1 | 2/6 | 1/5 | 1 | 0 | 0 | `A C A — — —` |
 | 5 | <a id="go-micro"></a>[Go Micro](assessments/go/go-micro.md) ([source](https://github.com/micro/go-micro)) | 2015-Q1 | 2/6 | 1/5 | 1 | 1 | 0 | `A — — C A(P) —` |
+| 6 | <a id="gaurav-pandey-agent-harness"></a>[Gaurav Pandey Agent Harness](assessments/ga/gaurav-pandey-agent-harness.md) ([source](https://github.com/mailpandeygaurav-arch/agent-harness)) | 2026-Q4 | 1/6 | 0/5 | 1 | 0 | 0 | `A C — — — —` |
 | 6 | <a id="werkbank"></a>[Werkbank](assessments/we/werkbank.md) ([source](https://github.com/juandroo1/werkbank)) | 2026-Q4 | 1/6 | 0/5 | 0 | 1 | 0 | `A — P — — —` |
 | 6 | <a id="long"></a>[Long](assessments/lo/long.md) ([source](https://github.com/yululiangcmr222-del/long)) | 2026-Q4 | 1/6 | 0/5 | 0 | 1 | 0 | `A — P — — —` |
 | 6 | <a id="cpervisor"></a>[cpervisor](assessments/cp/cpervisor.md) ([source](https://github.com/hoyt-dynamic-laboratories/cpervisor)) | 2026-Q4 | 1/6 | 0/5 | 0 | 0 | 0 | `A — — — — —` |
