@@ -237,6 +237,7 @@ Harness names link to canonical Index assessments; **source** links open the ups
 | 4 | <a id="deepseek-harness"></a>[DeepSeek Harness](assessments/de/deepseek-harness.md) ([source](https://github.com/deepseek-ai/deepseek-harness)) | 2026-Q3 | 3/6 | 2/5 | 0 | 1 | 0 | `A A A(P) — — —` |
 | 4 | <a id="kadath"></a>[KADATH](assessments/ka/kadath.md) ([source](https://github.com/i3T4AN/KADATH)) | 2026-Q3 | 3/6 | 2/5 | 1 | 1 | 0 | `A — C A A P` |
 | 4 | <a id="cxagent"></a>[CXAgent](assessments/cx/cxagent.md) ([source](https://github.com/nickprotop/cxagent)) | 2026-Q3 | 3/6 | 2/5 | 1 | 0 | 0 | `A C A A — —` |
+| 4 | <a id="python-agent-harness"></a>[Python Agent Harness](assessments/py/python-agent-harness.md) ([source](https://github.com/beacoder/python-agent-harness)) | 2026-Q3 | 3/6 | 2/5 | 0 | 1 | 0 | `A — P A A —` |
 | 4 | <a id="mecha"></a>[Mecha](assessments/me/mecha.md) ([source](https://github.com/ljchang/mecha)) | 2026-Q3 | 3/6 | 2/5 | 0 | 3 | 0 | `A — P A A(P) P` |
 | 4 | <a id="dscode"></a>[DSCode](assessments/ds/dscode.md) ([source](https://github.com/thinkany-ai/dscode)) | 2026-Q3 | 3/6 | 2/5 | 0 | 0 | 0 | `A A — A — —` |
 | 4 | <a id="reigen"></a>[Reigen / Conductor](assessments/re/reigen.md) ([source](https://github.com/zachary-wilde/reigen)) | 2026-Q3 | 3/6 | 2/5 | 1 | 1 | 0 | `A A A(P) C — —` |
