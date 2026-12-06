@@ -843,6 +843,7 @@ Harness names link to canonical Index assessments; **source** links open the ups
 | 6 | <a id="mingbird"></a>[Mingbird](assessments/mi/mingbird.md) ([source](https://github.com/Mingbird/Mingbird-agent)) | 2026-Q3 | 1/6 | 0/5 | 1 | 0 | 0 | `A C — — — —` |
 | 6 | <a id="agent-harness-now-model-citizen"></a>[Agent Harness (now Model Citizen)](assessments/ag/agent-harness-now-model-citizen.md) ([source](https://github.com/JakeSelby/model-citizen)) | 2026-Q3 | 1/6 | 0/5 | 2 | 1 | 0 | `A C — C P —` |
 | 6 | <a id="orca-code"></a>[Orca Code](assessments/or/orca-code.md) ([source](https://github.com/Nethyric/orca-code)) | 2026-Q3 | 1/6 | 0/5 | 0 | 0 | 0 | `A — — — — —` |
+| 6 | <a id="loop"></a>[Loop](assessments/lo/loop.md) ([source](https://github.com/JimmyDi/loop)) | 2026-Q3 | 1/6 | 0/5 | 1 | 2 | 0 | `A C P — P —` |
 | 6 | <a id="mi"></a>[mi](assessments/mi/mi.md) ([source](https://github.com/pegov/mi)) | 2026-Q3 | 1/6 | 0/5 | 0 | 0 | 0 | `A — — — — —` |
 | 6 | <a id="hx"></a>[hx](assessments/hx/hx.md) ([source](https://github.com/phantomic12/hx-harness)) | 2026-Q3 | 1/6 | 0/5 | 3 | 1 | 0 | `A C C(P) C — —` |
 | 6 | <a id="runtime-ai-scientist"></a>[Runtime AI Scientist](assessments/ru/runtime-ai-scientist.md) ([source](https://github.com/systemind-team/Runtime-AI-Scientist)) | 2026-Q3 | 1/6 | 0/5 | 1 | 0 | 1 | `A — C ? — —` |

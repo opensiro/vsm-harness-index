@@ -1472,3 +1472,4 @@ catalog_position|harness_id|project_name|repository|repository_created_at|source
 1471|franco|Franco|https://github.com/GortexAI/franco|2026-10-15T18:41:56Z|github-repository-search|03562ef1d2d27f4832a60132511b8a65c21f8d4f|2026-12-06
 1472|yi|Yi|https://github.com/jackmaxwil/yi|2026-09-27T03:12:29Z|github-repository-search|72a3841cf9541fc49987bf0676dca776c88ac523|2026-12-06
 1473|python-agent-harness|Python Agent Harness|https://github.com/beacoder/python-agent-harness|2026-08-05T16:11:22Z|github-repository-search|fd001c2dfe200fea6c1e11c4d47e64e24f012334|2026-12-06
+1474|loop|Loop|https://github.com/JimmyDi/loop|2026-09-16T00:55:32Z|github-repository-search|a260c6fad45dd6e718a34665ad795ff7e8727e63|2026-12-06
