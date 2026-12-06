@@ -1465,3 +1465,4 @@ catalog_position|harness_id|project_name|repository|repository_created_at|source
 1464|gaurav-pandey-agent-harness|Gaurav Pandey Agent Harness|https://github.com/mailpandeygaurav-arch/agent-harness|2026-12-05T08:51:51Z|github-repository-search|87fd1d8e0d1e687dbe1c82294ae09bbd8d19153b|2026-12-05
 1465|agentlink|AgentLink|https://github.com/reefbarman/agentlink|2026-02-23T02:03:11Z|github-repository-search|65ba9b07d462d4fec6b34e5fcd3279a87b994ac2|2026-12-05
 1466|baton|Baton|https://github.com/billy-enrizky/baton|2026-10-12T21:12:43Z|github-repository-search|efc077bfd8d6324f00f652c9ede55d255eaf297a|2026-12-05
+1467|airlock|Airlock|https://github.com/lemonadesaltbagel/airlock|2026-10-24T23:31:51Z|github-repository-search|4cb5ee82a1cd194b4280ebdaef33d4b09cc9b758|2026-12-06
