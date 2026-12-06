@@ -185,6 +185,7 @@ Harness names link to canonical Index assessments; **source** links open the ups
 | 4 | <a id="recurse"></a>[Recurse](assessments/re/recurse.md) ([source](https://github.com/ebetica/recurse)) | 2026-Q4 | 3/6 | 2/5 | 0 | 0 | 0 | `A A A — — —` |
 | 4 | <a id="orco"></a>[Orco](assessments/or/orco.md) ([source](https://github.com/CJVigil/Orco)) | 2026-Q4 | 3/6 | 2/5 | 1 | 2 | 0 | `A A C(P) A — P` |
 | 4 | <a id="friday"></a>[Friday](assessments/fr/friday.md) ([source](https://github.com/splashxmoon/friday)) | 2026-Q4 | 3/6 | 2/5 | 1 | 0 | 0 | `A C A A — —` |
+| 4 | <a id="shellboy"></a>[Shellboy](assessments/sh/shellboy.md) ([source](https://github.com/tya5/shellboy)) | 2026-Q4 | 3/6 | 2/5 | 1 | 2 | 0 | `A A A(P) C P —` |
 | 4 | <a id="hildi"></a>[Hildi](assessments/hi/hildi.md) ([source](https://github.com/one-king-studio/hildi)) | 2026-Q4 | 3/6 | 2/5 | 1 | 1 | 0 | `A A A(P) C — —` |
 | 4 | <a id="kushagrathisside-bridle"></a>[Bridle](assessments/ku/kushagrathisside-bridle.md) ([source](https://github.com/kushagrathisside/bridle)) | 2026-Q4 | 3/6 | 2/5 | 1 | 1 | 0 | `A C A(P) A — —` |
 | 4 | <a id="opencode-team"></a>[OpenCode Team](assessments/op/opencode-team.md) ([source](https://github.com/sametcelikbicak/opencode-team)) | 2026-Q4 | 3/6 | 2/5 | 1 | 3 | 0 | `A A A(P) C P P` |

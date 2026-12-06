@@ -1473,3 +1473,4 @@ catalog_position|harness_id|project_name|repository|repository_created_at|source
 1472|yi|Yi|https://github.com/jackmaxwil/yi|2026-09-27T03:12:29Z|github-repository-search|72a3841cf9541fc49987bf0676dca776c88ac523|2026-12-06
 1473|python-agent-harness|Python Agent Harness|https://github.com/beacoder/python-agent-harness|2026-08-05T16:11:22Z|github-repository-search|fd001c2dfe200fea6c1e11c4d47e64e24f012334|2026-12-06
 1474|loop|Loop|https://github.com/JimmyDi/loop|2026-09-16T00:55:32Z|github-repository-search|a260c6fad45dd6e718a34665ad795ff7e8727e63|2026-12-06
+1475|shellboy|Shellboy|https://github.com/tya5/shellboy|2026-10-24T23:44:10Z|github-repository-search|19d498ef9029e9a1b938a34fd8cd5fcef5aad668|2026-12-06
