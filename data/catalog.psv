@@ -1467,3 +1467,4 @@ catalog_position|harness_id|project_name|repository|repository_created_at|source
 1466|baton|Baton|https://github.com/billy-enrizky/baton|2026-10-12T21:12:43Z|github-repository-search|efc077bfd8d6324f00f652c9ede55d255eaf297a|2026-12-05
 1467|airlock|Airlock|https://github.com/lemonadesaltbagel/airlock|2026-10-24T23:31:51Z|github-repository-search|4cb5ee82a1cd194b4280ebdaef33d4b09cc9b758|2026-12-06
 1468|opencode-rust|OpenCode Rust|https://github.com/vakandi/opencode-rust|2026-10-13T03:36:43Z|github-repository-search|f42f20151f8eccefe4d2ea92f55955b7ee9e3ff1|2026-12-06
+1469|tower|Tower|https://github.com/beautifulrem/tower|2026-10-26T10:15:49Z|github-repository-search|e73f6ef5c5faa3517b20eebb369c07e1ce7cb152|2026-12-06

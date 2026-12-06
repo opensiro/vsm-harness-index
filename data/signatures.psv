@@ -1379,3 +1379,4 @@ catalog_position|harness_id|signature
 1466|baton|Baton coordinates native CLI writers through isolated worktrees and conflict-returning integration, verifies the exact returned commit in a separate reviewer turn, and lets the operator close stalled project runs from durable state.
 1467|airlock|Airlock gives one local coding agent a brokered external adviser, with session-level operator approval, operating-system isolation and a separate diagnostic path for sandbox claims.
 1468|opencode-rust|OpenCode Rust wires native CLI and server turns to a Git-workspace tool loop; built-in task calls return persisted child sessions, while optional plugin work is observed through a separate background-drain path.
+1469|tower|Tower runs isolated goal agents, returns predicted branch conflicts through a project queue, and independently tests pinned submissions in a clean checkout. The operator controls current goals and ratifies reusable rules for future runs.

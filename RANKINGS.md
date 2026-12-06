@@ -770,6 +770,7 @@ Harness names link to canonical Index assessments; **source** links open the ups
 | 6 | <a id="opentandem"></a>[OpenTandem](assessments/op/opentandem.md) ([source](https://github.com/opentandem/opentandem)) | 2026-Q4 | 1/6 | 0/5 | 0 | 0 | 0 | `A — — — — —` |
 | 6 | <a id="pico"></a>[pico](assessments/pi/pico.md) ([source](https://github.com/Picom-code/pico)) | 2026-Q4 | 1/6 | 0/5 | 0 | 0 | 0 | `A — — — — —` |
 | 6 | <a id="stiracore"></a>[StiraCore](assessments/st/stiracore.md) ([source](https://github.com/Resolver-TNG/StiraCore)) | 2026-Q4 | 1/6 | 0/5 | 1 | 1 | 0 | `A C P — — —` |
+| 6 | <a id="tower"></a>[Tower](assessments/to/tower.md) ([source](https://github.com/beautifulrem/tower)) | 2026-Q4 | 1/6 | 0/5 | 2 | 2 | 0 | `A C P C P —` |
 | 6 | <a id="agent-harness-cmabery"></a>[agent-harness (CMABERY)](assessments/ag/agent-harness-cmabery.md) ([source](https://github.com/CMABERY/agent-harness)) | 2026-Q4 | 1/6 | 0/5 | 0 | 0 | 0 | `A — — — — —` |
 | 6 | <a id="airlock"></a>[Airlock](assessments/ai/airlock.md) ([source](https://github.com/lemonadesaltbagel/airlock)) | 2026-Q4 | 1/6 | 0/5 | 0 | 0 | 0 | `A — — — — —` |
 | 6 | <a id="jani"></a>[Jani](assessments/ja/jani.md) ([source](https://github.com/ifinsta/jani)) | 2026-Q4 | 1/6 | 0/5 | 1 | 1 | 0 | `A — P C — —` |
