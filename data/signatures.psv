@@ -1386,3 +1386,4 @@ catalog_position|harness_id|signature
 1473|python-agent-harness|Python Agent Harness couples a model-driven coding loop with operator approval for plan execution, a separate diff-based review command, and an initialization command that derives reusable repository instructions.
 1474|loop|Loop defers scheduled model sessions while an interactive session occupies their workspace, exposes current schedule commitments to the local operator, and lets that operator adopt reviewed external Skills for later work.
 1475|shellboy|Shellboy gives model Threads saved reply duties and exact hold readback, lets a leader or human operator stop or retry active Runs, and returns a separately tasked Thread’s evidence to the requester.
+1476|karox|KaroX serializes live runs in the same workspace, routes corroborated findings from a separate review session back to the implementer, and persists provider-specific capability observations for later requests.
