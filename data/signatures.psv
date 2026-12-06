@@ -1383,3 +1383,4 @@ catalog_position|harness_id|signature
 1470|dsh-agent-teams|DSH Agent Teams gives a captain exclusive task-attempt transfer and scope-aware scheduling. Separate reviewer sessions bind verdicts to workspace evidence and trigger bounded repair and re-review.
 1471|franco|Franco separates model-backed drafting and reply decisions from an outbox that consumes mailbox feedback before sending. Operators can hold campaign commitments and activate a reusable operating configuration generated from product and market evidence.
 1472|yi|Yi runs model-authored plans with isolated child worktree handbacks, rejects unverified completion against captured products, and lets the operator turn advisor findings into rules for later sessions.
+1473|python-agent-harness|Python Agent Harness couples a model-driven coding loop with operator approval for plan execution, a separate diff-based review command, and an initialization command that derives reusable repository instructions.
