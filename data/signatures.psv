@@ -1377,3 +1377,4 @@ catalog_position|harness_id|signature
 1464|gaurav-pandey-agent-harness|A live-model sales request loop and shared versioned CRM fixture return stale-write conflicts to independently checkpointed requests; a separate human can resume or terminate a paused action in its originating run.
 1465|agentlink|AgentLink enforces scoped write leases across workspace agents and routes exact-commit findings from a different-provider read-only reviewer into bounded rework, with operator-controlled extension generations.
 1466|baton|Baton coordinates native CLI writers through isolated worktrees and conflict-returning integration, verifies the exact returned commit in a separate reviewer turn, and lets the operator close stalled project runs from durable state.
+1467|airlock|Airlock gives one local coding agent a brokered external adviser, with session-level operator approval, operating-system isolation and a separate diagnostic path for sandbox claims.

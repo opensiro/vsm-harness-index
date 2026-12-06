@@ -771,6 +771,7 @@ Harness names link to canonical Index assessments; **source** links open the ups
 | 6 | <a id="pico"></a>[pico](assessments/pi/pico.md) ([source](https://github.com/Picom-code/pico)) | 2026-Q4 | 1/6 | 0/5 | 0 | 0 | 0 | `A — — — — —` |
 | 6 | <a id="stiracore"></a>[StiraCore](assessments/st/stiracore.md) ([source](https://github.com/Resolver-TNG/StiraCore)) | 2026-Q4 | 1/6 | 0/5 | 1 | 1 | 0 | `A C P — — —` |
 | 6 | <a id="agent-harness-cmabery"></a>[agent-harness (CMABERY)](assessments/ag/agent-harness-cmabery.md) ([source](https://github.com/CMABERY/agent-harness)) | 2026-Q4 | 1/6 | 0/5 | 0 | 0 | 0 | `A — — — — —` |
+| 6 | <a id="airlock"></a>[Airlock](assessments/ai/airlock.md) ([source](https://github.com/lemonadesaltbagel/airlock)) | 2026-Q4 | 1/6 | 0/5 | 0 | 0 | 0 | `A — — — — —` |
 | 6 | <a id="jani"></a>[Jani](assessments/ja/jani.md) ([source](https://github.com/ifinsta/jani)) | 2026-Q4 | 1/6 | 0/5 | 1 | 1 | 0 | `A — P C — —` |
 | 6 | <a id="mantel"></a>[Mantel](assessments/ma/mantel.md) ([source](https://github.com/RealNarcissus/mantel)) | 2026-Q4 | 1/6 | 0/5 | 1 | 1 | 0 | `A — P C — —` |
 | 6 | <a id="smolpaw"></a>[smolpaw](assessments/sm/smolpaw.md) ([source](https://github.com/aurora7795/smolpaw)) | 2026-Q4 | 1/6 | 0/5 | 0 | 2 | 0 | `A — P — P —` |
