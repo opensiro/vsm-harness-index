@@ -832,6 +832,7 @@ Harness names link to canonical Index assessments; **source** links open the ups
 | 6 | <a id="octop-harness"></a>[Octop Harness](assessments/oc/octop-harness.md) ([source](https://github.com/TencentCloud/octop-harness)) | 2026-Q3 | 1/6 | 0/5 | 1 | 1 | 0 | `A C — — — P` |
 | 6 | <a id="froe"></a>[Froe](assessments/fr/froe.md) ([source](https://github.com/dcoldeira/froe)) | 2026-Q3 | 1/6 | 0/5 | 1 | 0 | 0 | `A — — C — —` |
 | 6 | <a id="wish"></a>[Wish](assessments/wi/wish.md) ([source](https://github.com/WindustH/wish-core)) | 2026-Q3 | 1/6 | 0/5 | 0 | 0 | 0 | `A — — — — —` |
+| 6 | <a id="jeito"></a>[jeito](assessments/je/jeito.md) ([source](https://github.com/alehdezp/jeito)) | 2026-Q3 | 1/6 | 0/5 | 2 | 2 | 0 | `A C P C P —` |
 | 6 | <a id="agnes-harness"></a>[Agnes Harness](assessments/ag/agnes-harness.md) ([source](https://github.com/AgnesAI-Labs/agnes-harness)) | 2026-Q3 | 1/6 | 0/5 | 2 | 0 | 0 | `A C C — — —` |
 | 6 | <a id="atlias"></a>[atlias](assessments/at/atlias.md) ([source](https://github.com/ridelink0/atlias)) | 2026-Q3 | 1/6 | 0/5 | 1 | 0 | 0 | `A — — C — —` |
 | 6 | <a id="unreal-agent"></a>[Unreal Agent](assessments/un/unreal-agent.md) ([source](https://github.com/unreallabsai/unreal-agent)) | 2026-Q3 | 1/6 | 0/5 | 0 | 0 | 0 | `A — — — — —` |
