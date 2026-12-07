@@ -676,6 +676,7 @@ Harness names link to canonical Index assessments; **source** links open the ups
 | 6 | <a id="werkbank"></a>[Werkbank](assessments/we/werkbank.md) ([source](https://github.com/juandroo1/werkbank)) | 2026-Q4 | 1/6 | 0/5 | 0 | 1 | 0 | `A — P — — —` |
 | 6 | <a id="long"></a>[Long](assessments/lo/long.md) ([source](https://github.com/yululiangcmr222-del/long)) | 2026-Q4 | 1/6 | 0/5 | 0 | 1 | 0 | `A — P — — —` |
 | 6 | <a id="cpervisor"></a>[cpervisor](assessments/cp/cpervisor.md) ([source](https://github.com/hoyt-dynamic-laboratories/cpervisor)) | 2026-Q4 | 1/6 | 0/5 | 0 | 0 | 0 | `A — — — — —` |
+| 6 | <a id="wippen"></a>[Wippen](assessments/wi/wippen.md) ([source](https://github.com/Sumire-no-kai/Wippen)) | 2026-Q4 | 1/6 | 0/5 | 1 | 1 | 0 | `A C — — P —` |
 | 6 | <a id="atrox"></a>[Atrox](assessments/at/atrox.md) ([source](https://github.com/se4thvin/Atrox)) | 2026-Q4 | 1/6 | 0/5 | 1 | 1 | 0 | `A — P C — —` |
 | 6 | <a id="carumine-localharness"></a>[LocalHarness](assessments/ca/carumine-localharness.md) ([source](https://github.com/carumine/localharness)) | 2026-Q4 | 1/6 | 0/5 | 0 | 1 | 0 | `A — P — — —` |
 | 6 | <a id="minimal-code"></a>[Minimal Code](assessments/mi/minimal-code.md) ([source](https://github.com/Undertaker-afk/minimal-code)) | 2026-Q4 | 1/6 | 0/5 | 0 | 0 | 0 | `A — — — — —` |
