@@ -177,6 +177,7 @@ Harness names link to canonical Index assessments; **source** links open the ups
 | 4 | <a id="agentwork"></a>[agentwork](assessments/ag/agentwork.md) ([source](https://github.com/Sinkear/agentwork)) | 2026-Q4 | 3/6 | 2/5 | 1 | 1 | 0 | `A C A(P) A — —` |
 | 4 | <a id="orchestragent-orch"></a>[orch](assessments/or/orchestragent-orch.md) ([source](https://github.com/Orchestragent/orchestragent)) | 2026-Q4 | 3/6 | 2/5 | 2 | 0 | 0 | `A C C A A —` |
 | 4 | <a id="ork"></a>[Ork](assessments/or/ork.md) ([source](https://github.com/mimshins/ork)) | 2026-Q4 | 3/6 | 2/5 | 1 | 0 | 0 | `A A C A — —` |
+| 4 | <a id="mishmeret"></a>[Mishmeret](assessments/mi/mishmeret.md) ([source](https://github.com/esafern/mishmeret)) | 2026-Q4 | 3/6 | 2/5 | 0 | 1 | 0 | `A A P A — —` |
 | 4 | <a id="darkdvr-synapse"></a>[Synapse](assessments/da/darkdvr-synapse.md) ([source](https://github.com/DarkDvr/Synapse)) | 2026-Q4 | 3/6 | 2/5 | 0 | 0 | 1 | `A — A A ? —` |
 | 4 | <a id="argusai"></a>[ArgusAI](assessments/ar/argusai.md) ([source](https://github.com/HG-ha/Argusai)) | 2026-Q4 | 3/6 | 2/5 | 0 | 2 | 2 | `A A A(P) ? ? P` |
 | 4 | <a id="tirith"></a>[Tirith](assessments/ti/tirith.md) ([source](https://github.com/andreseloysv/Tirith)) | 2026-Q4 | 3/6 | 2/5 | 1 | 1 | 0 | `A C A(P) A — —` |
