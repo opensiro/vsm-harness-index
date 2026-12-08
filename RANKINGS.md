@@ -675,9 +675,11 @@ Harness names link to canonical Index assessments; **source** links open the ups
 | 5 | <a id="camel-workforce"></a>[CAMEL Workforce](assessments/ca/camel-workforce.md) ([source](https://github.com/camel-ai/camel)) | 2023-Q1 | 2/6 | 1/5 | 1 | 0 | 0 | `A C A — — —` |
 | 5 | <a id="go-micro"></a>[Go Micro](assessments/go/go-micro.md) ([source](https://github.com/micro/go-micro)) | 2015-Q1 | 2/6 | 1/5 | 1 | 1 | 0 | `A — — C A(P) —` |
 | 6 | <a id="agentspace"></a>[AgentSpace](assessments/ag/agentspace.md) ([source](https://github.com/hugoev/AgentSpace)) | 2026-Q4 | 1/6 | 0/5 | 0 | 1 | 0 | `A — P — — —` |
+| 6 | <a id="damask-harness"></a>[Damask Harness](assessments/da/damask-harness.md) ([source](https://github.com/maximus2526/damask-harness)) | 2026-Q4 | 1/6 | 0/5 | 0 | 1 | 0 | `A — P — — —` |
 | 6 | <a id="gst-harness"></a>[GST Harness](assessments/gs/gst-harness.md) ([source](https://github.com/Nerolithos/GST-Harness)) | 2026-Q4 | 1/6 | 0/5 | 1 | 0 | 0 | `A — — C — —` |
 | 6 | <a id="gaurav-pandey-agent-harness"></a>[Gaurav Pandey Agent Harness](assessments/ga/gaurav-pandey-agent-harness.md) ([source](https://github.com/mailpandeygaurav-arch/agent-harness)) | 2026-Q4 | 1/6 | 0/5 | 1 | 0 | 0 | `A C — — — —` |
 | 6 | <a id="werkbank"></a>[Werkbank](assessments/we/werkbank.md) ([source](https://github.com/juandroo1/werkbank)) | 2026-Q4 | 1/6 | 0/5 | 0 | 1 | 0 | `A — P — — —` |
+| 6 | <a id="allen"></a>[Allen](assessments/al/allen.md) ([source](https://github.com/National-Compute/allen)) | 2026-Q4 | 1/6 | 0/5 | 0 | 0 | 0 | `A — — — — —` |
 | 6 | <a id="long"></a>[Long](assessments/lo/long.md) ([source](https://github.com/yululiangcmr222-del/long)) | 2026-Q4 | 1/6 | 0/5 | 0 | 1 | 0 | `A — P — — —` |
 | 6 | <a id="cpervisor"></a>[cpervisor](assessments/cp/cpervisor.md) ([source](https://github.com/hoyt-dynamic-laboratories/cpervisor)) | 2026-Q4 | 1/6 | 0/5 | 0 | 0 | 0 | `A — — — — —` |
 | 6 | <a id="wippen"></a>[Wippen](assessments/wi/wippen.md) ([source](https://github.com/Sumire-no-kai/Wippen)) | 2026-Q4 | 1/6 | 0/5 | 1 | 1 | 0 | `A C — — P —` |
@@ -703,6 +705,7 @@ Harness names link to canonical Index assessments; **source** links open the ups
 | 6 | <a id="zhifox"></a>[ZhiFox](assessments/zh/zhifox.md) ([source](https://github.com/Akxan/zhifox-agent-harness)) | 2026-Q4 | 1/6 | 0/5 | 1 | 2 | 0 | `A C P — P —` |
 | 6 | <a id="hexagon"></a>[Hexagon](assessments/he/hexagon.md) ([source](https://github.com/NexusFox88/Hexagon)) | 2026-Q4 | 1/6 | 0/5 | 1 | 1 | 0 | `A — P C — —` |
 | 6 | <a id="hearth"></a>[Hearth](assessments/he/hearth.md) ([source](https://github.com/haijiawe/hearth)) | 2026-Q4 | 1/6 | 0/5 | 1 | 1 | 0 | `A C P — — —` |
+| 6 | <a id="intergentum"></a>[Intergentum](assessments/in/intergentum.md) ([source](https://github.com/VBDUnit/intergentum)) | 2026-Q4 | 1/6 | 0/5 | 2 | 1 | 0 | `A C P C — —` |
 | 6 | <a id="chiron"></a>[Chiron](assessments/ch/chiron.md) ([source](https://github.com/qsrahman/chiron)) | 2026-Q4 | 1/6 | 0/5 | 0 | 1 | 0 | `A — P — — —` |
 | 6 | <a id="byo-agent"></a>[byo-agent](assessments/by/byo-agent.md) ([source](https://github.com/lambeta/byo-agent)) | 2026-Q4 | 1/6 | 0/5 | 0 | 0 | 0 | `A — — — — —` |
 | 6 | <a id="featherweight"></a>[featherweight](assessments/fe/featherweight.md) ([source](https://github.com/aadhithya/featherweight)) | 2026-Q4 | 1/6 | 0/5 | 0 | 0 | 0 | `A — — — — —` |
