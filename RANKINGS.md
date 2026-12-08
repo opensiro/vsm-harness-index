@@ -153,6 +153,8 @@ Harness names link to canonical Index assessments; **source** links open the ups
 | 3 | <a id="openags"></a>[OpenAGS](assessments/op/openags.md) ([source](https://github.com/openags/auto-researcher)) | 2024-Q2 | 4/6 | 3/5 | 0 | 0 | 0 | `A — A A A —` |
 | 3 | <a id="konductor"></a>[Konductor](assessments/ko/konductor.md) ([source](https://github.com/aws-solutions/konductor)) | 2023-Q1 | 4/6 | 3/5 | 0 | 0 | 1 | `A A A A ? —` |
 | 3 | <a id="opencursor"></a>[OpenCursor](assessments/op/opencursor.md) ([source](https://github.com/PawanOsman/OpenCursor)) | 2022-Q4 | 4/6 | 3/5 | 0 | 0 | 0 | `A A A A — —` |
+| 4 | <a id="panesmith-harness"></a>[Panesmith Harness](assessments/pa/panesmith-harness.md) ([source](https://github.com/astaldo-dev/harness)) | 2026-Q4 | 3/6 | 2/5 | 0 | 1 | 0 | `A — A(P) A — —` |
+| 4 | <a id="evocrew"></a>[EvoCrew](assessments/ev/evocrew.md) ([source](https://github.com/Zuckli/evocrew)) | 2026-Q4 | 3/6 | 2/5 | 1 | 1 | 0 | `A C A(P) — A —` |
 | 4 | <a id="oi"></a>[oi](assessments/oi/oi.md) ([source](https://github.com/egoist/oi)) | 2026-Q4 | 3/6 | 2/5 | 0 | 1 | 0 | `A A A(P) — — —` |
 | 4 | <a id="mash"></a>[mash](assessments/ma/mash.md) ([source](https://github.com/diffen/mash-harness)) | 2026-Q4 | 3/6 | 2/5 | 0 | 2 | 0 | `A A P A P —` |
 | 4 | <a id="entropy"></a>[Entropy](assessments/en/entropy.md) ([source](https://github.com/aagedal/entropy)) | 2026-Q4 | 3/6 | 2/5 | 0 | 1 | 0 | `A A P A — —` |
