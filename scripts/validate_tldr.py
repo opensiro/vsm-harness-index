@@ -121,8 +121,8 @@ def validate_assessment(row: dict[str, str]) -> None:
         raise ValueError(
             f"{row['harness_id']}: invalid status {row['status']!r}; expected one of {sorted(ALLOWED_STATUSES)}"
         )
-    if len(row["review_ref"]) != 40:
-        raise ValueError(f"{row['harness_id']}: review_ref must be 40 characters")
+    if not re.fullmatch(r"(?:[0-9a-fA-F]{40}|[0-9a-fA-F]{64})", row["review_ref"]):
+        raise ValueError(f"{row['harness_id']}: review_ref must be a full 40- or 64-character hexadecimal commit SHA")
     require_iso_date(row, "reviewed_at")
 
     states = vector(row)
@@ -160,8 +160,8 @@ def validate_assessment(row: dict[str, str]) -> None:
 
         if row["status"] == "proposed":
             raise ValueError(f"{row['harness_id']}: proposed assessment cannot carry canonical reassessment freshness")
-        if len(row["last_checked_ref"]) != 40:
-            raise ValueError(f"{row['harness_id']}: last_checked_ref must be 40 characters")
+        if not re.fullmatch(r"(?:[0-9a-fA-F]{40}|[0-9a-fA-F]{64})", row["last_checked_ref"]):
+            raise ValueError(f"{row['harness_id']}: last_checked_ref must be a full 40- or 64-character hexadecimal commit SHA")
         require_iso_date(row, "last_checked_at")
         if not row["last_reassessment_round"].startswith("R") or not row["last_reassessment_round"][1:].isdigit():
             raise ValueError(f"{row['harness_id']}: last_reassessment_round must look like R1")

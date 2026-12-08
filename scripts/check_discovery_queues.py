@@ -60,7 +60,7 @@ IMMUTABLE_DISCOVERY_OWNER_RE = re.compile(
     re.IGNORECASE,
 )
 GITHUB_URL_RE = re.compile(r"(?:https://github\.com/)?([A-Za-z0-9_.-]+)/([A-Za-z0-9_.-]+)")
-REVIEW_REF_RE = re.compile(r"\b[0-9a-fA-F]{40}\b")
+REVIEW_REF_RE = re.compile(r"\b(?:[0-9a-fA-F]{64}|[0-9a-fA-F]{40})\b")
 
 
 @dataclass(frozen=True)
