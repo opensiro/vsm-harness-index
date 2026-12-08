@@ -16,9 +16,9 @@ Each assessment file counts once, at its **current `reviewed_at`**. This date is
 
 | Inferred ChatGPT model era | `reviewed_at` window | Included | Excluded | Proposed | Total |
 | --- | --- | ---: | ---: | ---: | ---: |
-| GPT-5.6 Sol era (date-inferred) | Before 2026-10-07 | 418 | 39 | 8 | 465 |
+| GPT-5.6 Sol era (date-inferred) | Before 2026-10-07 | 417 | 39 | 8 | 464 |
 | GPT-5.6 Sol / GPT-6 Sol (rollout; model uncertain) | 2026-10-07 | 5 | 0 | 0 | 5 |
-| GPT-6 Sol era (date-inferred) | After 2026-10-07 | 963 | 63 | 2 | 1028 |
+| GPT-6 Sol era (date-inferred) | After 2026-10-07 | 964 | 63 | 2 | 1029 |
 | **Total** | — | **1386** | **102** | **10** | **1498** |
 
 **Included denominator:** 1386. On the rollout day, GPT-5.6 Sol or GPT-6 Sol could have been used. The slash denotes possible alternatives, **not evidence that both models worked on the same assessment**; the day remains unassigned to either generation.

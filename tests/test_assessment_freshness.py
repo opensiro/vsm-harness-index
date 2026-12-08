@@ -52,5 +52,20 @@ class AssessmentFreshnessTests(unittest.TestCase):
         validate_assessment(row)
 
 
+    def test_later_single_target_review_preserves_round_freshness(self):
+        row = self.base()
+        row.update(
+            reviewed_at="2026-12-08",
+            assessment_changed_at="2026-12-08",
+            last_checked_ref="2" * 40,
+            last_checked_at="2026-09-17",
+            last_reassessment_round="R2",
+        )
+        validate_assessment(row)
+        row["assessment_changed_at"] = "2026-12-09"
+        with self.assertRaisesRegex(ValueError, "cannot be later than both"):
+            validate_assessment(row)
+
+
 if __name__ == "__main__":
     unittest.main()

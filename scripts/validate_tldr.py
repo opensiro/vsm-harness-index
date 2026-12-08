@@ -165,9 +165,11 @@ def validate_assessment(row: dict[str, str]) -> None:
         require_iso_date(row, "last_checked_at")
         if not row["last_reassessment_round"].startswith("R") or not row["last_reassessment_round"][1:].isdigit():
             raise ValueError(f"{row['harness_id']}: last_reassessment_round must look like R1")
-        if row["assessment_changed_at"] > row["last_checked_at"]:
+        # A single-target new-ref review may advance the accepted boundary
+        # without changing the latest longitudinal-round metadata.
+        if row["assessment_changed_at"] > max(row["last_checked_at"], row["reviewed_at"]):
             raise ValueError(
-                f"{row['harness_id']}: assessment_changed_at cannot be later than last_checked_at"
+                f"{row['harness_id']}: assessment_changed_at cannot be later than both last_checked_at and reviewed_at"
             )
 
 
