@@ -652,6 +652,7 @@ Harness names link to canonical Index assessments; **source** links open the ups
 | 5 | <a id="open-swe"></a>[Open SWE](assessments/op/open-swe.md) ([source](https://github.com/langchain-ai/open-swe)) | 2025-Q2 | 2/6 | 1/5 | 0 | 0 | 4 | `A ? ? A ? ?` |
 | 5 | <a id="trpc-agent-go"></a>[tRPC-Agent-Go](assessments/tr/trpc-agent-go.md) ([source](https://github.com/trpc-group/trpc-agent-go)) | 2025-Q2 | 2/6 | 1/5 | 1 | 1 | 0 | `A C — — A(P) —` |
 | 5 | <a id="deepcode"></a>[DeepCode](assessments/de/deepcode.md) ([source](https://github.com/HKUDS/DeepCode)) | 2025-Q2 | 2/6 | 1/5 | 1 | 0 | 3 | `A C A ? ? ?` |
+| 5 | <a id="opencode"></a>[OpenCode](assessments/op/opencode.md) ([source](https://github.com/anomalyco/opencode)) | 2025-Q2 | 2/6 | 1/5 | 2 | 1 | 0 | `A C P C A —` |
 | 5 | <a id="kilo-code"></a>[Kilo Code](assessments/ki/kilo-code.md) ([source](https://github.com/Kilo-Org/kilocode)) | 2025-Q1 | 2/6 | 1/5 | 2 | 1 | 0 | `A A C(P) C — —` |
 | 5 | <a id="flujo"></a>[FLUJO](assessments/fl/flujo.md) ([source](https://github.com/mario-andreschak/FLUJO)) | 2025-Q1 | 2/6 | 1/5 | 0 | 3 | 0 | `A — P — A(P) P` |
 | 5 | <a id="claude-code"></a>[Claude Code](assessments/cl/claude-code.md) ([source](https://github.com/anthropics/claude-code)) | 2025-Q1 | 2/6 | 1/5 | 0 | 0 | 0 | `A — A — — —` |
@@ -1294,7 +1295,6 @@ Harness names link to canonical Index assessments; **source** links open the ups
 | 6 | <a id="deerflow"></a>[DeerFlow](assessments/de/deerflow.md) ([source](https://github.com/bytedance/deer-flow)) | 2025-Q2 | 1/6 | 0/5 | 0 | 0 | 0 | `A — — — — —` |
 | 6 | <a id="cloi"></a>[Cloi](assessments/cl/cloi.md) ([source](https://github.com/gabrielchasukjin/cloi)) | 2025-Q2 | 1/6 | 0/5 | 1 | 0 | 0 | `A — — C — —` |
 | 6 | <a id="agentsilex"></a>[AgentSilex](assessments/ag/agentsilex.md) ([source](https://github.com/howl-anderson/agentsilex)) | 2025-Q2 | 1/6 | 0/5 | 1 | 0 | 0 | `A — — C — —` |
-| 6 | <a id="opencode"></a>[OpenCode](assessments/op/opencode.md) ([source](https://github.com/anomalyco/opencode)) | 2025-Q2 | 1/6 | 0/5 | 0 | 0 | 0 | `A — — — — —` |
 | 6 | <a id="nexent"></a>[Nexent](assessments/ne/nexent.md) ([source](https://github.com/ModelEngine-Group/nexent)) | 2025-Q2 | 1/6 | 0/5 | 1 | 1 | 0 | `A — — — C(P) —` |
 | 6 | <a id="gemini-cli"></a>[Gemini CLI](assessments/ge/gemini-cli.md) ([source](https://github.com/google-gemini/gemini-cli)) | 2025-Q2 | 1/6 | 0/5 | 0 | 0 | 0 | `A — — — — —` |
 | 6 | <a id="voltagent"></a>[VoltAgent](assessments/vo/voltagent.md) ([source](https://github.com/VoltAgent/voltagent)) | 2025-Q2 | 1/6 | 0/5 | 1 | 0 | 0 | `A C — — — —` |

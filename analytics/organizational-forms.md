@@ -13,8 +13,8 @@ Autonomous coverage follows the existing base-state projection: `A(P)` counts as
 | Agent-owned functions | Harnesses | Corpus share |
 | ---: | ---: | ---: |
 | 0/6 | 0 | 0.0% |
-| 1/6 | 716 | 51.7% |
-| 2/6 | 314 | 22.7% |
+| 1/6 | 715 | 51.6% |
+| 2/6 | 315 | 22.7% |
 | 3/6 | 209 | 15.1% |
 | 4/6 | 120 | 8.7% |
 | 5/6 | 25 | 1.8% |
@@ -31,7 +31,7 @@ These are descriptive coverage incidences, not maturity tiers or quality labels.
 
 | Ownership vector (S1 S2 S3 S3* S4 S5) | Harnesses | Corpus share |
 | --- | ---: | ---: |
-| `A — — — — —` | 383 | 27.6% |
+| `A — — — — —` | 382 | 27.6% |
 | `A C — — — —` | 51 | 3.7% |
 | `A — — A — —` | 42 | 3.0% |
 | `A A A A — —` | 40 | 2.9% |
@@ -262,6 +262,7 @@ These are descriptive coverage incidences, not maturity tiers or quality labels.
 | `A C P A P —` | 1 | 0.1% |
 | `A C P A — C(P)` | 1 | 0.1% |
 | `A C P C A P` | 1 | 0.1% |
+| `A C P C A —` | 1 | 0.1% |
 | `A C P C C(P) —` | 1 | 0.1% |
 | `A C P C — ?` | 1 | 0.1% |
 | `A C P — A A(P)` | 1 | 0.1% |
