@@ -45,9 +45,9 @@ These are descriptive coverage incidences, not maturity tiers or quality labels.
 | `A — — — A —` | 19 | 1.4% |
 | `A A A(P) — — —` | 15 | 1.1% |
 | `A — A A — —` | 15 | 1.1% |
+| `A A A(P) A — —` | 13 | 0.9% |
 | `A C A(P) A — —` | 13 | 0.9% |
 | `A — P C — —` | 13 | 0.9% |
-| `A A A(P) A — —` | 12 | 0.9% |
 | `A A — — — —` | 12 | 0.9% |
 | `A A A(P) A — P` | 11 | 0.8% |
 | `A C C — — —` | 11 | 0.8% |
@@ -188,7 +188,6 @@ These are descriptive coverage incidences, not maturity tiers or quality labels.
 | `A A A — A(P) P` | 1 | 0.1% |
 | `A A A — — P` | 1 | 0.1% |
 | `A A A(P) ? — —` | 1 | 0.1% |
-| `A A A(P) A ? —` | 1 | 0.1% |
 | `A A A(P) A A(P) —` | 1 | 0.1% |
 | `A A A(P) A C P` | 1 | 0.1% |
 | `A A A(P) A C(P) P` | 1 | 0.1% |
