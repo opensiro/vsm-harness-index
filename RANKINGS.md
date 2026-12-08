@@ -684,6 +684,7 @@ Harness names link to canonical Index assessments; **source** links open the ups
 | 5 | <a id="go-micro"></a>[Go Micro](assessments/go/go-micro.md) ([source](https://github.com/micro/go-micro)) | 2015-Q1 | 2/6 | 1/5 | 1 | 1 | 0 | `A — — C A(P) —` |
 | 6 | <a id="agentspace"></a>[AgentSpace](assessments/ag/agentspace.md) ([source](https://github.com/hugoev/AgentSpace)) | 2026-Q4 | 1/6 | 0/5 | 0 | 1 | 0 | `A — P — — —` |
 | 6 | <a id="damask-harness"></a>[Damask Harness](assessments/da/damask-harness.md) ([source](https://github.com/maximus2526/damask-harness)) | 2026-Q4 | 1/6 | 0/5 | 0 | 1 | 0 | `A — P — — —` |
+| 6 | <a id="horizon-agents"></a>[Horizon Agents](assessments/ho/horizon-agents.md) ([source](https://github.com/jiachenma4-max/Horizon-Agents)) | 2026-Q4 | 1/6 | 0/5 | 0 | 1 | 0 | `A — P — — —` |
 | 6 | <a id="gst-harness"></a>[GST Harness](assessments/gs/gst-harness.md) ([source](https://github.com/Nerolithos/GST-Harness)) | 2026-Q4 | 1/6 | 0/5 | 1 | 0 | 0 | `A — — C — —` |
 | 6 | <a id="gaurav-pandey-agent-harness"></a>[Gaurav Pandey Agent Harness](assessments/ga/gaurav-pandey-agent-harness.md) ([source](https://github.com/mailpandeygaurav-arch/agent-harness)) | 2026-Q4 | 1/6 | 0/5 | 1 | 0 | 0 | `A C — — — —` |
 | 6 | <a id="werkbank"></a>[Werkbank](assessments/we/werkbank.md) ([source](https://github.com/juandroo1/werkbank)) | 2026-Q4 | 1/6 | 0/5 | 0 | 1 | 0 | `A — P — — —` |
