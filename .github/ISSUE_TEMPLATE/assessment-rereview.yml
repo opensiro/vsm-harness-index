@@ -41,7 +41,7 @@ body:
     id: review_ref
     attributes:
       label: Pinned review ref
-      description: Exact 40-character commit SHA to inspect. For same-ref corrections, use the assessment's current review_ref.
+      description: Exact full 40- or 64-character commit SHA to inspect. For same-ref corrections, use the assessment's current review_ref.
       placeholder: "0123456789abcdef0123456789abcdef01234567"
     validations:
       required: true

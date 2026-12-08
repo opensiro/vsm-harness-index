@@ -43,6 +43,16 @@ class SingleTargetReassessmentTests(unittest.TestCase):
     def validate(self, rows, assessment):
         validate_reassessment_history(rows, {"demo": {"harness_id": "demo"}}, {"demo": assessment})
 
+    def test_sha256_reassessment_history(self):
+        _, assessment, row = self.case()
+        ref = "a" * 64
+        assessment["review_ref"] = ref
+        row.update(checked_ref=ref, accepted_review_ref=ref)
+        self.validate([row], assessment)
+        row["checked_ref"] = "a" * 63
+        with self.assertRaisesRegex(SystemExit, "full 40- or 64-character"):
+            self.validate([row], assessment)
+
     def test_one_off_new_ref_without_fictitious_round_metadata(self):
         _, assessment, row = self.case()
         self.validate([row], assessment)

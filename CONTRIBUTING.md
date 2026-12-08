@@ -161,7 +161,7 @@ assessment_procedure_version: ...
 After successful longitudinal checking, the Index may also carry:
 
 ```yaml
-last_checked_ref: <40-character commit>
+last_checked_ref: <full 40- or 64-character commit SHA>
 last_checked_at: YYYY-MM-DD
 assessment_changed_at: YYYY-MM-DD
 last_reassessment_round: R1

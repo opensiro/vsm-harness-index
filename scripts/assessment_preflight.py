@@ -26,7 +26,7 @@ ROOT = Path(__file__).resolve().parents[1]
 ACTIVE_CONTRACT = ROOT / "data" / "active-contract.psv"
 
 BOARD_ROW = re.compile(
-    r"^\|\s*(?P<row>\d+)\s*\|\s*(?P<project>[^|]+?)\s*\|\s*`(?P<ref>[0-9a-f]{40})`\s*\|\s*\*\*?NEXT\*\*?\s*\|\s*$",
+    r"^\|\s*(?P<row>\d+)\s*\|\s*(?P<project>[^|]+?)\s*\|\s*`(?P<ref>(?:[0-9a-f]{40}|[0-9a-f]{64}))`\s*\|\s*\*\*?NEXT\*\*?\s*\|\s*$",
     re.MULTILINE | re.IGNORECASE,
 )
 COMPACT_BOARD_ROW = re.compile(
@@ -39,7 +39,7 @@ BOARD_HEADING = re.compile(
     r"(?im)^ {0,3}#{1,6}[ \t]+Manual assessment board(?:[ \t]*(?:[—–:-][^\n]*)?)?[ \t]*$"
 )
 CANDIDATE_ROW = re.compile(
-    r"^\|\s*(?P<row>\d+)\s*\|\s*(?P<project>[^|]+?)\s*\|\s*`(?P<repository>[^`|]+/[^`|]+)`\s*\|\s*`(?P<ref>[0-9a-f]{40})`\s*\|",
+    r"^\|\s*(?P<row>\d+)\s*\|\s*(?P<project>[^|]+?)\s*\|\s*`(?P<repository>[^`|]+/[^`|]+)`\s*\|\s*`(?P<ref>(?:[0-9a-f]{40}|[0-9a-f]{64}))`\s*\|",
     re.MULTILINE,
 )
 

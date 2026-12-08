@@ -60,6 +60,20 @@ class AssessmentPreflightTests(unittest.TestCase):
         self.assertEqual(task.profile_version, "0.2.3")
         self.assertEqual(task.methodology_version, "0.3.5")
 
+    def test_sha256_frozen_ref_and_board(self):
+        old = "b0b999d96781516ee05e6ba961d6f3ead900da96"
+        ref = "a" * 64
+        issue = dict(ISSUE, body=ISSUE["body"].replace(old, ref))
+        comments = [{"body": COMMENTS[0]["body"].replace(old, ref)}]
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            contract = root / "active-contract.psv"
+            contract.write_text("profile_version|methodology_version\n0.2.4|0.3.8\n")
+            task = preflight.build_envelope(159, issue, comments, root=root, contract_path=contract)
+            self.assertEqual(task.review_ref, ref)
+            with self.assertRaises(preflight.PreflightError):
+                preflight.build_envelope(159, issue, [{"body": comments[0]["body"].replace(ref, ref[:40])}], root=root, contract_path=contract)
+
     def test_occupied_project_slug_uses_owner_qualified_path(self):
         with tempfile.TemporaryDirectory() as temp:
             root = Path(temp)

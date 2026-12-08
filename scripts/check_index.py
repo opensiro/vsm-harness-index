@@ -125,8 +125,8 @@ def validate_reassessment_history(
         if row["outcome"] not in REASSESSMENT_OUTCOMES:
             raise SystemExit(f"{round_id}/{harness_id}: invalid outcome {row['outcome']}")
         for ref_key in ("previous_review_ref", "checked_ref", "accepted_review_ref"):
-            if len(row[ref_key]) != 40:
-                raise SystemExit(f"{round_id}/{harness_id}: {ref_key} must be 40 characters")
+            if not re.fullmatch(r"(?:[0-9a-fA-F]{40}|[0-9a-fA-F]{64})", row[ref_key]):
+                raise SystemExit(f"{round_id}/{harness_id}: {ref_key} must be a full 40- or 64-character hexadecimal commit SHA")
         try:
             date.fromisoformat(row["checked_at"])
         except ValueError as exc:

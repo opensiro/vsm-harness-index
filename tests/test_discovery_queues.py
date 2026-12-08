@@ -74,6 +74,11 @@ class DiscoveryQueueParsingTests(unittest.TestCase):
         self.assertEqual(module.parse_candidate_repositories(body), ["owner/alpha"])
 
 
+    def test_sha256_frozen_review_ref(self) -> None:
+        ref = "a" * 64
+        body = f"| # | Project | Canonical repository | Frozen review ref |\n| --- | --- | --- | --- |\n| 1 | Alpha | `owner/alpha` | `{ref}` |"
+        self.assertEqual(module.parse_candidate_rows(body), [("owner/alpha", ref)])
+
     def test_parse_candidate_rows_preserves_review_ref(self) -> None:
         body = """| # | Project | Canonical repository | Frozen review ref |
 | ---: | --- | --- | --- |
