@@ -56,7 +56,7 @@ catalog_position|harness_id|signature
 55|codex|Opt-in MultiAgent V2 gives a root agent whole-tree current regulation as composable S3, while configurable Guardian AutoReview independently gates proposed actions as composable S3*; peer messaging and delegation still do not establish S2.
 56|gemini-cli|Local-agent execution uses isolated registries and an event-driven per-agent tool scheduler; bounded delegation and tool confirmation remain S1 support rather than S2-S5 closure.
 57|microsoft-agent-framework|Magentic's loop/stall regulation supplies agent-owned S2, while its whole-team facts/plan/progress state plus reset/replan authority supplies agent-owned S3.
-58|opencode|Build/plan agents plus a general subagent provide specialization and delegation, while user mode switching and child invocation remain below the S2 threshold.
+58|opencode|Model-led coding sessions serialize shared-file mutations and expose composable conflict arbitration; the operator regulates current work, Code Mode supports independent audit composition, and optional home-memory maintenance adapts reusable skills.
 59|agentsilex|A first-party evaluation framework exposes trajectory, response, and LLM-as-judge checks as a composable complementary-audit path, while independence and corrective authority remain developer-supplied.
 60|deerflow|A super-agent delegates to isolated subagents with memory, sandboxes, skills, and schedules; the hierarchy is operational fan-out rather than S2.
 61|strands-agents|Swarm peer handoffs include configurable repetitive-handoff detection, exposing composable S2 anti-oscillation control while higher metasystem functions remain application-supplied.
