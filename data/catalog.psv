@@ -1496,3 +1496,4 @@ catalog_position|harness_id|project_name|repository|repository_created_at|source
 1495|lintel|Lintel|https://github.com/najdimhmd/lintel|2026-12-08T08:28:20Z|github-repository-search|31cea11c184565ffdb609f10b959582a703aeec9|2026-12-08
 1496|syndatis-agent|Syndatis Agent|https://github.com/Syndatis/agent|2026-12-07T17:32:22Z|github-repository-search|258a32e96b351e3a31b040017a3584ef6841bb8486a0068b2479e32825fd0057|2026-12-08
 1497|meridian-agent|Meridian Agent|https://github.com/AimenSayoud/meridian-agent|2026-12-08T13:02:19Z|github-repository-search|993c5f8fdcd14fd54dc2443db6ec2f9794eca6ea|2026-12-08
+1498|horizon-agents|Horizon Agents|https://github.com/jiachenma4-max/Horizon-Agents|2026-12-06T06:31:56Z|github-repository-search|d46dc0ef9bd908f9afa6d317bcf36a29ef1ab188|2026-12-08

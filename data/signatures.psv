@@ -1407,3 +1407,4 @@ catalog_position|harness_id|signature
 1494|brood|A project orchestrator reuses named lanes, isolates overlapping edits through worker worktrees and revises commitments from returned child results; the operator can directly manage the same roster, while identity curation is per lane.
 1495|lintel|Serial milestone builders consume check results and fresh staged-diff reviewer findings before commit; operator checkpoints hold or resume the project and can reset downstream commitments.
 1496|syndatis-agent|Native orchestration scopes parallel work and judges child results; separate adversarial reviewers audit code, while deployment of harness improvements and persistent standing rules remain parent-owned.
+1498|horizon-agents|A local session agent iterates over persistent workspace tools, while the operator revises the managed model’s shared context and batch envelope through a status-informed restart.
