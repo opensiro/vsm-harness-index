@@ -1405,3 +1405,4 @@ catalog_position|harness_id|signature
 1492|prometheus-cad|A model iterates mechanical designs through measured build feedback; a viewer lets the owner stop or redirect the active design, and a composable visual critic returns artifact findings to repair.
 1493|harnesswalk|Pack-based model/tool execution with operator-controlled versioned policy releases, trace-backed sampled evaluation and operator-selected model tuning/canary promotion; session admission limits do not establish inter-S1 coordination.
 1494|brood|A project orchestrator reuses named lanes, isolates overlapping edits through worker worktrees and revises commitments from returned child results; the operator can directly manage the same roster, while identity curation is per lane.
+1495|lintel|Serial milestone builders consume check results and fresh staged-diff reviewer findings before commit; operator checkpoints hold or resume the project and can reset downstream commitments.

@@ -364,6 +364,7 @@ Harness names link to canonical Index assessments; **source** links open the ups
 | 4 | <a id="data-to-paper"></a>[data-to-paper](assessments/da/data-to-paper.md) ([source](https://github.com/Technion-Kishony-lab/data-to-paper)) | 2023-Q2 | 3/6 | 2/5 | 0 | 1 | 0 | `A — — A A(P) —` |
 | 4 | <a id="cowagent"></a>[CowAgent](assessments/co/cowagent.md) ([source](https://github.com/zhayujie/CowAgent)) | 2022-Q3 | 3/6 | 2/5 | 1 | 2 | 0 | `A C P — A A(P)` |
 | 4 | <a id="agno"></a>[Agno](assessments/ag/agno.md) ([source](https://github.com/agno-agi/agno)) | 2022-Q2 | 3/6 | 2/5 | 0 | 0 | 0 | `A A A — — —` |
+| 5 | <a id="lintel"></a>[Lintel](assessments/li/lintel.md) ([source](https://github.com/najdimhmd/lintel)) | 2026-Q4 | 2/6 | 1/5 | 0 | 1 | 0 | `A — P A — —` |
 | 5 | <a id="noegenesis-harness"></a>[Noegenesis Harness](assessments/no/noegenesis-harness.md) ([source](https://github.com/noegenesis-lab/harness)) | 2026-Q4 | 2/6 | 1/5 | 0 | 0 | 0 | `A — A — — —` |
 | 5 | <a id="rewind"></a>[Rewind](assessments/re/rewind.md) ([source](https://github.com/Venu005/rewind)) | 2026-Q4 | 2/6 | 1/5 | 0 | 0 | 0 | `A — — A — —` |
 | 5 | <a id="harness-lab"></a>[Harness Lab](assessments/ha/harness-lab.md) ([source](https://github.com/FarukValjevac/Harness-Lab)) | 2026-Q4 | 2/6 | 1/5 | 0 | 1 | 0 | `A — — A P —` |
