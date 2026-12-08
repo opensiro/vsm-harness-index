@@ -1490,3 +1490,4 @@ catalog_position|harness_id|project_name|repository|repository_created_at|source
 1489|noegenesis-harness|Noegenesis Harness|https://github.com/noegenesis-lab/harness|2026-12-02T09:34:20Z|github-repository-search|8297e742a3a7757b14e27300d93a944acfeb3122|2026-12-08
 1490|justrua|JustRUA|https://github.com/ZefanW/JustRUA|2026-11-06T10:56:21Z|github-repository-search|3a23247c8301cbc1042b5c9427967e8fc15a82e6|2026-12-06
 1491|gewuyou-harness|Gewuyou Harness|https://github.com/GeWuYou/gewuyou-harness|2026-12-06T03:13:31Z|github-repository-search|6cfb991f40c98951272d0a5b4d1283239c49aaf4|2026-12-08
+1492|prometheus-cad|Prometheus CAD|https://github.com/wilsonchenghy/prometheus-cad-harness|2026-12-02T00:08:04Z|github-repository-search|7ef6d599055d870c79eae2a344cc6745e96f7ca9|2026-12-08
