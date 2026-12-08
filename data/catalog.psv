@@ -1492,3 +1492,4 @@ catalog_position|harness_id|project_name|repository|repository_created_at|source
 1491|gewuyou-harness|Gewuyou Harness|https://github.com/GeWuYou/gewuyou-harness|2026-12-06T03:13:31Z|github-repository-search|6cfb991f40c98951272d0a5b4d1283239c49aaf4|2026-12-08
 1492|prometheus-cad|Prometheus CAD|https://github.com/wilsonchenghy/prometheus-cad-harness|2026-12-02T00:08:04Z|github-repository-search|7ef6d599055d870c79eae2a344cc6745e96f7ca9|2026-12-08
 1493|harnesswalk|Harnesswalk|https://github.com/vynci/harnesswalk|2026-10-30T18:13:19Z|github-repository-search|74553938249f55ac0fdaba7d8b86f2b6eb68e619|2026-12-06
+1494|brood|Brood|https://github.com/dextermiguel/brood|2026-12-05T17:36:23Z|github-repository-search|80bf262a625b252d7caeccc188e9af73909fa758|2026-12-08
