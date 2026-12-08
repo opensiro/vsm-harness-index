@@ -1481,3 +1481,4 @@ catalog_position|harness_id|project_name|repository|repository_created_at|source
 1480|teamrig|teamrig|https://github.com/teamrig/teamrig|2026-10-14T09:55:49Z|github-topic-agent-harness|b727f3b5bab06262b9f8553a2ff4c4de4b8ccb7e|2026-12-07
 1481|mishmeret|Mishmeret|https://github.com/esafern/mishmeret|2026-10-30T09:58:11Z|github-topic-agent-harness|b7dd451c4cd2f6df96aa636a61e7f8afc7980730|2026-12-07
 1482|gst-harness|GST Harness|https://github.com/Nerolithos/GST-Harness|2026-12-05T14:10:27Z|github-repository-search|426eefb058737496854713ace256c69743ccef77|2026-12-06
+1483|agentspace|AgentSpace|https://github.com/hugoev/AgentSpace|2026-12-07T04:18:39Z|github-repository-search|c622a565059bada1d58b06e9eba5f7ac92fb22b4|2026-12-08
