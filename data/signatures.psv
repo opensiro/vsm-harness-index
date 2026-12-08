@@ -1398,3 +1398,4 @@ catalog_position|harness_id|signature
 1485|damask-harness|A single desktop worker executes task todos; a GUI operator can revise a read-only planning phase before launching the same model's bounded execution and verification rounds, or rewind captured edits.
 1486|allen|An embeddable Rust session gives the model operational discretion inside a journaled tool loop, with caller-defined effect approval and fixed spend enforcement.
 1487|panesmith-harness|Separate worktree workers return changes to a model reviewer that can send findings into another iteration, while a portfolio lead resolves blocked tasks and the owner can renew or close delivery.
+1488|evocrew|Persistent model-backed specialist cells and a bounded project leader combine binding-contention control with operator-confirmed commitments; delivery-triggered Team Dream revises reusable skills, roster and playbook for future projects. Routine acceptance review does not establish distinct S3-star.
