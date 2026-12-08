@@ -732,6 +732,7 @@ Harness names link to canonical Index assessments; **source** links open the ups
 | 6 | <a id="axi"></a>[Axi](assessments/ax/axi.md) ([source](https://github.com/devsohm/axi)) | 2026-Q4 | 1/6 | 0/5 | 0 | 0 | 0 | `A — — — — —` |
 | 6 | <a id="ruhui-agent"></a>[RuHui Agent](assessments/ru/ruhui-agent.md) ([source](https://github.com/Andy1890/ruhui-agent)) | 2026-Q4 | 1/6 | 0/5 | 0 | 0 | 0 | `A — — — — —` |
 | 6 | <a id="markov-harness"></a>[markov-harness](assessments/ma/markov-harness.md) ([source](https://github.com/vokramd/markov-harness)) | 2026-Q4 | 1/6 | 0/5 | 0 | 0 | 0 | `A — — — — —` |
+| 6 | <a id="justrua"></a>[JustRUA](assessments/ju/justrua.md) ([source](https://github.com/ZefanW/JustRUA)) | 2026-Q4 | 1/6 | 0/5 | 0 | 0 | 0 | `A — — — — —` |
 | 6 | <a id="openprogram"></a>[OpenProgram](assessments/op/openprogram.md) ([source](https://github.com/FuzzyKuji/OpenProgram)) | 2026-Q4 | 1/6 | 0/5 | 3 | 1 | 0 | `A C C C — P` |
 | 6 | <a id="go-sre-harness"></a>[go-sre-harness](assessments/go/go-sre-harness.md) ([source](https://github.com/rainyZhou2/SreAgentHarness)) | 2026-Q4 | 1/6 | 0/5 | 3 | 2 | 0 | `A C C C P P` |
 | 6 | <a id="pandita-agent-harness"></a>[Pandita Agent Harness](assessments/pa/pandita-agent-harness.md) ([source](https://github.com/bhandiwad/agent-harness)) | 2026-Q4 | 1/6 | 0/5 | 0 | 0 | 0 | `A — — — — —` |
