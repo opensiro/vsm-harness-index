@@ -1483,4 +1483,5 @@ catalog_position|harness_id|project_name|repository|repository_created_at|source
 1482|gst-harness|GST Harness|https://github.com/Nerolithos/GST-Harness|2026-12-05T14:10:27Z|github-repository-search|426eefb058737496854713ace256c69743ccef77|2026-12-06
 1483|agentspace|AgentSpace|https://github.com/hugoev/AgentSpace|2026-12-07T04:18:39Z|github-repository-search|c622a565059bada1d58b06e9eba5f7ac92fb22b4|2026-12-08
 1484|intergentum|Intergentum|https://github.com/VBDUnit/intergentum|2026-11-19T10:25:37Z|github-repository-search|6a7395a45ad574162a1c6fc6b140001717a651b9|2026-12-06
-1485|allen|Allen|https://github.com/National-Compute/allen|2026-12-02T20:52:02Z|github-repository-search|31d4671ebf9996b51d8d3a9dee386767b7b6d068|2026-12-08
+1485|damask-harness|Damask Harness|https://github.com/maximus2526/damask-harness|2026-12-06T12:15:22Z|github-repository-search|b3d774aa056c1f93b8415fc02a765e6fbc5ec92a|2026-12-08
+1486|allen|Allen|https://github.com/National-Compute/allen|2026-12-02T20:52:02Z|github-repository-search|31d4671ebf9996b51d8d3a9dee386767b7b6d068|2026-12-08
