@@ -1487,3 +1487,4 @@ catalog_position|harness_id|project_name|repository|repository_created_at|source
 1486|allen|Allen|https://github.com/National-Compute/allen|2026-12-02T20:52:02Z|github-repository-search|31d4671ebf9996b51d8d3a9dee386767b7b6d068|2026-12-08
 1487|panesmith-harness|Panesmith Harness|https://github.com/astaldo-dev/harness|2026-12-03T20:46:04Z|github-repository-search|6df8ce4c084404ee91370f5e69ef42c116fa05ec|2026-12-08
 1488|evocrew|EvoCrew|https://github.com/Zuckli/evocrew|2026-12-03T05:01:23Z|github-repository-search|d324c061ff9faf750afa8968e8cc36d4afd3c54e|2026-12-06
+1489|noegenesis-harness|Noegenesis Harness|https://github.com/noegenesis-lab/harness|2026-12-02T09:34:20Z|github-repository-search|8297e742a3a7757b14e27300d93a944acfeb3122|2026-12-08
