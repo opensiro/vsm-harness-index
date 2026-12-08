@@ -1504,3 +1504,4 @@ catalog_position|harness_id|project_name|repository|repository_created_at|source
 1503|invincible-agent|Invincible Agent|https://github.com/amiriteorg/invincible-agent|2026-12-06T00:05:28Z|github-repository-search|7b4dff90609f13e1225829cfadca229d31c0f072|2026-12-08
 1504|agent-kit|Agent Kit|https://github.com/curedbylethe/agent-kit|2026-12-04T10:08:06Z|github-repository-search|7f7c96c0937005d5077a8c1d9d7e4e10ca66d887|2026-12-08
 1505|ple-agent-harness|PLE Agent Harness|https://github.com/bangfadli121-arch/ple-agent-harness|2026-12-08T13:38:39Z|github-repository-search|b49ffc0f86f37e2d6b9b35c09342b4e89b78bbfd|2026-12-08
+1506|hespa|Hespa|https://github.com/rawprogress/hespa|2026-12-08T14:05:15Z|github-repository-search|48d98ee2377002232c96cf79edfbd1c2dd4ecd45|2026-12-08
