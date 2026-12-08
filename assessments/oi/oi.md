@@ -2,8 +2,9 @@
 harness_id: oi
 project_name: oi
 repository: https://github.com/egoist/oi
-review_ref: 8dd4c80ab72cb823a6ee20a2d3e446b970303ba8
-reviewed_at: 2026-11-30
+review_ref: f83520fe499c3ff72426077d8b0fac04fd9e5f72
+reviewed_at: 2026-12-08
+assessment_changed_at: 2026-12-08
 generated_profile_version: 0.2.4
 generated_assessment_procedure_version: 0.3.8
 profile_version: 0.2.4
@@ -12,7 +13,7 @@ status: included
 autonomy_s1: A
 autonomy_s2: A
 autonomy_s3: A(P)
-autonomy_s3_star: —
+autonomy_s3_star: C
 autonomy_s4: —
 autonomy_s5: —
 ---
@@ -26,11 +27,11 @@ autonomy_s5: —
 - Relevant environment: Local project, model endpoints, user configuration, read/write permissions, optional Git and plugin/MCP dependencies.
 - Standard-distribution boundary: The shipped kernel owns tool dispatch, event store, policy gates and child registry. External tools and user-authored extensions do not supply additional decisive owners.
 - Credited operating / distribution surfaces: CLI and client adapters, native turn, tool dispatch, root and child scopes, Git isolation, interactive controls, event replay, policy review, updater.
-- Adjacent first-party surfaces excluded from ownership: Tests, simulated providers, release creation and example custom profiles. User plugins, MCP servers and providers are outside ownership where they supply separate code or decisions.
+- Adjacent first-party surfaces excluded from ownership: Tests, simulated providers, release creation and example custom profiles. User plugins, MCP servers and providers are outside autonomous ownership where they supply separate code or decisions; the shipped stop-feedback constructor is credited as C, not a shipped audit actor.
 - First-party operating / deployment modes considered: Interactive, one-shot, daemon/client, replay, reviewed tool mode, and foreground/background child agents including worktree isolation.
 - Recursion level: One oi root coding session and its direct child commitments for S2/S3. Multiple unrelated server sessions share infrastructure.
-- Reviewed revision: 8dd4c80ab72cb823a6ee20a2d3e446b970303ba8
-- Observation date: 2026-11-30
+- Reviewed revision: f83520fe499c3ff72426077d8b0fac04fd9e5f72
+- Observation date: 2026-12-08
 - Generated Profile version: 0.2.4
 - Generated Methodology version: 0.3.8
 - Current Profile version: 0.2.4
@@ -38,7 +39,7 @@ autonomy_s5: —
 
 ## Repository architecture
 
-The entry points share the kernel. The native Turn reconstructs model inputs from stored events, calls a selected model, dispatches tools and records feedback. Child scopes can use independent sessions and Git worktrees. The parent can continue during background child work and receive results in context. The terminal exposes current authoritative child statuses. Optional model review checks risky calls against a purpose-built safety prompt. Replay uses recorded observations, while the updater installs a configured verified release. [src/main.zig:222](https://github.com/egoist/oi/blob/8dd4c80ab72cb823a6ee20a2d3e446b970303ba8/src/main.zig#L222) · [src/agent.zig:155](https://github.com/egoist/oi/blob/8dd4c80ab72cb823a6ee20a2d3e446b970303ba8/src/agent.zig#L155) · [src/Turn.zig:344](https://github.com/egoist/oi/blob/8dd4c80ab72cb823a6ee20a2d3e446b970303ba8/src/Turn.zig#L344) · [src/Turn.zig:443](https://github.com/egoist/oi/blob/8dd4c80ab72cb823a6ee20a2d3e446b970303ba8/src/Turn.zig#L443) · [src/subagent.zig:671](https://github.com/egoist/oi/blob/8dd4c80ab72cb823a6ee20a2d3e446b970303ba8/src/subagent.zig#L671) · [src/subagent.zig:905](https://github.com/egoist/oi/blob/8dd4c80ab72cb823a6ee20a2d3e446b970303ba8/src/subagent.zig#L905) · [src/cli/repl.zig:415](https://github.com/egoist/oi/blob/8dd4c80ab72cb823a6ee20a2d3e446b970303ba8/src/cli/repl.zig#L415) · [src/dispatch.zig:273](https://github.com/egoist/oi/blob/8dd4c80ab72cb823a6ee20a2d3e446b970303ba8/src/dispatch.zig#L273) · [src/replay.zig:136](https://github.com/egoist/oi/blob/8dd4c80ab72cb823a6ee20a2d3e446b970303ba8/src/replay.zig#L136) · [src/cli/update.zig:238](https://github.com/egoist/oi/blob/8dd4c80ab72cb823a6ee20a2d3e446b970303ba8/src/cli/update.zig#L238)
+The entry points share the kernel. The native Turn reconstructs model inputs from stored events, calls a selected model, dispatches tools and records feedback. Child scopes can use independent sessions and Git worktrees. The parent can continue during background child work and receive results in context. The terminal exposes current authoritative child statuses. Optional model review checks risky calls against a purpose-built safety prompt. Replay uses recorded observations, while the updater installs a configured verified release. [src/main.zig](https://github.com/egoist/oi/blob/f83520fe499c3ff72426077d8b0fac04fd9e5f72/src/main.zig) · [src/agent.zig](https://github.com/egoist/oi/blob/f83520fe499c3ff72426077d8b0fac04fd9e5f72/src/agent.zig) · [src/Turn.zig](https://github.com/egoist/oi/blob/f83520fe499c3ff72426077d8b0fac04fd9e5f72/src/Turn.zig) · [src/Turn.zig](https://github.com/egoist/oi/blob/f83520fe499c3ff72426077d8b0fac04fd9e5f72/src/Turn.zig) · [src/subagent.zig](https://github.com/egoist/oi/blob/f83520fe499c3ff72426077d8b0fac04fd9e5f72/src/subagent.zig) · [src/subagent.zig](https://github.com/egoist/oi/blob/f83520fe499c3ff72426077d8b0fac04fd9e5f72/src/subagent.zig) · [src/cli/repl.zig](https://github.com/egoist/oi/blob/f83520fe499c3ff72426077d8b0fac04fd9e5f72/src/cli/repl.zig) · [src/dispatch.zig](https://github.com/egoist/oi/blob/f83520fe499c3ff72426077d8b0fac04fd9e5f72/src/dispatch.zig) · [src/replay.zig](https://github.com/egoist/oi/blob/f83520fe499c3ff72426077d8b0fac04fd9e5f72/src/replay.zig) · [src/cli/update.zig](https://github.com/egoist/oi/blob/f83520fe499c3ff72426077d8b0fac04fd9e5f72/src/cli/update.zig)
 
 ## Operational model
 
@@ -54,7 +55,7 @@ The root model translates tasks into code actions and can commission children th
 - Supporting / enforcement mechanisms: Kernel, persistent session events, tool dispatcher, guards and configured model transport.
 - Closure path: The Turn builds messages, calls the model, dispatches requested tools, records tool results and supplies their observations in subsequent steps.
 - Why this is / is not agent-owned: The kernel would still offer tools without the model, while the substantive choices and completion decision would be absent.
-- Evidence: [src/main.zig:222](https://github.com/egoist/oi/blob/8dd4c80ab72cb823a6ee20a2d3e446b970303ba8/src/main.zig#L222) · [src/agent.zig:155](https://github.com/egoist/oi/blob/8dd4c80ab72cb823a6ee20a2d3e446b970303ba8/src/agent.zig#L155) · [src/Turn.zig:344](https://github.com/egoist/oi/blob/8dd4c80ab72cb823a6ee20a2d3e446b970303ba8/src/Turn.zig#L344) · [src/Turn.zig:381](https://github.com/egoist/oi/blob/8dd4c80ab72cb823a6ee20a2d3e446b970303ba8/src/Turn.zig#L381) · [src/Turn.zig:443](https://github.com/egoist/oi/blob/8dd4c80ab72cb823a6ee20a2d3e446b970303ba8/src/Turn.zig#L443) · [src/Turn.zig:506](https://github.com/egoist/oi/blob/8dd4c80ab72cb823a6ee20a2d3e446b970303ba8/src/Turn.zig#L506)
+- Evidence: [src/main.zig](https://github.com/egoist/oi/blob/f83520fe499c3ff72426077d8b0fac04fd9e5f72/src/main.zig) · [src/agent.zig](https://github.com/egoist/oi/blob/f83520fe499c3ff72426077d8b0fac04fd9e5f72/src/agent.zig) · [src/Turn.zig](https://github.com/egoist/oi/blob/f83520fe499c3ff72426077d8b0fac04fd9e5f72/src/Turn.zig) · [src/Turn.zig](https://github.com/egoist/oi/blob/f83520fe499c3ff72426077d8b0fac04fd9e5f72/src/Turn.zig) · [src/Turn.zig](https://github.com/egoist/oi/blob/f83520fe499c3ff72426077d8b0fac04fd9e5f72/src/Turn.zig) · [src/Turn.zig](https://github.com/egoist/oi/blob/f83520fe499c3ff72426077d8b0fac04fd9e5f72/src/Turn.zig)
 - Basis: Structural, from source pinned to the reviewed revision.
 - Confidence: High within the declared source boundary.
 - Caveats: Source inspection only. Live provider behavior was outside the observation.
@@ -70,7 +71,7 @@ The root model translates tasks into code actions and can commission children th
 - Supporting / enforcement mechanisms: Model-facing interference warning, separate Git worktree and child write roots, report with commits and diff stat.
 - Closure path: The root sets disjoint files or worktree isolation. The kernel establishes the chosen child scope before execution or returns a failure to the parent. The completed worktree summary gives the parent a basis to choose subsequent integration and follow-up.
 - Why this is / is not agent-owned: Automatic worktree provisioning enforces the selected topology. With defaults unchanged, the model still owns which child starts, its task scope and whether to isolate it.
-- Evidence: [src/subagent.zig:389](https://github.com/egoist/oi/blob/8dd4c80ab72cb823a6ee20a2d3e446b970303ba8/src/subagent.zig#L389) · [src/subagent.zig:623](https://github.com/egoist/oi/blob/8dd4c80ab72cb823a6ee20a2d3e446b970303ba8/src/subagent.zig#L623) · [src/subagent.zig:671](https://github.com/egoist/oi/blob/8dd4c80ab72cb823a6ee20a2d3e446b970303ba8/src/subagent.zig#L671) · [src/subagent.zig:736](https://github.com/egoist/oi/blob/8dd4c80ab72cb823a6ee20a2d3e446b970303ba8/src/subagent.zig#L736) · [src/subagent.zig:490](https://github.com/egoist/oi/blob/8dd4c80ab72cb823a6ee20a2d3e446b970303ba8/src/subagent.zig#L490) · [src/subagent.zig:1011](https://github.com/egoist/oi/blob/8dd4c80ab72cb823a6ee20a2d3e446b970303ba8/src/subagent.zig#L1011)
+- Evidence: [src/subagent.zig](https://github.com/egoist/oi/blob/f83520fe499c3ff72426077d8b0fac04fd9e5f72/src/subagent.zig) · [src/subagent.zig](https://github.com/egoist/oi/blob/f83520fe499c3ff72426077d8b0fac04fd9e5f72/src/subagent.zig) · [src/subagent.zig](https://github.com/egoist/oi/blob/f83520fe499c3ff72426077d8b0fac04fd9e5f72/src/subagent.zig) · [src/subagent.zig](https://github.com/egoist/oi/blob/f83520fe499c3ff72426077d8b0fac04fd9e5f72/src/subagent.zig) · [src/subagent.zig](https://github.com/egoist/oi/blob/f83520fe499c3ff72426077d8b0fac04fd9e5f72/src/subagent.zig) · [src/subagent.zig](https://github.com/egoist/oi/blob/f83520fe499c3ff72426077d8b0fac04fd9e5f72/src/subagent.zig)
 - Basis: Structural, from source pinned to the reviewed revision.
 - Confidence: High within the declared source boundary.
 - Caveats: Source inspection only. Live provider behavior was outside the observation.
@@ -91,7 +92,7 @@ The root model translates tasks into code actions and can commission children th
 - Supporting / enforcement mechanisms: Child identifiers and statuses, background reports, steering events, cancellation and completion settlement.
 - Closure path: In the agent mode, start receipts and later reports enter root context. The root can update or stop a known commitment. The child receives steering at its next step or cancellation and sends a report. In the operator path, the live roster informs selection of an individual or all-child stop, and the same child cancellation/report path closes it.
 - Why this is / is not agent-owned: Registry, quotas and runtime loops do not choose which commitment to change. The respective model or operator supplies that discretion.
-- Evidence: [src/subagent.zig:826](https://github.com/egoist/oi/blob/8dd4c80ab72cb823a6ee20a2d3e446b970303ba8/src/subagent.zig#L826) · [src/subagent.zig:837](https://github.com/egoist/oi/blob/8dd4c80ab72cb823a6ee20a2d3e446b970303ba8/src/subagent.zig#L837) · [src/subagent.zig:905](https://github.com/egoist/oi/blob/8dd4c80ab72cb823a6ee20a2d3e446b970303ba8/src/subagent.zig#L905) · [src/subagent.zig:944](https://github.com/egoist/oi/blob/8dd4c80ab72cb823a6ee20a2d3e446b970303ba8/src/subagent.zig#L944) · [src/agent.zig:311](https://github.com/egoist/oi/blob/8dd4c80ab72cb823a6ee20a2d3e446b970303ba8/src/agent.zig#L311) · [src/agent.zig:442](https://github.com/egoist/oi/blob/8dd4c80ab72cb823a6ee20a2d3e446b970303ba8/src/agent.zig#L442) · [src/cli/repl.zig:415](https://github.com/egoist/oi/blob/8dd4c80ab72cb823a6ee20a2d3e446b970303ba8/src/cli/repl.zig#L415) · [src/cli/repl.zig:446](https://github.com/egoist/oi/blob/8dd4c80ab72cb823a6ee20a2d3e446b970303ba8/src/cli/repl.zig#L446)
+- Evidence: [src/subagent.zig](https://github.com/egoist/oi/blob/f83520fe499c3ff72426077d8b0fac04fd9e5f72/src/subagent.zig) · [src/subagent.zig](https://github.com/egoist/oi/blob/f83520fe499c3ff72426077d8b0fac04fd9e5f72/src/subagent.zig) · [src/subagent.zig](https://github.com/egoist/oi/blob/f83520fe499c3ff72426077d8b0fac04fd9e5f72/src/subagent.zig) · [src/subagent.zig](https://github.com/egoist/oi/blob/f83520fe499c3ff72426077d8b0fac04fd9e5f72/src/subagent.zig) · [src/agent.zig](https://github.com/egoist/oi/blob/f83520fe499c3ff72426077d8b0fac04fd9e5f72/src/agent.zig) · [src/agent.zig](https://github.com/egoist/oi/blob/f83520fe499c3ff72426077d8b0fac04fd9e5f72/src/agent.zig) · [src/cli/repl.zig](https://github.com/egoist/oi/blob/f83520fe499c3ff72426077d8b0fac04fd9e5f72/src/cli/repl.zig) · [src/cli/repl.zig](https://github.com/egoist/oi/blob/f83520fe499c3ff72426077d8b0fac04fd9e5f72/src/cli/repl.zig)
 - Basis: Structural, from source pinned to the reviewed revision.
 - Confidence: High within the declared source boundary.
 - Caveats: Source inspection only. Live provider behavior was outside the observation.
@@ -101,29 +102,29 @@ The root model translates tasks into code actions and can commission children th
 
 | Mode | Decisive owner | Trigger | Closure | Evidence |
 | --- | --- | --- | --- | --- |
-| Base (`A`) | Root model | A child result or a change in current commitments | Update the selected child's instructions at its next step, or stop it and receive its partial report | [src/subagent.zig:837](https://github.com/egoist/oi/blob/8dd4c80ab72cb823a6ee20a2d3e446b970303ba8/src/subagent.zig#L837) · [src/subagent.zig:905](https://github.com/egoist/oi/blob/8dd4c80ab72cb823a6ee20a2d3e446b970303ba8/src/subagent.zig#L905) |
-| Parent (`P`) | Interactive session operator | Roster shows outstanding current work needing intervention | Operator selects one or all live children to stop, and kernel cancels the chosen scopes | [src/cli/repl.zig:415](https://github.com/egoist/oi/blob/8dd4c80ab72cb823a6ee20a2d3e446b970303ba8/src/cli/repl.zig#L415) · [src/cli/repl.zig:446](https://github.com/egoist/oi/blob/8dd4c80ab72cb823a6ee20a2d3e446b970303ba8/src/cli/repl.zig#L446) |
+| Base (`A`) | Root model | A child result or a change in current commitments | Update the selected child's instructions at its next step, or stop it and receive its partial report | [src/subagent.zig](https://github.com/egoist/oi/blob/f83520fe499c3ff72426077d8b0fac04fd9e5f72/src/subagent.zig) · [src/subagent.zig](https://github.com/egoist/oi/blob/f83520fe499c3ff72426077d8b0fac04fd9e5f72/src/subagent.zig) |
+| Parent (`P`) | Interactive session operator | Roster shows outstanding current work needing intervention | Operator selects one or all live children to stop, and kernel cancels the chosen scopes | [src/cli/repl.zig](https://github.com/egoist/oi/blob/f83520fe499c3ff72426077d8b0fac04fd9e5f72/src/cli/repl.zig) · [src/cli/repl.zig](https://github.com/egoist/oi/blob/f83520fe499c3ff72426077d8b0fac04fd9e5f72/src/cli/repl.zig) |
 
 ## S3* — Complementary audit
 
-- State: —
-- Function: Complement current control by independently auditing operational outcomes.
-- Disturbance / variety regulated: A reported result might diverge from project reality.
-- Decisive decision or feedback right: No qualifying complementary operational-claim audit is supplied.
-- Decision owner: No qualifying owner established.
-- Supporting / enforcement mechanisms: Auto tool-call reviewer, fresh read-only exploration, session log, rewind and replay.
-- Closure path: Auto mode judges the upcoming tool call against permission policy and allows, blocks or escalates it. Generic child reports and replay diagnostics return through ordinary paths.
-- Why this is / is not agent-owned: The separate model review uses recorded request context and is a normal pre-action decision for the protected calls. The shipped explorer is a general search unit. The outcome-review profile example requires the user to compose the audit.
-- Evidence: [src/reviewer.zig:58](https://github.com/egoist/oi/blob/8dd4c80ab72cb823a6ee20a2d3e446b970303ba8/src/reviewer.zig#L58) · [src/reviewer.zig:242](https://github.com/egoist/oi/blob/8dd4c80ab72cb823a6ee20a2d3e446b970303ba8/src/reviewer.zig#L242) · [src/dispatch.zig:293](https://github.com/egoist/oi/blob/8dd4c80ab72cb823a6ee20a2d3e446b970303ba8/src/dispatch.zig#L293) · [src/subagent.zig:70](https://github.com/egoist/oi/blob/8dd4c80ab72cb823a6ee20a2d3e446b970303ba8/src/subagent.zig#L70) · [docs/subagents.md:33](https://github.com/egoist/oi/blob/8dd4c80ab72cb823a6ee20a2d3e446b970303ba8/docs/subagents.md#L33) · [src/replay.zig:136](https://github.com/egoist/oi/blob/8dd4c80ab72cb823a6ee20a2d3e446b970303ba8/src/replay.zig#L136)
-- Basis: Structural, from source pinned to the reviewed revision.
-- Confidence: High within the declared source boundary.
-- Caveats: Source inspection only. Live provider behavior was outside the observation.
-
-### Absence scope
-
-- Surfaces inspected: Auto reviewer input, disposition, read-only profile, plugin replay and session log.
-- Plausible first-party paths checked: Permission-policy checks, direct artifact review by a caller-configured child and replay of prior results.
-- Why no material first-party path remains: No packaged alternate outcome observation combines with a specifically supplied independent audit mandate and feedback to operational control.
+- State: C
+- Function: Challenge a root session's completion claim using independently acquired artifact evidence.
+- Disturbance / variety regulated: A root reports completion even when files or command results contradict the claim.
+- Decisive decision or feedback right: Independent verdict on the completion claim and return of discrepancies to the root before it ends.
+- Decision owner: Developer-composed stop-hook auditor; the native explore model makes the substantive judgment when composed with an explicit audit task.
+- Supporting / enforcement mechanisms: The stop hook receives the final claim, session and agent identity; plugin spawn starts a fresh scoped child, with built-in read-only explore, optional JSON output schema and bounded usage. The stop response supports continue rather than ordinary report-only delivery.
+- Closure path: At end_turn the native Turn waits for the stop hook; a composed plugin invokes a fresh explore child to inspect workspace artifacts and interpret the claim. A discrepancy returned as continue is appended as stop-hook context and the same root executes its next model step.
+- Boundary reachability: Standard plugin API and native stop lifecycle in the running kernel; subagents and plugin must be enabled. This is a concrete completion-specific corrective feedback seam, not just arbitrary hook programmability.
+- Why this is / is not agent-owned: Without the custom audit task and verdict-to-continue mapping there is no autonomous completion audit; the generic explore profile and pre-tool permission reviewer alone are insufficient. C credits the shipped composition path, not the external plugin as a built-in actor.
+- Evidence: [src/Turn.zig](https://github.com/egoist/oi/blob/f83520fe499c3ff72426077d8b0fac04fd9e5f72/src/Turn.zig#L510-L536) · [src/Turn.zig](https://github.com/egoist/oi/blob/f83520fe499c3ff72426077d8b0fac04fd9e5f72/src/Turn.zig#L621-L654) · [src/hooks.zig](https://github.com/egoist/oi/blob/f83520fe499c3ff72426077d8b0fac04fd9e5f72/src/hooks.zig#L1-L24) · [src/subagent.zig](https://github.com/egoist/oi/blob/f83520fe499c3ff72426077d8b0fac04fd9e5f72/src/subagent.zig#L588-L651) · [src/subagent.zig](https://github.com/egoist/oi/blob/f83520fe499c3ff72426077d8b0fac04fd9e5f72/src/subagent.zig#L671-L755) · [src/subagent.zig](https://github.com/egoist/oi/blob/f83520fe499c3ff72426077d8b0fac04fd9e5f72/src/subagent.zig#L476-L505) · [docs/plugins.md](https://github.com/egoist/oi/blob/f83520fe499c3ff72426077d8b0fac04fd9e5f72/docs/plugins.md#L105-L124) · [docs/subagents.md](https://github.com/egoist/oi/blob/f83520fe499c3ff72426077d8b0fac04fd9e5f72/docs/subagents.md#L1-L66)
+- Basis: Structural source trace at the new review ref and comparison with the historical source. Maintainer feedback is corroboration, not grade authority.
+- Confidence: Medium-high.
+- Caveats: A plugin must handle recursion, invalid or failed reports, cancellation and exhausted budgets; the native schema instruction is not a guarantee of semantic validity. The stop continuation is bounded and is not a mandatory fail-closed audit. Owner reported a mock-provider test in the original Issue; no live or mock reproduction performed in this review.
+- Claim being audited: Root completion report.
+- Ordinary reporting path: Root final text and recorded tool outcomes.
+- Complementary access path: Fresh explore child reads actual workspace artifacts with its own restricted tools.
+- Independence boundary: Separate fresh session, read-only scope and explicit independent audit mandate; same model family possible.
+- Who acts on findings: Composed hook maps discrepancy to continue; the native Turn appends feedback and invokes the root model again.
 
 ## S4 — Outside-and-then intelligence
 
@@ -135,7 +136,7 @@ The root model translates tasks into code actions and can commission children th
 - Supporting / enforcement mechanisms: Latest-release self-update, provider catalogue, extension points and replay comparisons.
 - Closure path: The updater checks and installs a verified newer package selected by release ordering. Replay reports divergences between supplied variants.
 - Why this is / is not agent-owned: Automatic version freshness implements a predetermined rule. Plugins could add a capability decision, but the native routes do not establish one.
-- Evidence: [src/cli/update.zig:102](https://github.com/egoist/oi/blob/8dd4c80ab72cb823a6ee20a2d3e446b970303ba8/src/cli/update.zig#L102) · [src/cli/update.zig:238](https://github.com/egoist/oi/blob/8dd4c80ab72cb823a6ee20a2d3e446b970303ba8/src/cli/update.zig#L238) · [src/replay.zig:158](https://github.com/egoist/oi/blob/8dd4c80ab72cb823a6ee20a2d3e446b970303ba8/src/replay.zig#L158) · [src/replay.zig:217](https://github.com/egoist/oi/blob/8dd4c80ab72cb823a6ee20a2d3e446b970303ba8/src/replay.zig#L217) · [src/agent.zig:436](https://github.com/egoist/oi/blob/8dd4c80ab72cb823a6ee20a2d3e446b970303ba8/src/agent.zig#L436)
+- Evidence: [src/cli/update.zig](https://github.com/egoist/oi/blob/f83520fe499c3ff72426077d8b0fac04fd9e5f72/src/cli/update.zig) · [src/cli/update.zig](https://github.com/egoist/oi/blob/f83520fe499c3ff72426077d8b0fac04fd9e5f72/src/cli/update.zig) · [src/replay.zig](https://github.com/egoist/oi/blob/f83520fe499c3ff72426077d8b0fac04fd9e5f72/src/replay.zig) · [src/replay.zig](https://github.com/egoist/oi/blob/f83520fe499c3ff72426077d8b0fac04fd9e5f72/src/replay.zig) · [src/agent.zig](https://github.com/egoist/oi/blob/f83520fe499c3ff72426077d8b0fac04fd9e5f72/src/agent.zig)
 - Basis: Structural, from source pinned to the reviewed revision.
 - Confidence: High within the declared source boundary.
 - Caveats: Source inspection only. Live provider behavior was outside the observation.
@@ -156,7 +157,7 @@ The root model translates tasks into code actions and can commission children th
 - Supporting / enforcement mechanisms: Rule files, permission modes, runtime review and operator overrides.
 - Closure path: Rule chains constrain calls and individual approvals can change the treatment of similar actions.
 - Why this is / is not agent-owned: The review/escalation route governs whether a pending operation is permitted. It does not adjudicate system purpose or identity.
-- Evidence: [src/gate.zig:50](https://github.com/egoist/oi/blob/8dd4c80ab72cb823a6ee20a2d3e446b970303ba8/src/gate.zig#L50) · [src/dispatch.zig:293](https://github.com/egoist/oi/blob/8dd4c80ab72cb823a6ee20a2d3e446b970303ba8/src/dispatch.zig#L293) · [src/dispatch.zig:352](https://github.com/egoist/oi/blob/8dd4c80ab72cb823a6ee20a2d3e446b970303ba8/src/dispatch.zig#L352) · [src/Kernel.zig:713](https://github.com/egoist/oi/blob/8dd4c80ab72cb823a6ee20a2d3e446b970303ba8/src/Kernel.zig#L713) · [src/config.zig:83](https://github.com/egoist/oi/blob/8dd4c80ab72cb823a6ee20a2d3e446b970303ba8/src/config.zig#L83)
+- Evidence: [src/gate.zig](https://github.com/egoist/oi/blob/f83520fe499c3ff72426077d8b0fac04fd9e5f72/src/gate.zig) · [src/dispatch.zig](https://github.com/egoist/oi/blob/f83520fe499c3ff72426077d8b0fac04fd9e5f72/src/dispatch.zig) · [src/dispatch.zig](https://github.com/egoist/oi/blob/f83520fe499c3ff72426077d8b0fac04fd9e5f72/src/dispatch.zig) · [src/Kernel.zig](https://github.com/egoist/oi/blob/f83520fe499c3ff72426077d8b0fac04fd9e5f72/src/Kernel.zig) · [src/config.zig](https://github.com/egoist/oi/blob/f83520fe499c3ff72426077d8b0fac04fd9e5f72/src/config.zig)
 - Basis: Structural, from source pinned to the reviewed revision.
 - Confidence: High within the declared source boundary.
 - Caveats: Source inspection only. Live provider behavior was outside the observation.
@@ -177,4 +178,4 @@ Model feedback, worktree separation and permissions absorb task disturbances. Th
 
 ## Evidence gaps
 
-The findings are source-backed. Live provider, reviewed shell, multi-agent Git workspace and daemon interactions were not executed in this assessment.
+The findings are source-backed. Live provider, reviewed shell, multi-agent Git workspace and daemon interactions were not executed in this assessment; no independent secondary semantic review is claimed. Historical comparison: [old stop loop](https://github.com/egoist/oi/blob/8dd4c80ab72cb823a6ee20a2d3e446b970303ba8/src/Turn.zig#L448-L477), [old spawn API](https://github.com/egoist/oi/blob/8dd4c80ab72cb823a6ee20a2d3e446b970303ba8/docs/plugins.md), and [old read-only profiles](https://github.com/egoist/oi/blob/8dd4c80ab72cb823a6ee20a2d3e446b970303ba8/docs/subagents.md) already expose the relevant constructor. The S3* correction is principally stronger evidence of same-ref composability, not attributed to post-review development. [Owner feedback](https://github.com/egoist/oi/issues/8#issuecomment-7319315786) reports a mock test; not independently reproduced. The current ref retains these routes. All six ownership functions were checked within the existing root/direct-child boundary; no separate new mode inferred from the web UI.
