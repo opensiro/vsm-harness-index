@@ -1402,3 +1402,4 @@ catalog_position|harness_id|signature
 1489|noegenesis-harness|Agent-defined wakeup rules filter persistent external event streams, and a host model can inspect, redirect or cancel active cross-harness delegations when outcomes return.
 1490|justrua|One persistent model conversation controls a simulated dual-arm robot using measured RGB/depth and proprioception, constrained native coding and truncated Cartesian motions; executed-prefix and gripper feedback drive subsequent S1 decisions without a separate metasystem.
 1491|gewuyou-harness|A model lead resolves scope collisions across worker assignments, transfers live commitments through an exclusive-writer handoff, and returns independent checkout findings to implementation.
+1492|prometheus-cad|A model iterates mechanical designs through measured build feedback; a viewer lets the owner stop or redirect the active design, and a composable visual critic returns artifact findings to repair.
