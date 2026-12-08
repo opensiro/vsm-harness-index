@@ -2,8 +2,9 @@
 harness_id: keel
 project_name: Keel
 repository: https://github.com/agent-sh/keel
-review_ref: a7981c9d6d022d3086e6ac09dc9358f0aba4727b
-reviewed_at: 2026-11-20
+review_ref: 1d78b0c70653325abe9eea2886d445458e22d467
+reviewed_at: 2026-12-08
+assessment_changed_at: 2026-12-08
 generated_profile_version: 0.2.4
 generated_assessment_procedure_version: 0.3.8
 profile_version: 0.2.4
@@ -13,7 +14,7 @@ autonomy_s1: A
 autonomy_s2: A
 autonomy_s3: A
 autonomy_s3_star: A
-autonomy_s4: —
+autonomy_s4: P
 autonomy_s5: P
 ---
 
@@ -29,8 +30,8 @@ autonomy_s5: P
 - Adjacent first-party surfaces excluded from ownership: Development test suites, installer scripts, maintainer infrastructure and external provider/plugin implementations.
 - First-party operating / deployment modes considered: Local coding sessions with optional subagents, goal verifier, human-triggered review and optional linked machines.
 - Recursion level: An owner-managed local installation, with an active team scoped to its parent coding session.
-- Reviewed revision: a7981c9d6d022d3086e6ac09dc9358f0aba4727b
-- Observation date: 2026-11-20
+- Reviewed revision: 1d78b0c70653325abe9eea2886d445458e22d467
+- Observation date: 2026-12-08
 - Generated Profile version: 0.2.4
 - Generated Methodology version: 0.3.8
 - Current Profile version: 0.2.4
@@ -38,7 +39,7 @@ autonomy_s5: P
 
 ## Repository architecture
 
-The event-persisted engine builds prompts, conducts model turns, executes tools and adds their results to the session lineage. Server modules add worktrees, agents, verification, fleet routing and trust controls. Linked machines provide additional execution placements. [src/engine/turn.ts](https://github.com/agent-sh/keel/blob/a7981c9d6d022d3086e6ac09dc9358f0aba4727b/src/engine/turn.ts), [src/core/store.ts](https://github.com/agent-sh/keel/blob/a7981c9d6d022d3086e6ac09dc9358f0aba4727b/src/core/store.ts), [src/server/routes/index.ts](https://github.com/agent-sh/keel/blob/a7981c9d6d022d3086e6ac09dc9358f0aba4727b/src/server/routes/index.ts), [src/fleet/placement.ts](https://github.com/agent-sh/keel/blob/a7981c9d6d022d3086e6ac09dc9358f0aba4727b/src/fleet/placement.ts).
+The event-persisted engine builds prompts, conducts model turns, executes tools and adds their results to the session lineage. Server modules add worktrees, agents, verification, fleet routing and trust controls. Linked machines provide additional execution placements. [src/engine/turn.ts](https://github.com/agent-sh/keel/blob/1d78b0c70653325abe9eea2886d445458e22d467/src/engine/turn.ts), [src/core/store.ts](https://github.com/agent-sh/keel/blob/1d78b0c70653325abe9eea2886d445458e22d467/src/core/store.ts), [src/server/routes/index.ts](https://github.com/agent-sh/keel/blob/1d78b0c70653325abe9eea2886d445458e22d467/src/server/routes/index.ts), [src/fleet/placement.ts](https://github.com/agent-sh/keel/blob/1d78b0c70653325abe9eea2886d445458e22d467/src/fleet/placement.ts).
 
 ## Operational model
 
@@ -55,7 +56,7 @@ Top-level sessions carry software work. In the supported team mode, a parent ses
 - Closure path: Tool results enter the session history and determine the next model step or final output.
 - Boundary reachability: The shipped daemon installs the built-in engine and workspace tools. Both the web UI and CLI reach it.
 - Why this is / is not agent-owned: The session model decides what action to take after seeing tool returns.
-- Evidence: [src/engine/turn.ts](https://github.com/agent-sh/keel/blob/a7981c9d6d022d3086e6ac09dc9358f0aba4727b/src/engine/turn.ts#L739-L931), [src/automation/agents.ts](https://github.com/agent-sh/keel/blob/a7981c9d6d022d3086e6ac09dc9358f0aba4727b/src/automation/agents.ts), [src/core/store.ts](https://github.com/agent-sh/keel/blob/a7981c9d6d022d3086e6ac09dc9358f0aba4727b/src/core/store.ts).
+- Evidence: [src/engine/turn.ts](https://github.com/agent-sh/keel/blob/1d78b0c70653325abe9eea2886d445458e22d467/src/engine/turn.ts), [src/automation/agents.ts](https://github.com/agent-sh/keel/blob/1d78b0c70653325abe9eea2886d445458e22d467/src/automation/agents.ts), [src/core/store.ts](https://github.com/agent-sh/keel/blob/1d78b0c70653325abe9eea2886d445458e22d467/src/core/store.ts).
 - Basis: Explicit
 - Confidence: High
 - Caveats: ACP and provider-specific external runtime internals are outside the credited loop.
@@ -71,7 +72,7 @@ Top-level sessions carry software work. In the supported team mode, a parent ses
 - Closure path: Workers report branch and work disposition to the parent. The parent can instruct a worker, consume its isolated branch or leave it out.
 - Boundary reachability: The tool starts native workers and defaults to worktree isolation for writable Git workers. The branch convention and parent report are built into their instructions and return path.
 - Why this is / is not agent-owned: The resolver/merge choice is a discretionary parent model decision. Deterministic isolation limits interference but does not resolve returned changes.
-- Evidence: [src/automation/agents.ts](https://github.com/agent-sh/keel/blob/a7981c9d6d022d3086e6ac09dc9358f0aba4727b/src/automation/agents.ts#L409-L490), [src/automation/agents.ts](https://github.com/agent-sh/keel/blob/a7981c9d6d022d3086e6ac09dc9358f0aba4727b/src/automation/agents.ts#L622-L648), [src/automation/tools.ts](https://github.com/agent-sh/keel/blob/a7981c9d6d022d3086e6ac09dc9358f0aba4727b/src/automation/tools.ts#L66-L112), [src/worktree/manager.ts](https://github.com/agent-sh/keel/blob/a7981c9d6d022d3086e6ac09dc9358f0aba4727b/src/worktree/manager.ts).
+- Evidence: [src/automation/agents.ts](https://github.com/agent-sh/keel/blob/1d78b0c70653325abe9eea2886d445458e22d467/src/automation/agents.ts), [src/automation/agents.ts](https://github.com/agent-sh/keel/blob/1d78b0c70653325abe9eea2886d445458e22d467/src/automation/agents.ts), [src/automation/tools.ts](https://github.com/agent-sh/keel/blob/1d78b0c70653325abe9eea2886d445458e22d467/src/automation/tools.ts), [src/worktree/manager.ts](https://github.com/agent-sh/keel/blob/1d78b0c70653325abe9eea2886d445458e22d467/src/worktree/manager.ts).
 - Basis: Structural
 - Confidence: High
 - Caveats: The documented shared-checkout override removes this isolation. No claim that a merge is always attempted or conflict-free.
@@ -92,7 +93,7 @@ Top-level sessions carry software work. In the supported team mode, a parent ses
 - Closure path: Interventions change the worker commitment or terminate it. Continued results and stopped dispositions report back to the parent.
 - Boundary reachability: The agent control and status tools are installed by the daemon and exposed to supported parent sessions in its normal toolkit.
 - Why this is / is not agent-owned: The parent chooses the commitment change. Runtime caps, state and allowed targets enforce the choice.
-- Evidence: [src/automation/tools.ts](https://github.com/agent-sh/keel/blob/a7981c9d6d022d3086e6ac09dc9358f0aba4727b/src/automation/tools.ts#L163-L216), [src/automation/tools.ts](https://github.com/agent-sh/keel/blob/a7981c9d6d022d3086e6ac09dc9358f0aba4727b/src/automation/tools.ts#L237-L252), [src/automation/tools.ts](https://github.com/agent-sh/keel/blob/a7981c9d6d022d3086e6ac09dc9358f0aba4727b/src/automation/tools.ts#L380-L393), [src/automation/agents.ts](https://github.com/agent-sh/keel/blob/a7981c9d6d022d3086e6ac09dc9358f0aba4727b/src/automation/agents.ts#L622-L648).
+- Evidence: [src/automation/tools.ts](https://github.com/agent-sh/keel/blob/1d78b0c70653325abe9eea2886d445458e22d467/src/automation/tools.ts), [src/automation/tools.ts](https://github.com/agent-sh/keel/blob/1d78b0c70653325abe9eea2886d445458e22d467/src/automation/tools.ts), [src/automation/tools.ts](https://github.com/agent-sh/keel/blob/1d78b0c70653325abe9eea2886d445458e22d467/src/automation/tools.ts), [src/automation/agents.ts](https://github.com/agent-sh/keel/blob/1d78b0c70653325abe9eea2886d445458e22d467/src/automation/agents.ts).
 - Basis: Structural
 - Confidence: High
 - Caveats: Team scope is one active parent session. Fleet rule matching and helper-wide visibility do not establish a separate installation-wide autonomous control grade.
@@ -110,7 +111,7 @@ Top-level sessions carry software work. In the supported team mode, a parent ses
 - Closure path: Only a met verifier verdict admits verified achievement. A not-met verdict and evidence return to the producing agent to continue. Separately the GUI can route review findings for fix.
 - Boundary reachability: The daemon's automation installs the goal verifier and calls it after a positive ordinary judge. The built-in review route separately exposes a fresh-context diff check.
 - Why this is / is not agent-owned: The verifier makes an independent judgment about observed artifacts. The scheduler and verdict handler enforce the recorded consequence.
-- Evidence: [src/automation/verify.ts](https://github.com/agent-sh/keel/blob/a7981c9d6d022d3086e6ac09dc9358f0aba4727b/src/automation/verify.ts), [src/automation/goals.ts](https://github.com/agent-sh/keel/blob/a7981c9d6d022d3086e6ac09dc9358f0aba4727b/src/automation/goals.ts#L197-L249), [src/server/routes/reviews.ts](https://github.com/agent-sh/keel/blob/a7981c9d6d022d3086e6ac09dc9358f0aba4727b/src/server/routes/reviews.ts#L96-L204).
+- Evidence: [src/automation/verify.ts](https://github.com/agent-sh/keel/blob/1d78b0c70653325abe9eea2886d445458e22d467/src/automation/verify.ts), [src/automation/goals.ts](https://github.com/agent-sh/keel/blob/1d78b0c70653325abe9eea2886d445458e22d467/src/automation/goals.ts), [src/server/routes/reviews.ts](https://github.com/agent-sh/keel/blob/1d78b0c70653325abe9eea2886d445458e22d467/src/server/routes/reviews.ts).
 - Basis: Explicit
 - Confidence: High
 - Caveats: This is an audit of goal closure in the enabled goal session. Read-only execution limits which checks can be run.
@@ -122,24 +123,23 @@ Top-level sessions carry software work. In the supported team mode, a parent ses
 
 ## S4 — Outside-and-then intelligence
 
-- State: —
-- Function: Choose a prospective capability adaptation from external intelligence.
-- Disturbance / variety regulated: Changes in model providers, fleets or future mission conditions can change the needed operating capability.
-- Decisive decision or feedback right: No specific first-party loop was established for selecting such adaptation and returning it to current capability.
-- Decision owner: None established.
-- Supporting / enforcement mechanisms: The platform lists models and fleet resources, reacts to wait signals, schedules follow-up, and supports task-local advisor/model switching.
-- Closure path: Configured triggers resume work. Fleet selection and model switching change current placement or inference when commanded.
-- Why this is / is not agent-owned: The inspected first-party paths monitor or affect current and scheduled tasks. They do not close prospective adaptation of the installation's operating capabilities.
-- Evidence: [src/automation/consult.ts](https://github.com/agent-sh/keel/blob/a7981c9d6d022d3086e6ac09dc9358f0aba4727b/src/automation/consult.ts), [src/automation/loops.ts](https://github.com/agent-sh/keel/blob/a7981c9d6d022d3086e6ac09dc9358f0aba4727b/src/automation/loops.ts), [src/automation/waits.ts](https://github.com/agent-sh/keel/blob/a7981c9d6d022d3086e6ac09dc9358f0aba4727b/src/automation/waits.ts), [src/fleet/placement.ts](https://github.com/agent-sh/keel/blob/a7981c9d6d022d3086e6ac09dc9358f0aba4727b/src/fleet/placement.ts), [src/helper/helper.ts](https://github.com/agent-sh/keel/blob/a7981c9d6d022d3086e6ac09dc9358f0aba4727b/src/helper/helper.ts), [src/server/routes/switch.ts](https://github.com/agent-sh/keel/blob/a7981c9d6d022d3086e6ac09dc9358f0aba4727b/src/server/routes/switch.ts).
-- Basis: Structural
-- Confidence: Medium
-- Caveats: An operator could apply external judgment through the exposed settings outside a shipped intelligence loop.
-
-### Absence scope
-
-- Surfaces inspected: Advisor, helper, waits, scheduled loops, provider selection and fleet placement.
-- Plausible first-party paths checked: External event recognition, self-paced responses, owner-enabled helper, provider and fleet capabilities, and possible policy return.
-- Why no material first-party path remains: Signals wake or redirect the existing work. Advisor sees its current transcript and fleet placement matches configured rules, with no first-party prospective capability judgment and return identified.
+- State: P
+- Function: Evaluate prospective model and capability-setting alternatives for future coding operations, then retain or reject changes.
+- Disturbance / variety regulated: New externally listed models, changed provider capabilities/cost and changes in agent operating settings.
+- Decisive decision or feedback right: Owner chooses whether to trial a candidate, judges the comparative evidence, and chooses a durable model tier or capability setting for subsequent operations.
+- Decision owner: Legitimate local installation owner; deterministic trial engine produces bounded evidence, not adoption authority.
+- Supporting / enforcement mechanisms: Provider first-seen ledger, candidate listing, role-specific experiment with control/trial arms, cost/error guards, frozen reports, owner settings and keep/drop routes.
+- Closure path: A new model is identified against the provider's earlier listings. The owner chooses a role trial; new trees receive current versus candidate routing, with measurements and guard stopping. After the experiment stops the trial override expires. The owner may change the durable reader/agent tier in settings, or keep a setting trial via the explicit keep route; subsequent reader and worker model selection consumes those settings.
+- Boundary reachability: First-party local daemon routes and the owner's model/experiment/settings UI; listed model and provider access required. Native role trials are not per-consumer persistent adaptation.
+- Why this is / is not agent-owned: The trial and its guard calculations are deterministic. No qualifying autonomous actor is supplied with authority to interpret prospective alternatives and durably adopt them; generic settings/API expressiveness or a temporary trial is not a function-specific autonomous adoption contract. Parent selection and return are operationally closed.
+- Evidence: [src/providers/first-seen.ts](https://github.com/agent-sh/keel/blob/1d78b0c70653325abe9eea2886d445458e22d467/src/providers/first-seen.ts) · [src/providers/registry.ts](https://github.com/agent-sh/keel/blob/1d78b0c70653325abe9eea2886d445458e22d467/src/providers/registry.ts) · [src/server/routes/model-trials.ts](https://github.com/agent-sh/keel/blob/1d78b0c70653325abe9eea2886d445458e22d467/src/server/routes/model-trials.ts#L68-L99) · [src/admin/model-trials.ts](https://github.com/agent-sh/keel/blob/1d78b0c70653325abe9eea2886d445458e22d467/src/admin/model-trials.ts) · [src/admin/experiments.ts](https://github.com/agent-sh/keel/blob/1d78b0c70653325abe9eea2886d445458e22d467/src/admin/experiments.ts#L384-L392) · [src/engine/model-trial.ts](https://github.com/agent-sh/keel/blob/1d78b0c70653325abe9eea2886d445458e22d467/src/engine/model-trial.ts#L38-L49) · [src/server/routes/admin.ts](https://github.com/agent-sh/keel/blob/1d78b0c70653325abe9eea2886d445458e22d467/src/server/routes/admin.ts#L185-L195) · [src/server/routes/setting-trials.ts](https://github.com/agent-sh/keel/blob/1d78b0c70653325abe9eea2886d445458e22d467/src/server/routes/setting-trials.ts#L113-L135) · [src/engine/agent-defaults.ts](https://github.com/agent-sh/keel/blob/1d78b0c70653325abe9eea2886d445458e22d467/src/engine/agent-defaults.ts#L1-L37) · [src/engine/turn.ts](https://github.com/agent-sh/keel/blob/1d78b0c70653325abe9eea2886d445458e22d467/src/engine/turn.ts#L1519-L1525) · [src/automation/agents.ts](https://github.com/agent-sh/keel/blob/1d78b0c70653325abe9eea2886d445458e22d467/src/automation/agents.ts)
+- Basis: Source trace; historical source comparison and current owner-facing native trial routes.
+- Confidence: High for the parent-governed loop, medium for bounded absence of autonomous adoption.
+- Caveats: No live model trial or measured gain was reproduced. No claim that a specific reader model can be retained for an individual consumer; the current reader tier is shared. The external controller described in the discussion is not credited as a shipped actor.
+- External distinction: New provider model listings differentiated from account/baseline changes; model costs and guarded comparison outcomes.
+- Future / prospective distinction: Compare capability configuration for later session trees, not only route a failed call.
+- Adaptation option generated: Owner chooses listed candidate and role; runtime constructs control and candidate arms and guarded report.
+- Path back into current capability / S3: Owner persists tier or keeps tested setting; later tree routing and agent defaults consume it.
 
 ## S5 — Policy and identity
 
@@ -152,7 +152,7 @@ Top-level sessions carry software work. In the supported team mode, a parent ses
 - Closure path: On operative prompt construction or refresh, owner-authorized standing instructions enter model messages and govern subsequent turns.
 - Boundary reachability: The shipped owner settings and Trust routes are installed in the daemon and the engine checks their results when building system prompts.
 - Why this is / is not agent-owned: The owner fixes standing instructions and approves or rejects project versions. The model follows the instructions supplied at that boundary.
-- Evidence: [src/engine/turn.ts](https://github.com/agent-sh/keel/blob/a7981c9d6d022d3086e6ac09dc9358f0aba4727b/src/engine/turn.ts#L148-L218), [src/engine/prompt-store.ts](https://github.com/agent-sh/keel/blob/a7981c9d6d022d3086e6ac09dc9358f0aba4727b/src/engine/prompt-store.ts), [src/safety/trust.ts](https://github.com/agent-sh/keel/blob/a7981c9d6d022d3086e6ac09dc9358f0aba4727b/src/safety/trust.ts), [src/server/routes/trust.ts](https://github.com/agent-sh/keel/blob/a7981c9d6d022d3086e6ac09dc9358f0aba4727b/src/server/routes/trust.ts), [src/server/routes/surfaces.ts](https://github.com/agent-sh/keel/blob/a7981c9d6d022d3086e6ac09dc9358f0aba4727b/src/server/routes/surfaces.ts).
+- Evidence: [src/engine/turn.ts](https://github.com/agent-sh/keel/blob/1d78b0c70653325abe9eea2886d445458e22d467/src/engine/turn.ts), [src/engine/prompt-store.ts](https://github.com/agent-sh/keel/blob/1d78b0c70653325abe9eea2886d445458e22d467/src/engine/prompt-store.ts), [src/safety/trust.ts](https://github.com/agent-sh/keel/blob/1d78b0c70653325abe9eea2886d445458e22d467/src/safety/trust.ts), [src/server/routes/trust.ts](https://github.com/agent-sh/keel/blob/1d78b0c70653325abe9eea2886d445458e22d467/src/server/routes/trust.ts), [src/server/routes/surfaces.ts](https://github.com/agent-sh/keel/blob/1d78b0c70653325abe9eea2886d445458e22d467/src/server/routes/surfaces.ts).
 - Basis: Structural
 - Confidence: High
 - Caveats: Policy is the standing instruction authority. Individual tool permission approval is narrower and does not supply the S5 claim.
@@ -179,3 +179,5 @@ Separate child checkouts absorb write interference. Goal verification returns di
 ## Evidence gaps
 
 Static review at the pinned commit. No live model calls, linked machines, externally hosted ACP sessions, or workspaces were exercised.
+
+Historical/new-ref re-review: the November 20 source tree lacked the first-seen/model-trial/experiment files now supporting the prospective option and comparison path. The earlier consult/loop/switch mechanisms alone do not establish an adaptation decision. See [historical tree](https://github.com/agent-sh/keel/tree/a7981c9d6d022d3086e6ac09dc9358f0aba4727b) and [current source comparison](https://github.com/agent-sh/keel/compare/a7981c9d6d022d3086e6ac09dc9358f0aba4727b...1d78b0c70653325abe9eea2886d445458e22d467). The [maintainer feedback](https://github.com/agent-sh/keel/issues/1#issuecomment-7410339361) corroborates temporary trial vs durable shared tier; it is not assessment authority. Revalidated the existing local daemon/active parent team boundary: native model loop, agent worktree isolation, steering/wait/stop, separate goal verifier and owner trust routes remain reachable. Static source review only; no independent secondary review or runtime experiment claimed.
