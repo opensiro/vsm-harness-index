@@ -1410,3 +1410,4 @@ catalog_position|harness_id|signature
 1498|horizon-agents|A local session agent iterates over persistent workspace tools, while the operator revises the managed model’s shared context and batch envelope through a status-informed restart.
 1499|revit-harness|A Revit planner selects live model reads and forms grounded design cards, while every model-origin write requires designer confirmation and returns the actual execution receipt into later turns.
 1500|icolink|Roundtable CLIs revise independent positions until unanimous agreement; lead-graph reviewers return change requests to executors, and a paused run waits for an operator’s budget decision.
+1501|codant|Parent workers choose conflict-aware write scopes and reasoned retry or abandonment of required children; a separate Soldier judges the complete candidate diff and blocks critical findings before exact-candidate checks.
