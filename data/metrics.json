@@ -3,11 +3,11 @@
   "snapshot_date": "2026-12-09",
   "corpus": {
     "included_assessments": 1411,
-    "canonical_assessments": 1515,
-    "excluded_assessments": 104,
-    "proposed_assessments": 10,
-    "catalog_entries": 1515,
-    "catalog_entries_without_included_assessment": 104,
+    "canonical_assessments": 1516,
+    "excluded_assessments": 105,
+    "proposed_assessments": 9,
+    "catalog_entries": 1516,
+    "catalog_entries_without_included_assessment": 105,
     "reassessment_events": 96,
     "full_a_assessments": 2
   },
