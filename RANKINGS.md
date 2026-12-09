@@ -688,6 +688,7 @@ Harness names link to canonical Index assessments; **source** links open the ups
 | 5 | <a id="swarms"></a>[Swarms](assessments/sw/swarms.md) ([source](https://github.com/kyegomez/swarms)) | 2023-Q2 | 2/6 | 1/5 | 1 | 0 | 3 | `A C A ? ? ?` |
 | 5 | <a id="camel-workforce"></a>[CAMEL Workforce](assessments/ca/camel-workforce.md) ([source](https://github.com/camel-ai/camel)) | 2023-Q1 | 2/6 | 1/5 | 1 | 0 | 0 | `A C A — — —` |
 | 5 | <a id="go-micro"></a>[Go Micro](assessments/go/go-micro.md) ([source](https://github.com/micro/go-micro)) | 2015-Q1 | 2/6 | 1/5 | 1 | 1 | 0 | `A — — C A(P) —` |
+| 6 | <a id="free-agent-harness"></a>[Free Agent Harness](assessments/fr/free-agent-harness.md) ([source](https://github.com/manhduonghn/free-agent-harness)) | 2026-Q4 | 1/6 | 0/5 | 0 | 0 | 0 | `A — — — — —` |
 | 6 | <a id="agentspace"></a>[AgentSpace](assessments/ag/agentspace.md) ([source](https://github.com/hugoev/AgentSpace)) | 2026-Q4 | 1/6 | 0/5 | 0 | 1 | 0 | `A — P — — —` |
 | 6 | <a id="damask-harness"></a>[Damask Harness](assessments/da/damask-harness.md) ([source](https://github.com/maximus2526/damask-harness)) | 2026-Q4 | 1/6 | 0/5 | 0 | 1 | 0 | `A — P — — —` |
 | 6 | <a id="horizon-agents"></a>[Horizon Agents](assessments/ho/horizon-agents.md) ([source](https://github.com/jiachenma4-max/Horizon-Agents)) | 2026-Q4 | 1/6 | 0/5 | 0 | 1 | 0 | `A — P — — —` |
