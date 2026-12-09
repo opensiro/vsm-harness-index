@@ -158,6 +158,7 @@ Harness names link to canonical Index assessments; **source** links open the ups
 | 3 | <a id="openags"></a>[OpenAGS](assessments/op/openags.md) ([source](https://github.com/openags/auto-researcher)) | 2024-Q2 | 4/6 | 3/5 | 0 | 0 | 0 | `A — A A A —` |
 | 3 | <a id="konductor"></a>[Konductor](assessments/ko/konductor.md) ([source](https://github.com/aws-solutions/konductor)) | 2023-Q1 | 4/6 | 3/5 | 0 | 0 | 1 | `A A A A ? —` |
 | 3 | <a id="opencursor"></a>[OpenCursor](assessments/op/opencursor.md) ([source](https://github.com/PawanOsman/OpenCursor)) | 2022-Q4 | 4/6 | 3/5 | 0 | 0 | 0 | `A A A A — —` |
+| 4 | <a id="quip"></a>[Quip](assessments/qu/quip.md) ([source](https://github.com/sam0x17/quip)) | 2026-Q4 | 3/6 | 2/5 | 0 | 1 | 0 | `A A A(P) — — —` |
 | 4 | <a id="icolink"></a>[icolink](assessments/ic/icolink.md) ([source](https://github.com/Octangulus-1130/icolink)) | 2026-Q4 | 3/6 | 2/5 | 0 | 1 | 0 | `A A P A — —` |
 | 4 | <a id="brood"></a>[Brood](assessments/br/brood.md) ([source](https://github.com/dextermiguel/brood)) | 2026-Q4 | 3/6 | 2/5 | 0 | 1 | 0 | `A A A(P) — — —` |
 | 4 | <a id="panesmith-harness"></a>[Panesmith Harness](assessments/pa/panesmith-harness.md) ([source](https://github.com/astaldo-dev/harness)) | 2026-Q4 | 3/6 | 2/5 | 0 | 1 | 0 | `A — A(P) A — —` |
