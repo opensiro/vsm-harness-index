@@ -1507,3 +1507,4 @@ catalog_position|harness_id|project_name|repository|repository_created_at|source
 1506|hespa|Hespa|https://github.com/rawprogress/hespa|2026-12-08T14:05:15Z|github-repository-search|48d98ee2377002232c96cf79edfbd1c2dd4ecd45|2026-12-08
 1507|agent-harness-1nm|Agent Harness (1nm)|https://github.com/1nm/agent-harness|2026-12-08T01:06:42Z|github-repository-search|252c9d3faba2144284d8b679494b9ba4cfef9f5a|2026-12-09
 1508|free-agent-harness|Free Agent Harness|https://github.com/manhduonghn/free-agent-harness|2026-12-09T01:58:23Z|github-repository-search|506a93c2c89ccacfcf4ec45f65c273995ebc7b21|2026-12-09
+1509|quip|Quip|https://github.com/sam0x17/quip|2026-12-08T03:53:45Z|github-repository-search|cd7836bd86682e0f22f34fcb8a4f1ac69ebe5c4e|2026-12-09
