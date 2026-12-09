@@ -375,6 +375,7 @@ Harness names link to canonical Index assessments; **source** links open the ups
 | 5 | <a id="design-harness"></a>[Design Harness](assessments/de/design-harness.md) ([source](https://github.com/aneettadvs/design-harness)) | 2026-Q4 | 2/6 | 1/5 | 0 | 2 | 0 | `A A — — P P` |
 | 5 | <a id="ple-agent-harness"></a>[PLE Agent Harness](assessments/pl/ple-agent-harness.md) ([source](https://github.com/bangfadli121-arch/ple-agent-harness)) | 2026-Q4 | 2/6 | 1/5 | 0 | 0 | 0 | `A — — A — —` |
 | 5 | <a id="lintel"></a>[Lintel](assessments/li/lintel.md) ([source](https://github.com/najdimhmd/lintel)) | 2026-Q4 | 2/6 | 1/5 | 0 | 1 | 0 | `A — P A — —` |
+| 5 | <a id="eskwisit-harness-kit"></a>[Harness Kit](assessments/es/eskwisit-harness-kit.md) ([source](https://github.com/eskwisit/harness-kit)) | 2026-Q4 | 2/6 | 1/5 | 1 | 1 | 0 | `A A P C — —` |
 | 5 | <a id="agent-harness-1nm"></a>[Agent Harness (1nm)](assessments/ag/agent-harness-1nm.md) ([source](https://github.com/1nm/agent-harness)) | 2026-Q4 | 2/6 | 1/5 | 0 | 1 | 0 | `A — P A — —` |
 | 5 | <a id="noegenesis-harness"></a>[Noegenesis Harness](assessments/no/noegenesis-harness.md) ([source](https://github.com/noegenesis-lab/harness)) | 2026-Q4 | 2/6 | 1/5 | 0 | 0 | 0 | `A — A — — —` |
 | 5 | <a id="rewind"></a>[Rewind](assessments/re/rewind.md) ([source](https://github.com/Venu005/rewind)) | 2026-Q4 | 2/6 | 1/5 | 0 | 0 | 0 | `A — — A — —` |
