@@ -371,6 +371,7 @@ Harness names link to canonical Index assessments; **source** links open the ups
 | 4 | <a id="agno"></a>[Agno](assessments/ag/agno.md) ([source](https://github.com/agno-agi/agno)) | 2022-Q2 | 3/6 | 2/5 | 0 | 0 | 0 | `A A A — — —` |
 | 5 | <a id="ple-agent-harness"></a>[PLE Agent Harness](assessments/pl/ple-agent-harness.md) ([source](https://github.com/bangfadli121-arch/ple-agent-harness)) | 2026-Q4 | 2/6 | 1/5 | 0 | 0 | 0 | `A — — A — —` |
 | 5 | <a id="lintel"></a>[Lintel](assessments/li/lintel.md) ([source](https://github.com/najdimhmd/lintel)) | 2026-Q4 | 2/6 | 1/5 | 0 | 1 | 0 | `A — P A — —` |
+| 5 | <a id="agent-harness-1nm"></a>[Agent Harness (1nm)](assessments/ag/agent-harness-1nm.md) ([source](https://github.com/1nm/agent-harness)) | 2026-Q4 | 2/6 | 1/5 | 0 | 1 | 0 | `A — P A — —` |
 | 5 | <a id="noegenesis-harness"></a>[Noegenesis Harness](assessments/no/noegenesis-harness.md) ([source](https://github.com/noegenesis-lab/harness)) | 2026-Q4 | 2/6 | 1/5 | 0 | 0 | 0 | `A — A — — —` |
 | 5 | <a id="rewind"></a>[Rewind](assessments/re/rewind.md) ([source](https://github.com/Venu005/rewind)) | 2026-Q4 | 2/6 | 1/5 | 0 | 0 | 0 | `A — — A — —` |
 | 5 | <a id="harness-lab"></a>[Harness Lab](assessments/ha/harness-lab.md) ([source](https://github.com/FarukValjevac/Harness-Lab)) | 2026-Q4 | 2/6 | 1/5 | 0 | 1 | 0 | `A — — A P —` |
