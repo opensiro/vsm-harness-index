@@ -36,6 +36,7 @@ Harness names link to canonical Index assessments; **source** links open the ups
 | 3 | <a id="docketship"></a>[docketship](assessments/do/docketship.md) ([source](https://github.com/docketship/docketship)) | 2026-Q4 | 4/6 | 3/5 | 0 | 3 | 0 | `A A P A A(P) P` |
 | 3 | <a id="hespa"></a>[Hespa](assessments/he/hespa.md) ([source](https://github.com/rawprogress/hespa)) | 2026-Q4 | 4/6 | 3/5 | 1 | 2 | 0 | `A A C(P) A A(P) —` |
 | 3 | <a id="syndatis-agent"></a>[Syndatis Agent](assessments/sy/syndatis-agent.md) ([source](https://github.com/Syndatis/agent)) | 2026-Q4 | 4/6 | 3/5 | 0 | 3 | 0 | `A A A(P) A P P` |
+| 3 | <a id="crossnode"></a>[CrossNode](assessments/cr/crossnode.md) ([source](https://github.com/ATtacK030130/CrossNode)) | 2026-Q4 | 4/6 | 3/5 | 0 | 1 | 2 | `A A A(P) A ? ?` |
 | 3 | <a id="codant"></a>[Codant](assessments/co/codant.md) ([source](https://github.com/devnomad-byte/codant)) | 2026-Q4 | 4/6 | 3/5 | 0 | 1 | 0 | `A A A(P) A — —` |
 | 3 | <a id="gewuyou-harness"></a>[Gewuyou Harness](assessments/ge/gewuyou-harness.md) ([source](https://github.com/GeWuYou/gewuyou-harness)) | 2026-Q4 | 4/6 | 3/5 | 0 | 0 | 0 | `A A A A — —` |
 | 3 | <a id="agent-kit"></a>[Agent Kit](assessments/ag/agent-kit.md) ([source](https://github.com/curedbylethe/agent-kit)) | 2026-Q4 | 4/6 | 3/5 | 0 | 2 | 0 | `A A A(P) A — P` |
