@@ -51,10 +51,10 @@ Model tool-action-observation loops own local query decisions. Gear, skill, pass
 - Decisive decision or feedback right: Choose tool calls, arguments, subsequent queries and final domain advice
 - Decision owner: Single model or domain expert model
 - Supporting / enforcement mechanisms: Local database, deterministic search/ranking/BFS/probability tools, context limits, model API dispatch
-- Closure path: Model tool_calls dispatched; results returned as tool messages; model chooses next calls or final reply
+- Closure path: The actual /api/chat route enters single-agent run_chat or run_multi_agent; the latter invokes the domain expert model's tool-call loop. Tool outputs are returned as tool messages; the next model call chooses further lookup or completion. The CLI has the equivalent bounded run_agent_turn loop.
 - Boundary reachability: Web /api/chat routes to run_chat or run_multi_agent; CLI run_agent_turn and run_expert are actual loops
 - Why this is / is not agent-owned: Without model no discretionary investigation or synthesis, only deterministic lookup
-- Evidence: [agent_demo.py](https://github.com/11wonder/poe2-foundry/blob/7ed78f24e1454bb1ac35247a80ec5f12ecfd055d/agent_demo.py); [multi_agent.py](https://github.com/11wonder/poe2-foundry/blob/7ed78f24e1454bb1ac35247a80ec5f12ecfd055d/multi_agent.py); [web_ui.py](https://github.com/11wonder/poe2-foundry/blob/7ed78f24e1454bb1ac35247a80ec5f12ecfd055d/web_ui.py)
+- Evidence: [agent_demo.py](https://github.com/11wonder/poe2-foundry/blob/7ed78f24e1454bb1ac35247a80ec5f12ecfd055d/agent_demo.py); [multi_agent.py](https://github.com/11wonder/poe2-foundry/blob/7ed78f24e1454bb1ac35247a80ec5f12ecfd055d/multi_agent.py); [web_ui.py](https://github.com/11wonder/poe2-foundry/blob/7ed78f24e1454bb1ac35247a80ec5f12ecfd055d/web_ui.py); [agent_demo.py:2342-2380](https://github.com/11wonder/poe2-foundry/blob/7ed78f24e1454bb1ac35247a80ec5f12ecfd055d/agent_demo.py#L2342-L2380); [multi_agent.py:205-300](https://github.com/11wonder/poe2-foundry/blob/7ed78f24e1454bb1ac35247a80ec5f12ecfd055d/multi_agent.py#L205-L300); [multi_agent.py:423-486](https://github.com/11wonder/poe2-foundry/blob/7ed78f24e1454bb1ac35247a80ec5f12ecfd055d/multi_agent.py#L423-L486); [web_ui.py:660-708](https://github.com/11wonder/poe2-foundry/blob/7ed78f24e1454bb1ac35247a80ec5f12ecfd055d/web_ui.py#L660-L708)
 - Basis: structural
 - Confidence: high
 - Caveats: Structural evidence, configured API needed.
@@ -67,11 +67,11 @@ Model tool-action-observation loops own local query decisions. Gear, skill, pass
 - Decisive decision or feedback right: No evidenced mutual adjustment decision or closure
 - Decision owner: Fixed router and tool scopes; final synthesizer chooses answer
 - Supporting / enforcement mechanisms: EXPERT_META, local_route_query, forced search_mechanism scope, thread pool, report aggregation
-- Closure path: Experts operate concurrently in fixed scopes and terminate; synthesizer cross-checks reported facts and returns answer, not revised expert commitments
+- Closure path: The local keyword router selects fixed domain scopes; each expert independently executes read-only queries. After all futures settle, the model synthesizer consumes report text and produces one response without a tool list or a return/reassignment edge to the expert loops. Conflicts in advice are resolved as part of output production, not as subsequent S1 coordination.
 - Why this is / is not agent-owned: Fixed decomposition and output conflict resolution do not feed a coordination decision back to S1 units
-- Evidence: [multi_agent.py](https://github.com/11wonder/poe2-foundry/blob/7ed78f24e1454bb1ac35247a80ec5f12ecfd055d/multi_agent.py); [agent_demo.py](https://github.com/11wonder/poe2-foundry/blob/7ed78f24e1454bb1ac35247a80ec5f12ecfd055d/agent_demo.py); [web_ui.py](https://github.com/11wonder/poe2-foundry/blob/7ed78f24e1454bb1ac35247a80ec5f12ecfd055d/web_ui.py)
+- Evidence: [multi_agent.py](https://github.com/11wonder/poe2-foundry/blob/7ed78f24e1454bb1ac35247a80ec5f12ecfd055d/multi_agent.py); [agent_demo.py](https://github.com/11wonder/poe2-foundry/blob/7ed78f24e1454bb1ac35247a80ec5f12ecfd055d/agent_demo.py); [web_ui.py](https://github.com/11wonder/poe2-foundry/blob/7ed78f24e1454bb1ac35247a80ec5f12ecfd055d/web_ui.py); [multi_agent.py:24-47](https://github.com/11wonder/poe2-foundry/blob/7ed78f24e1454bb1ac35247a80ec5f12ecfd055d/multi_agent.py#L24-L47); [multi_agent.py:303-367](https://github.com/11wonder/poe2-foundry/blob/7ed78f24e1454bb1ac35247a80ec5f12ecfd055d/multi_agent.py#L303-L367); [multi_agent.py:370-422](https://github.com/11wonder/poe2-foundry/blob/7ed78f24e1454bb1ac35247a80ec5f12ecfd055d/multi_agent.py#L370-L422); [multi_agent.py:488-551](https://github.com/11wonder/poe2-foundry/blob/7ed78f24e1454bb1ac35247a80ec5f12ecfd055d/multi_agent.py#L488-L551)
 - Basis: structural
-- Confidence: medium
+- Confidence: high
 - Caveats: Domain recommendations may conflict; final synthesis is part of answer production.
 
 ### Absence scope
@@ -88,11 +88,11 @@ Model tool-action-observation loops own local query decisions. Gear, skill, pass
 - Decisive decision or feedback right: No evidenced whole-current allocation decision
 - Decision owner: User selects mode/settings and cancels request; runtime enforces
 - Supporting / enforcement mechanisms: Settings loader, local route, per-request progress/cancel, max step limits
-- Closure path: A request runs or stops; settings affect next request; no current-system decision loop across operations
+- Closure path: The model selects facts/actions only inside one bounded user query. Mode, fast_model, context limits, per-request progress and cancellation are user-configured/request-local. A coordinator prompt consolidates the answer, not shared ongoing commitments. Neither user settings nor one-request cancellation supplies a distinct whole-current management return path.
 - Why this is / is not agent-owned: Routing and synthesizing one build is task execution; per-request settings and cancellation alone do not establish whole-system current control
-- Evidence: [multi_agent.py](https://github.com/11wonder/poe2-foundry/blob/7ed78f24e1454bb1ac35247a80ec5f12ecfd055d/multi_agent.py); [agent_demo.py](https://github.com/11wonder/poe2-foundry/blob/7ed78f24e1454bb1ac35247a80ec5f12ecfd055d/agent_demo.py); [web_ui.py](https://github.com/11wonder/poe2-foundry/blob/7ed78f24e1454bb1ac35247a80ec5f12ecfd055d/web_ui.py); [web_ui.html](https://github.com/11wonder/poe2-foundry/blob/7ed78f24e1454bb1ac35247a80ec5f12ecfd055d/web_ui.html)
+- Evidence: [multi_agent.py](https://github.com/11wonder/poe2-foundry/blob/7ed78f24e1454bb1ac35247a80ec5f12ecfd055d/multi_agent.py); [agent_demo.py](https://github.com/11wonder/poe2-foundry/blob/7ed78f24e1454bb1ac35247a80ec5f12ecfd055d/agent_demo.py); [web_ui.py](https://github.com/11wonder/poe2-foundry/blob/7ed78f24e1454bb1ac35247a80ec5f12ecfd055d/web_ui.py); [web_ui.html](https://github.com/11wonder/poe2-foundry/blob/7ed78f24e1454bb1ac35247a80ec5f12ecfd055d/web_ui.html); [multi_agent.py:423-551](https://github.com/11wonder/poe2-foundry/blob/7ed78f24e1454bb1ac35247a80ec5f12ecfd055d/multi_agent.py#L423-L551); [agent_demo.py:196-255](https://github.com/11wonder/poe2-foundry/blob/7ed78f24e1454bb1ac35247a80ec5f12ecfd055d/agent_demo.py#L196-L255); [web_ui.py:185-260](https://github.com/11wonder/poe2-foundry/blob/7ed78f24e1454bb1ac35247a80ec5f12ecfd055d/web_ui.py#L185-L260); [web_ui.py:660-716](https://github.com/11wonder/poe2-foundry/blob/7ed78f24e1454bb1ac35247a80ec5f12ecfd055d/web_ui.py#L660-L716)
 - Basis: structural
-- Confidence: medium
+- Confidence: high
 - Caveats: No qualifying autonomous or parent current-regulation path identified.
 
 ### Absence scope
@@ -109,9 +109,9 @@ Model tool-action-observation loops own local query decisions. Gear, skill, pass
 - Decisive decision or feedback right: No separately owned audit of operational claim
 - Decision owner: Operational expert and final synthesizer; developer runs data checks
 - Supporting / enforcement mechanisms: Tool-first requirement, deterministic lookup, tool trace, synthesis prompt, data_health checks
-- Closure path: Reports are combined into answer; no independent operational probe and corrective return
+- Closure path: The synthesizer receives expert report text, not an independent database tool channel; data_health checks the local corpus's integrity and format rather than independently challenging operational or management claims and returning corrective control. Tool-first grounding and normal response synthesis are part of S1.
 - Why this is / is not agent-owned: Routine model synthesis consumes expert reports, not independent source observations; data health checks data structure rather than agent claims
-- Evidence: [multi_agent.py](https://github.com/11wonder/poe2-foundry/blob/7ed78f24e1454bb1ac35247a80ec5f12ecfd055d/multi_agent.py); [agent_demo.py](https://github.com/11wonder/poe2-foundry/blob/7ed78f24e1454bb1ac35247a80ec5f12ecfd055d/agent_demo.py); [data_health.py](https://github.com/11wonder/poe2-foundry/blob/7ed78f24e1454bb1ac35247a80ec5f12ecfd055d/data_health.py); [README.md](https://github.com/11wonder/poe2-foundry/blob/7ed78f24e1454bb1ac35247a80ec5f12ecfd055d/README.md)
+- Evidence: [multi_agent.py](https://github.com/11wonder/poe2-foundry/blob/7ed78f24e1454bb1ac35247a80ec5f12ecfd055d/multi_agent.py); [agent_demo.py](https://github.com/11wonder/poe2-foundry/blob/7ed78f24e1454bb1ac35247a80ec5f12ecfd055d/agent_demo.py); [data_health.py](https://github.com/11wonder/poe2-foundry/blob/7ed78f24e1454bb1ac35247a80ec5f12ecfd055d/data_health.py); [README.md](https://github.com/11wonder/poe2-foundry/blob/7ed78f24e1454bb1ac35247a80ec5f12ecfd055d/README.md); [multi_agent.py:370-422](https://github.com/11wonder/poe2-foundry/blob/7ed78f24e1454bb1ac35247a80ec5f12ecfd055d/multi_agent.py#L370-L422); [multi_agent.py:530-551](https://github.com/11wonder/poe2-foundry/blob/7ed78f24e1454bb1ac35247a80ec5f12ecfd055d/multi_agent.py#L530-L551); [agent_demo.py:2164-2197](https://github.com/11wonder/poe2-foundry/blob/7ed78f24e1454bb1ac35247a80ec5f12ecfd055d/agent_demo.py#L2164-L2197); [data_health.py:348-406](https://github.com/11wonder/poe2-foundry/blob/7ed78f24e1454bb1ac35247a80ec5f12ecfd055d/data_health.py#L348-L406)
 - Basis: structural
 - Confidence: high
 - Caveats: Tool traces are ordinary operational evidence.
@@ -130,11 +130,11 @@ Model tool-action-observation loops own local query decisions. Gear, skill, pass
 - Decisive decision or feedback right: No evidenced option-generating adaptation judgment
 - Decision owner: Operator can select update or manually refresh data and settings
 - Supporting / enforcement mechanisms: GitHub release check and installer, scraper scripts, preserved custom logic, runtime settings
-- Closure path: Release availability leads to operator install/restart; changes source/data, not prospective options negotiated with current capability
+- Closure path: The updater discovers a prebuilt GitHub release, then user-triggered apply_update downloads and replaces files while preserving local settings and custom logic; restart activates the supplied release. This is consumption of externally produced adaptation, not model-based external future distinction, option development and return to current capability. User may choose whether to install, but no first-party parent prospective deliberation is provided.
 - Why this is / is not agent-owned: Release polling and applying externally prepared update are not a first-party outside-and-then modeling/option loop
-- Evidence: [updater.py](https://github.com/11wonder/poe2-foundry/blob/7ed78f24e1454bb1ac35247a80ec5f12ecfd055d/updater.py); [web_ui.py](https://github.com/11wonder/poe2-foundry/blob/7ed78f24e1454bb1ac35247a80ec5f12ecfd055d/web_ui.py); [agent_demo.py](https://github.com/11wonder/poe2-foundry/blob/7ed78f24e1454bb1ac35247a80ec5f12ecfd055d/agent_demo.py); [README.md](https://github.com/11wonder/poe2-foundry/blob/7ed78f24e1454bb1ac35247a80ec5f12ecfd055d/README.md); [data_health.py](https://github.com/11wonder/poe2-foundry/blob/7ed78f24e1454bb1ac35247a80ec5f12ecfd055d/data_health.py)
+- Evidence: [updater.py](https://github.com/11wonder/poe2-foundry/blob/7ed78f24e1454bb1ac35247a80ec5f12ecfd055d/updater.py); [web_ui.py](https://github.com/11wonder/poe2-foundry/blob/7ed78f24e1454bb1ac35247a80ec5f12ecfd055d/web_ui.py); [agent_demo.py](https://github.com/11wonder/poe2-foundry/blob/7ed78f24e1454bb1ac35247a80ec5f12ecfd055d/agent_demo.py); [README.md](https://github.com/11wonder/poe2-foundry/blob/7ed78f24e1454bb1ac35247a80ec5f12ecfd055d/README.md); [data_health.py](https://github.com/11wonder/poe2-foundry/blob/7ed78f24e1454bb1ac35247a80ec5f12ecfd055d/data_health.py); [updater.py:58-111](https://github.com/11wonder/poe2-foundry/blob/7ed78f24e1454bb1ac35247a80ec5f12ecfd055d/updater.py#L58-L111); [updater.py:150-228](https://github.com/11wonder/poe2-foundry/blob/7ed78f24e1454bb1ac35247a80ec5f12ecfd055d/updater.py#L150-L228); [web_ui.py:846-876](https://github.com/11wonder/poe2-foundry/blob/7ed78f24e1454bb1ac35247a80ec5f12ecfd055d/web_ui.py#L846-L876); [agent_demo.py:196-255](https://github.com/11wonder/poe2-foundry/blob/7ed78f24e1454bb1ac35247a80ec5f12ecfd055d/agent_demo.py#L196-L255); [README.md:68-78](https://github.com/11wonder/poe2-foundry/blob/7ed78f24e1454bb1ac35247a80ec5f12ecfd055d/README.md#L68-L78)
 - Basis: structural
-- Confidence: medium
+- Confidence: high
 - Caveats: Parent may independently reason about patches; not supplied by harness.
 
 ### Absence scope
@@ -151,9 +151,9 @@ Model tool-action-observation loops own local query decisions. Gear, skill, pass
 - Decisive decision or feedback right: No evidenced identity-level issue routed to ultimate authority and returned
 - Decision owner: Developer authors domain guardrails, user edits custom logic
 - Supporting / enforcement mechanisms: System/expert prompts, logic editor, settings
-- Closure path: Stored logic enters next prompt; static or operator-supplied operational guidance, no identity decision path
+- Closure path: The user may edit custom_logic and settings; the next expert/single system prompt incorporates the local text. This governs how a particular domain answer is produced. Domain restriction and tool grounding are preauthored constraints; no identity-level matter is referred to an ultimate authority and returned as a governing policy.
 - Why this is / is not agent-owned: Configurable domain advice rules and scope constraints do not establish ultimate policy closure
-- Evidence: [agent_demo.py](https://github.com/11wonder/poe2-foundry/blob/7ed78f24e1454bb1ac35247a80ec5f12ecfd055d/agent_demo.py); [multi_agent.py](https://github.com/11wonder/poe2-foundry/blob/7ed78f24e1454bb1ac35247a80ec5f12ecfd055d/multi_agent.py); [web_ui.py](https://github.com/11wonder/poe2-foundry/blob/7ed78f24e1454bb1ac35247a80ec5f12ecfd055d/web_ui.py); [README.md](https://github.com/11wonder/poe2-foundry/blob/7ed78f24e1454bb1ac35247a80ec5f12ecfd055d/README.md)
+- Evidence: [agent_demo.py](https://github.com/11wonder/poe2-foundry/blob/7ed78f24e1454bb1ac35247a80ec5f12ecfd055d/agent_demo.py); [multi_agent.py](https://github.com/11wonder/poe2-foundry/blob/7ed78f24e1454bb1ac35247a80ec5f12ecfd055d/multi_agent.py); [web_ui.py](https://github.com/11wonder/poe2-foundry/blob/7ed78f24e1454bb1ac35247a80ec5f12ecfd055d/web_ui.py); [README.md](https://github.com/11wonder/poe2-foundry/blob/7ed78f24e1454bb1ac35247a80ec5f12ecfd055d/README.md); [agent_demo.py:2164-2197](https://github.com/11wonder/poe2-foundry/blob/7ed78f24e1454bb1ac35247a80ec5f12ecfd055d/agent_demo.py#L2164-L2197); [agent_demo.py:235-255](https://github.com/11wonder/poe2-foundry/blob/7ed78f24e1454bb1ac35247a80ec5f12ecfd055d/agent_demo.py#L235-L255); [multi_agent.py:52-123](https://github.com/11wonder/poe2-foundry/blob/7ed78f24e1454bb1ac35247a80ec5f12ecfd055d/multi_agent.py#L52-L123); [web_ui.py:893-916](https://github.com/11wonder/poe2-foundry/blob/7ed78f24e1454bb1ac35247a80ec5f12ecfd055d/web_ui.py#L893-L916); [README.md:68-78](https://github.com/11wonder/poe2-foundry/blob/7ed78f24e1454bb1ac35247a80ec5f12ecfd055d/README.md#L68-L78)
 - Basis: structural
 - Confidence: high
 - Caveats: Upstream development governance excluded.
@@ -174,4 +174,4 @@ Model tool results, context trimming, max steps and cancellation regulate reques
 
 ## Evidence gaps
 
-Pinned source review only, no live model calls or validation of game data accuracy; no independent secondary assessment. Classification is general VSM, not a game-domain quality evaluation.
+Same-ref evidence deepening under Index issue #3955 (batch #3942). All six states retained after inspecting actual query routing, scoped expert tool loops, report-only synthesis, request-local limits, data health, release installation and custom logic injection. High confidence concerns bounded structural ownership/absence, not accuracy of game data, live model performance or independent secondary agreement.
