@@ -1427,3 +1427,4 @@ catalog_position|harness_id|signature
 1517|xagent|Cross-family CLI/MCP delegation isolates simultaneous writes in per-run Git worktrees and exposes complementary read-only review; the caller must compose coordination and corrective audit closure.
 1518|agentmux|An installable host-agent skill partitions parallel writers by file scope, reviews isolated diffs and commissions cross-family second opinions; MCP job snapshots and cancellation expose composable portfolio control.
 1519|poe2-foundry|Domain expert model loops select offline atlas tools for game mechanics, gear, skills and passive-tree analysis; deterministic scope routing and report-only synthesis do not return inter-unit regulation.
+1520|crossnode|formal Swarm coordinator with pair circuit breakers, worktree-bound read-only verification and owner budget intervention
