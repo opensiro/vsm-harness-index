@@ -51,10 +51,10 @@ Delegated sessions choose substantive analysis or edits and return outcomes. Cal
 - Decisive decision or feedback right: Choose substantive analysis or edits
 - Decision owner: Launched backend agent
 - Supporting / enforcement mechanisms: RunSingle builds backend command, constrains mode, parses output and saves session
-- Closure path: Agent output returned via CLI/MCP; resume uses stored session ID
+- Closure path: MCP dispatch invokes RunSingle; a distinct run ID and backend session are persisted before/after subprocess execution, and parsed output returns with status. ResumeRunWithOptions reuses the recorded session and execution directory. This is a runtime-bound agent session, not only a prompt template.
 - Boundary reachability: Standard run/delegate_run actually launches installed coding agents
 - Why this is / is not agent-owned: Without the agent, deterministic transport cannot decide task outcomes
-- Evidence: [internal/xagent/runner.go](https://github.com/atbe/xagent/blob/86f42e0f9899aa20db85b74015a96e503ef6e32f/internal/xagent/runner.go); [internal/xagent/mcp.go](https://github.com/atbe/xagent/blob/86f42e0f9899aa20db85b74015a96e503ef6e32f/internal/xagent/mcp.go); [README.md](https://github.com/atbe/xagent/blob/86f42e0f9899aa20db85b74015a96e503ef6e32f/README.md)
+- Evidence: [internal/xagent/runner.go](https://github.com/atbe/xagent/blob/86f42e0f9899aa20db85b74015a96e503ef6e32f/internal/xagent/runner.go); [internal/xagent/mcp.go](https://github.com/atbe/xagent/blob/86f42e0f9899aa20db85b74015a96e503ef6e32f/internal/xagent/mcp.go); [README.md](https://github.com/atbe/xagent/blob/86f42e0f9899aa20db85b74015a96e503ef6e32f/README.md); [internal/xagent/mcp.go:340-587](https://github.com/atbe/xagent/blob/86f42e0f9899aa20db85b74015a96e503ef6e32f/internal/xagent/mcp.go#L340-L587); [internal/xagent/runner.go:785-858](https://github.com/atbe/xagent/blob/86f42e0f9899aa20db85b74015a96e503ef6e32f/internal/xagent/runner.go#L785-L858); [internal/xagent/runner.go:1065-1130](https://github.com/atbe/xagent/blob/86f42e0f9899aa20db85b74015a96e503ef6e32f/internal/xagent/runner.go#L1065-L1130); [internal/xagent/runner_integration_test.go:116-218](https://github.com/atbe/xagent/blob/86f42e0f9899aa20db85b74015a96e503ef6e32f/internal/xagent/runner_integration_test.go#L116-L218)
 - Basis: structural
 - Confidence: high
 - Caveats: Installed authenticated backend needed; no live invocation.
@@ -67,12 +67,12 @@ Delegated sessions choose substantive analysis or edits and return outcomes. Cal
 - Decisive decision or feedback right: Choose worktree isolation and follow-up disposition
 - Decision owner: Caller selects isolation; autonomous coordination loop requires composition
 - Supporting / enforcement mechanisms: RunFanout, CreateWorktree, per-run git status/diff
-- Closure path: Separate execution directories prevent conflicting writes; return branch/diff metadata for follow-up
+- Closure path: RunFanout starts one RunSingle per model and propagates Worktree. Each worker receives its own execDir from CreateWorktree; the result records the branch and git status/diff stat. The caller can choose a follow-up using that run's recorded session and execDir. This is specifically a parallel-write isolation constructor; xagent does not assign disjoint tasks or resolve competing patches autonomously.
 - Boundary reachability: Fanout accepts worktree=true and returns each record
 - Why this is / is not agent-owned: Isolation is enforced, not an autonomous arbitration decision
-- Evidence: [internal/xagent/runner.go](https://github.com/atbe/xagent/blob/86f42e0f9899aa20db85b74015a96e503ef6e32f/internal/xagent/runner.go); [internal/xagent/worktree.go](https://github.com/atbe/xagent/blob/86f42e0f9899aa20db85b74015a96e503ef6e32f/internal/xagent/worktree.go); [internal/xagent/mcp.go](https://github.com/atbe/xagent/blob/86f42e0f9899aa20db85b74015a96e503ef6e32f/internal/xagent/mcp.go)
+- Evidence: [internal/xagent/runner.go](https://github.com/atbe/xagent/blob/86f42e0f9899aa20db85b74015a96e503ef6e32f/internal/xagent/runner.go); [internal/xagent/worktree.go](https://github.com/atbe/xagent/blob/86f42e0f9899aa20db85b74015a96e503ef6e32f/internal/xagent/worktree.go); [internal/xagent/mcp.go](https://github.com/atbe/xagent/blob/86f42e0f9899aa20db85b74015a96e503ef6e32f/internal/xagent/mcp.go); [internal/xagent/mcp.go:90-133](https://github.com/atbe/xagent/blob/86f42e0f9899aa20db85b74015a96e503ef6e32f/internal/xagent/mcp.go#L90-L133); [internal/xagent/runner.go:811-833](https://github.com/atbe/xagent/blob/86f42e0f9899aa20db85b74015a96e503ef6e32f/internal/xagent/runner.go#L811-L833); [internal/xagent/runner.go:1198-1319](https://github.com/atbe/xagent/blob/86f42e0f9899aa20db85b74015a96e503ef6e32f/internal/xagent/runner.go#L1198-L1319); [internal/xagent/worktree.go:37-62](https://github.com/atbe/xagent/blob/86f42e0f9899aa20db85b74015a96e503ef6e32f/internal/xagent/worktree.go#L37-L62); [internal/xagent/runner.go:1145-1168](https://github.com/atbe/xagent/blob/86f42e0f9899aa20db85b74015a96e503ef6e32f/internal/xagent/runner.go#L1145-L1168)
 - Basis: structural
-- Confidence: medium
+- Confidence: high
 - Caveats: No automatic integration or conflict arbitration.
 - Distinct S1 units: concurrently executing delegated coding sessions with separate outcomes.
 - Inter-S1 disturbance: competing writes in shared checkout.
@@ -88,11 +88,11 @@ Delegated sessions choose substantive analysis or edits and return outcomes. Cal
 - Decisive decision or feedback right: No evidenced whole-current resource/commitment decision
 - Decision owner: Caller sets per-run limits; runtime enforces
 - Supporting / enforcement mechanisms: Retries, timeout, semaphore, stats, list/show
-- Closure path: Individual recovery/reporting; no whole-current return loop
+- Closure path: The fanout semaphore is per invocation. Recent run metadata and aggregated statistics are observation only; the listed tools expose resume/cleanup, not a deployment-wide priority, resource allocation, or current commitment controller. Ordinary request timeouts, fallback and cancelling the invocation are not a separate parent control mode.
 - Why this is / is not agent-owned: Aggregate statistics plus individual task controls do not establish whole-system regulation
-- Evidence: [internal/xagent/runner.go](https://github.com/atbe/xagent/blob/86f42e0f9899aa20db85b74015a96e503ef6e32f/internal/xagent/runner.go); [internal/xagent/stats.go](https://github.com/atbe/xagent/blob/86f42e0f9899aa20db85b74015a96e503ef6e32f/internal/xagent/stats.go); [internal/xagent/mcp.go](https://github.com/atbe/xagent/blob/86f42e0f9899aa20db85b74015a96e503ef6e32f/internal/xagent/mcp.go); [internal/xagent/config.go](https://github.com/atbe/xagent/blob/86f42e0f9899aa20db85b74015a96e503ef6e32f/internal/xagent/config.go)
+- Evidence: [internal/xagent/runner.go](https://github.com/atbe/xagent/blob/86f42e0f9899aa20db85b74015a96e503ef6e32f/internal/xagent/runner.go); [internal/xagent/stats.go](https://github.com/atbe/xagent/blob/86f42e0f9899aa20db85b74015a96e503ef6e32f/internal/xagent/stats.go); [internal/xagent/mcp.go](https://github.com/atbe/xagent/blob/86f42e0f9899aa20db85b74015a96e503ef6e32f/internal/xagent/mcp.go); [internal/xagent/config.go](https://github.com/atbe/xagent/blob/86f42e0f9899aa20db85b74015a96e503ef6e32f/internal/xagent/config.go); [internal/xagent/mcp.go:139-179](https://github.com/atbe/xagent/blob/86f42e0f9899aa20db85b74015a96e503ef6e32f/internal/xagent/mcp.go#L139-L179); [internal/xagent/runner.go:1198-1319](https://github.com/atbe/xagent/blob/86f42e0f9899aa20db85b74015a96e503ef6e32f/internal/xagent/runner.go#L1198-L1319); [internal/xagent/runner.go:1322-1378](https://github.com/atbe/xagent/blob/86f42e0f9899aa20db85b74015a96e503ef6e32f/internal/xagent/runner.go#L1322-L1378); [internal/xagent/stats.go:254-330](https://github.com/atbe/xagent/blob/86f42e0f9899aa20db85b74015a96e503ef6e32f/internal/xagent/stats.go#L254-L330)
 - Basis: structural
-- Confidence: medium
+- Confidence: high
 - Caveats: Host may build its own controller.
 
 ### Absence scope
@@ -111,11 +111,11 @@ Delegated sessions choose substantive analysis or edits and return outcomes. Cal
 - Supporting / enforcement mechanisms: Alternative-family model selection, independent read invocation, output, git-status tripwire
 - Closure path: Findings return to caller who may resume or delegate correction; corrective authority not wired
 - Boundary reachability: Documented adversarial cross-family review via standard delegate_run/fanout read mode
-- Why this is / is not agent-owned: Specific independent review path supplied, but trigger and corrective closure require composition
-- Evidence: [README.md](https://github.com/atbe/xagent/blob/86f42e0f9899aa20db85b74015a96e503ef6e32f/README.md); [internal/xagent/models.go](https://github.com/atbe/xagent/blob/86f42e0f9899aa20db85b74015a96e503ef6e32f/internal/xagent/models.go); [internal/xagent/runner.go](https://github.com/atbe/xagent/blob/86f42e0f9899aa20db85b74015a96e503ef6e32f/internal/xagent/runner.go); [internal/xagent/mcp.go](https://github.com/atbe/xagent/blob/86f42e0f9899aa20db85b74015a96e503ef6e32f/internal/xagent/mcp.go)
+- Why this is / is not agent-owned: The explicit alternate-family plus read-only constructor supports fresh direct diff/code inspection, but the README's caller instructions must be manually added; no bundled autonomous audit controller selects the trigger and correction. A different family alone is not independence. C credits the intentionally supplied complementary-review path, not arbitrary external host orchestration.
+- Evidence: [README.md](https://github.com/atbe/xagent/blob/86f42e0f9899aa20db85b74015a96e503ef6e32f/README.md); [internal/xagent/models.go](https://github.com/atbe/xagent/blob/86f42e0f9899aa20db85b74015a96e503ef6e32f/internal/xagent/models.go); [internal/xagent/runner.go](https://github.com/atbe/xagent/blob/86f42e0f9899aa20db85b74015a96e503ef6e32f/internal/xagent/runner.go); [internal/xagent/mcp.go](https://github.com/atbe/xagent/blob/86f42e0f9899aa20db85b74015a96e503ef6e32f/internal/xagent/mcp.go); [README.md:24-37](https://github.com/atbe/xagent/blob/86f42e0f9899aa20db85b74015a96e503ef6e32f/README.md#L24-L37); [README.md:213-224](https://github.com/atbe/xagent/blob/86f42e0f9899aa20db85b74015a96e503ef6e32f/README.md#L213-L224); [internal/xagent/mcp.go:66-117](https://github.com/atbe/xagent/blob/86f42e0f9899aa20db85b74015a96e503ef6e32f/internal/xagent/mcp.go#L66-L117); [internal/xagent/models.go:396-443](https://github.com/atbe/xagent/blob/86f42e0f9899aa20db85b74015a96e503ef6e32f/internal/xagent/models.go#L396-L443); [internal/xagent/runner.go:811-865](https://github.com/atbe/xagent/blob/86f42e0f9899aa20db85b74015a96e503ef6e32f/internal/xagent/runner.go#L811-L865); [internal/xagent/runner.go:1065-1130](https://github.com/atbe/xagent/blob/86f42e0f9899aa20db85b74015a96e503ef6e32f/internal/xagent/runner.go#L1065-L1130)
 - Basis: structural
-- Confidence: medium
-- Caveats: Different family is not proof of total independence or secure isolation.
+- Confidence: high
+- Caveats: Git-status tripwire is not complete filesystem isolation and runs on the read/non-worktree branch; read+worktree takes the worktree summary branch. No live reviewer model or security test was executed.
 - Claim being audited: correctness or omissions of producer's code/diff.
 - Ordinary reporting path: producer's own output/diff summary.
 - Complementary access path: separately launched alternative model inspecting repository or staged diff.
@@ -130,9 +130,9 @@ Delegated sessions choose substantive analysis or edits and return outcomes. Cal
 - Decisive decision or feedback right: No prospective options-to-capability decision
 - Decision owner: User configures or updates; runtime chooses fallback
 - Supporting / enforcement mechanisms: Doctor, roster, config loader, upgrade checks
-- Closure path: Immediate compatibility/recovery or binary replacement, not prospective options returned through S3
+- Closure path: Alternative-family selection filters currently available backends; user config changes effective roster; upgrade resolves and installs an already published release. These are present routing/configuration and release consumption, not an external prospective adaptation option returned to current capability.
 - Why this is / is not agent-owned: Availability sensing and updates do not establish future-oriented adaptation
-- Evidence: [internal/xagent/models.go](https://github.com/atbe/xagent/blob/86f42e0f9899aa20db85b74015a96e503ef6e32f/internal/xagent/models.go); [internal/xagent/config.go](https://github.com/atbe/xagent/blob/86f42e0f9899aa20db85b74015a96e503ef6e32f/internal/xagent/config.go); [internal/xagent/upgrade.go](https://github.com/atbe/xagent/blob/86f42e0f9899aa20db85b74015a96e503ef6e32f/internal/xagent/upgrade.go); [internal/xagent/runner.go](https://github.com/atbe/xagent/blob/86f42e0f9899aa20db85b74015a96e503ef6e32f/internal/xagent/runner.go)
+- Evidence: [internal/xagent/models.go](https://github.com/atbe/xagent/blob/86f42e0f9899aa20db85b74015a96e503ef6e32f/internal/xagent/models.go); [internal/xagent/config.go](https://github.com/atbe/xagent/blob/86f42e0f9899aa20db85b74015a96e503ef6e32f/internal/xagent/config.go); [internal/xagent/upgrade.go](https://github.com/atbe/xagent/blob/86f42e0f9899aa20db85b74015a96e503ef6e32f/internal/xagent/upgrade.go); [internal/xagent/runner.go](https://github.com/atbe/xagent/blob/86f42e0f9899aa20db85b74015a96e503ef6e32f/internal/xagent/runner.go); [internal/xagent/models.go:396-443](https://github.com/atbe/xagent/blob/86f42e0f9899aa20db85b74015a96e503ef6e32f/internal/xagent/models.go#L396-L443); [internal/xagent/config.go:78-154](https://github.com/atbe/xagent/blob/86f42e0f9899aa20db85b74015a96e503ef6e32f/internal/xagent/config.go#L78-L154); [internal/xagent/upgrade.go:126-246](https://github.com/atbe/xagent/blob/86f42e0f9899aa20db85b74015a96e503ef6e32f/internal/xagent/upgrade.go#L126-L246)
 - Basis: structural
 - Confidence: high
 - Caveats: External host may use data in its own S4.
@@ -151,9 +151,9 @@ Delegated sessions choose substantive analysis or edits and return outcomes. Cal
 - Decisive decision or feedback right: No identity-level issue resolution established
 - Decision owner: User/developer supplies fixed settings; runtime enforces
 - Supporting / enforcement mechanisms: Auth precedence, recursion guard, configuration and sandbox
-- Closure path: Configured parameters govern calls; no identity issue/authority/return path
+- Closure path: Auth and recursive delegation limits constrain calls; operator-selected config and per-request flags do not provide identity-level issue escalation or a returned ultimate policy decision.
 - Why this is / is not agent-owned: Static policy and per-call switches are not S5
-- Evidence: [internal/xagent/auth.go](https://github.com/atbe/xagent/blob/86f42e0f9899aa20db85b74015a96e503ef6e32f/internal/xagent/auth.go); [internal/xagent/config.go](https://github.com/atbe/xagent/blob/86f42e0f9899aa20db85b74015a96e503ef6e32f/internal/xagent/config.go); [internal/xagent/runner.go](https://github.com/atbe/xagent/blob/86f42e0f9899aa20db85b74015a96e503ef6e32f/internal/xagent/runner.go); [internal/xagent/mcp.go](https://github.com/atbe/xagent/blob/86f42e0f9899aa20db85b74015a96e503ef6e32f/internal/xagent/mcp.go)
+- Evidence: [internal/xagent/auth.go](https://github.com/atbe/xagent/blob/86f42e0f9899aa20db85b74015a96e503ef6e32f/internal/xagent/auth.go); [internal/xagent/config.go](https://github.com/atbe/xagent/blob/86f42e0f9899aa20db85b74015a96e503ef6e32f/internal/xagent/config.go); [internal/xagent/runner.go](https://github.com/atbe/xagent/blob/86f42e0f9899aa20db85b74015a96e503ef6e32f/internal/xagent/runner.go); [internal/xagent/mcp.go](https://github.com/atbe/xagent/blob/86f42e0f9899aa20db85b74015a96e503ef6e32f/internal/xagent/mcp.go); [internal/xagent/auth.go:30-65](https://github.com/atbe/xagent/blob/86f42e0f9899aa20db85b74015a96e503ef6e32f/internal/xagent/auth.go#L30-L65); [internal/xagent/auth.go:161-224](https://github.com/atbe/xagent/blob/86f42e0f9899aa20db85b74015a96e503ef6e32f/internal/xagent/auth.go#L161-L224); [internal/xagent/runner.go:175-225](https://github.com/atbe/xagent/blob/86f42e0f9899aa20db85b74015a96e503ef6e32f/internal/xagent/runner.go#L175-L225); [internal/xagent/mcp.go:66-135](https://github.com/atbe/xagent/blob/86f42e0f9899aa20db85b74015a96e503ef6e32f/internal/xagent/mcp.go#L66-L135)
 - Basis: structural
 - Confidence: high
 - Caveats: Maintainer governance outside boundary.
@@ -174,4 +174,4 @@ Transient and idle errors trigger bounded retry/fallback, permission or integrit
 
 ## Evidence gaps
 
-Pinned source review only; no live backend calls, independent secondary assessment or security validation. S2 and S3* require composed closure. No unified current-control or prospective governance loop established.
+Same-ref evidence deepening under Index issue #3953 (batch #3942). Each function was revalidated against the exact pinned entry points and return paths; all six states are unchanged. High confidence here refers to structural classification at the declared CLI/MCP boundary, not measured performance or security guarantees. No provider-backed run or independent secondary semantic assessment was performed. S2 and S3* remain C: their caller-composed decision/return loops are not autonomous.
