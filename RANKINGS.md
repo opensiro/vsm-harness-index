@@ -39,6 +39,7 @@ Harness names link to canonical Index assessments; **source** links open the ups
 | 3 | <a id="crossnode"></a>[CrossNode](assessments/cr/crossnode.md) ([source](https://github.com/ATtacK030130/CrossNode)) | 2026-Q4 | 4/6 | 3/5 | 0 | 1 | 2 | `A A A(P) A ? ?` |
 | 3 | <a id="codant"></a>[Codant](assessments/co/codant.md) ([source](https://github.com/devnomad-byte/codant)) | 2026-Q4 | 4/6 | 3/5 | 0 | 1 | 0 | `A A A(P) A — —` |
 | 3 | <a id="gewuyou-harness"></a>[Gewuyou Harness](assessments/ge/gewuyou-harness.md) ([source](https://github.com/GeWuYou/gewuyou-harness)) | 2026-Q4 | 4/6 | 3/5 | 0 | 0 | 0 | `A A A A — —` |
+| 3 | <a id="anywhereai"></a>[AnywhereAI](assessments/an/anywhereai.md) ([source](https://github.com/Fanzy27/AnywhereAI)) | 2026-Q4 | 4/6 | 3/5 | 0 | 1 | 2 | `A A A(P) A ? ?` |
 | 3 | <a id="agent-kit"></a>[Agent Kit](assessments/ag/agent-kit.md) ([source](https://github.com/curedbylethe/agent-kit)) | 2026-Q4 | 4/6 | 3/5 | 0 | 2 | 0 | `A A A(P) A — P` |
 | 3 | <a id="yonty-bot"></a>[Yonty Bot](assessments/yo/yonty-bot.md) ([source](https://github.com/DwDestiny/yonty-bot)) | 2026-Q4 | 4/6 | 3/5 | 0 | 3 | 0 | `A A A(P) A P P` |
 | 3 | <a id="filament"></a>[Filament](assessments/fi/filament.md) ([source](https://github.com/invertibleMatrix/filament)) | 2026-Q4 | 4/6 | 3/5 | 0 | 1 | 0 | `A A A(P) A — —` |
