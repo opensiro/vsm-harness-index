@@ -702,6 +702,7 @@ Harness names link to canonical Index assessments; **source** links open the ups
 | 6 | <a id="tongs"></a>[Tongs](assessments/to/tongs.md) ([source](https://github.com/midagedev/tongs)) | 2026-Q4 | 1/6 | 0/5 | 0 | 0 | 0 | `A — — — — —` |
 | 6 | <a id="free-agent-harness"></a>[Free Agent Harness](assessments/fr/free-agent-harness.md) ([source](https://github.com/manhduonghn/free-agent-harness)) | 2026-Q4 | 1/6 | 0/5 | 0 | 0 | 0 | `A — — — — —` |
 | 6 | <a id="onetoolpi"></a>[OneToolPi](assessments/on/onetoolpi.md) ([source](https://github.com/TheMrFishCommits/OneToolPi)) | 2026-Q4 | 1/6 | 0/5 | 0 | 0 | 0 | `A — — — — —` |
+| 6 | <a id="poly"></a>[Poly](assessments/po/poly.md) ([source](https://github.com/IluvatarLabs/poly)) | 2026-Q4 | 1/6 | 0/5 | 2 | 0 | 0 | `A C — C — —` |
 | 6 | <a id="poe2-foundry"></a>[PoE2 Foundry](assessments/po/poe2-foundry.md) ([source](https://github.com/11wonder/poe2-foundry)) | 2026-Q4 | 1/6 | 0/5 | 0 | 0 | 0 | `A — — — — —` |
 | 6 | <a id="agentspace"></a>[AgentSpace](assessments/ag/agentspace.md) ([source](https://github.com/hugoev/AgentSpace)) | 2026-Q4 | 1/6 | 0/5 | 0 | 1 | 0 | `A — P — — —` |
 | 6 | <a id="damask-harness"></a>[Damask Harness](assessments/da/damask-harness.md) ([source](https://github.com/maximus2526/damask-harness)) | 2026-Q4 | 1/6 | 0/5 | 0 | 1 | 0 | `A — P — — —` |
