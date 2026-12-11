@@ -722,6 +722,7 @@ Harness names link to canonical Index assessments; **source** links open the ups
 | 6 | <a id="ple-harness"></a>[PLE Harness](assessments/pl/ple-harness.md) ([source](https://github.com/afei8732-hub/ple-harness)) | 2026-Q4 | 1/6 | 0/5 | 1 | 0 | 0 | `A — — C — —` |
 | 6 | <a id="clam"></a>[clam](assessments/cl/clam.md) ([source](https://github.com/dh1011/clam)) | 2026-Q4 | 1/6 | 0/5 | 0 | 0 | 0 | `A — — — — —` |
 | 6 | <a id="ai-agent-harness"></a>[AI Agent Harness](assessments/ai/ai-agent-harness.md) ([source](https://github.com/RameshKatla/ai-agent-harness)) | 2026-Q4 | 1/6 | 0/5 | 0 | 0 | 0 | `A — — — — —` |
+| 6 | <a id="hermit"></a>[Hermit](assessments/he/hermit.md) ([source](https://github.com/DojoCodingLabs/hermit)) | 2026-Q4 | 1/6 | 0/5 | 1 | 3 | 0 | `A C P — P P` |
 | 6 | <a id="mission-agent"></a>[mission-agent](assessments/mi/mission-agent.md) ([source](https://github.com/Gabriele333/mission-agent)) | 2026-Q4 | 1/6 | 0/5 | 0 | 1 | 0 | `A — P — — —` |
 | 6 | <a id="urist"></a>[Urist](assessments/ur/urist.md) ([source](https://github.com/nordicnode/urist)) | 2026-Q4 | 1/6 | 0/5 | 1 | 1 | 0 | `A — P C — —` |
 | 6 | <a id="vieforge"></a>[VieForge](assessments/vi/vieforge.md) ([source](https://github.com/vieforge/vieforge)) | 2026-Q4 | 1/6 | 0/5 | 1 | 0 | 0 | `A C — — — —` |
