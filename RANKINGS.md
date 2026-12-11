@@ -714,6 +714,7 @@ Harness names link to canonical Index assessments; **source** links open the ups
 | 6 | <a id="werkbank"></a>[Werkbank](assessments/we/werkbank.md) ([source](https://github.com/juandroo1/werkbank)) | 2026-Q4 | 1/6 | 0/5 | 0 | 1 | 0 | `A — P — — —` |
 | 6 | <a id="allen"></a>[Allen](assessments/al/allen.md) ([source](https://github.com/National-Compute/allen)) | 2026-Q4 | 1/6 | 0/5 | 0 | 0 | 0 | `A — — — — —` |
 | 6 | <a id="prometheus-cad"></a>[Prometheus CAD](assessments/pr/prometheus-cad.md) ([source](https://github.com/wilsonchenghy/prometheus-cad-harness)) | 2026-Q4 | 1/6 | 0/5 | 1 | 1 | 0 | `A — P C — —` |
+| 6 | <a id="masslab-sii-harness2"></a>[Harness2](assessments/ma/masslab-sii-harness2.md) ([source](https://github.com/MassLab-SII/Harness2)) | 2026-Q4 | 1/6 | 0/5 | 1 | 1 | 0 | `A — P C — —` |
 | 6 | <a id="long"></a>[Long](assessments/lo/long.md) ([source](https://github.com/yululiangcmr222-del/long)) | 2026-Q4 | 1/6 | 0/5 | 0 | 1 | 0 | `A — P — — —` |
 | 6 | <a id="cpervisor"></a>[cpervisor](assessments/cp/cpervisor.md) ([source](https://github.com/hoyt-dynamic-laboratories/cpervisor)) | 2026-Q4 | 1/6 | 0/5 | 0 | 0 | 0 | `A — — — — —` |
 | 6 | <a id="wippen"></a>[Wippen](assessments/wi/wippen.md) ([source](https://github.com/Sumire-no-kai/Wippen)) | 2026-Q4 | 1/6 | 0/5 | 1 | 1 | 0 | `A C — — P —` |
