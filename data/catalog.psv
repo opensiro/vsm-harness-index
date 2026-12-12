@@ -1533,3 +1533,4 @@ catalog_position|harness_id|project_name|repository|repository_created_at|source
 1532|drash|Drash|https://github.com/timhwang/drash|2026-12-10T18:22:09Z|github-repository-search|e3b4311fa85d368fff56eeecf860b6b07c99e8da|2026-12-12
 1533|mayank953-multi-agent-harness|Multi-Agent Harness|https://github.com/mayank953/multi-agent-harness|2026-12-11T06:04:44Z|github-repository-search|4f5cc323aa05cac2ce5426d49861d7991f5d2397|2026-12-12
 1534|tpo-harness|TPO Harness|https://github.com/oraragon/TPO_Harness|2026-12-11T17:12:48Z|github-repository-search|f4b1373ac0b6b502ec5ba85e2c816123340f1862|2026-12-12
+1535|too-many-agents|Too Many Agents|https://github.com/himanshu5trpth/too-many-agents|2026-12-11T00:53:34Z|github-repository-search|9d6fbfefbaa06b887c6d37e8c3999226bf1191b9|2026-12-12
