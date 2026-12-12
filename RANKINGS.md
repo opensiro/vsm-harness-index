@@ -163,6 +163,7 @@ Harness names link to canonical Index assessments; **source** links open the ups
 | 3 | <a id="openags"></a>[OpenAGS](assessments/op/openags.md) ([source](https://github.com/openags/auto-researcher)) | 2024-Q2 | 4/6 | 3/5 | 0 | 0 | 0 | `A — A A A —` |
 | 3 | <a id="konductor"></a>[Konductor](assessments/ko/konductor.md) ([source](https://github.com/aws-solutions/konductor)) | 2023-Q1 | 4/6 | 3/5 | 0 | 0 | 1 | `A A A A ? —` |
 | 3 | <a id="opencursor"></a>[OpenCursor](assessments/op/opencursor.md) ([source](https://github.com/PawanOsman/OpenCursor)) | 2022-Q4 | 4/6 | 3/5 | 0 | 0 | 0 | `A A A A — —` |
+| 4 | <a id="switchyard"></a>[Switchyard](assessments/sw/switchyard.md) ([source](https://github.com/mercurial-systems/switchyard)) | 2026-Q4 | 3/6 | 2/5 | 0 | 3 | 0 | `A A P A P P` |
 | 4 | <a id="plexus"></a>[Plexus](assessments/pl/plexus.md) ([source](https://github.com/wuliRothschild/Plexus)) | 2026-Q4 | 3/6 | 2/5 | 1 | 1 | 0 | `A A A(P) C — —` |
 | 4 | <a id="lattice"></a>[Lattice](assessments/la/lattice.md) ([source](https://github.com/actava-ai/lattice)) | 2026-Q4 | 3/6 | 2/5 | 1 | 2 | 0 | `A A A(P) C — P` |
 | 4 | <a id="quip"></a>[Quip](assessments/qu/quip.md) ([source](https://github.com/sam0x17/quip)) | 2026-Q4 | 3/6 | 2/5 | 0 | 1 | 0 | `A A A(P) — — —` |

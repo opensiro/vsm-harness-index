@@ -1446,3 +1446,4 @@ catalog_position|harness_id|signature
 1538|li-yazhou-tau|Independent TauAgent task sessions expose a shared operator view, with steering and abort returned to the running tool loop and a read-only explorer scoped to the invoking task.
 1539|ratchet|Journaled task agents recover uncertain effects through domain status checks or operator findings, while comparative replay informs parent-approved changes to the active harness spec.
 1540|ibexx|Parallel writable helpers merge against snapshot preimages and report collisions to the caller, while live operator steering and a fresh read-only reviewer govern the coding effort.
+1541|switchyard|Agent departments gate shared repository work and return distinct review judgments, while the founder controls company commitments, authority and changes to the staffed roster.
