@@ -716,6 +716,7 @@ Harness names link to canonical Index assessments; **source** links open the ups
 | 6 | <a id="li-yazhou-tau"></a>[Tau](assessments/li/li-yazhou-tau.md) ([source](https://github.com/li-yazhou/tau)) | 2026-Q4 | 1/6 | 0/5 | 0 | 1 | 0 | `A — P — — —` |
 | 6 | <a id="damask-harness"></a>[Damask Harness](assessments/da/damask-harness.md) ([source](https://github.com/maximus2526/damask-harness)) | 2026-Q4 | 1/6 | 0/5 | 0 | 1 | 0 | `A — P — — —` |
 | 6 | <a id="horizon-agents"></a>[Horizon Agents](assessments/ho/horizon-agents.md) ([source](https://github.com/jiachenma4-max/Horizon-Agents)) | 2026-Q4 | 1/6 | 0/5 | 0 | 1 | 0 | `A — P — — —` |
+| 6 | <a id="ratchet"></a>[Ratchet](assessments/ra/ratchet.md) ([source](https://github.com/manobhisriram/Ratchet)) | 2026-Q4 | 1/6 | 0/5 | 1 | 3 | 0 | `A — P C P P` |
 | 6 | <a id="invincible-agent"></a>[Invincible Agent](assessments/in/invincible-agent.md) ([source](https://github.com/amiriteorg/invincible-agent)) | 2026-Q4 | 1/6 | 0/5 | 1 | 1 | 0 | `A — P C — —` |
 | 6 | <a id="xagent"></a>[xagent](assessments/xa/xagent.md) ([source](https://github.com/atbe/xagent)) | 2026-Q4 | 1/6 | 0/5 | 2 | 0 | 0 | `A C — C — —` |
 | 6 | <a id="gst-harness"></a>[GST Harness](assessments/gs/gst-harness.md) ([source](https://github.com/Nerolithos/GST-Harness)) | 2026-Q4 | 1/6 | 0/5 | 1 | 0 | 0 | `A — — C — —` |
