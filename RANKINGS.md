@@ -34,6 +34,7 @@ Harness names link to canonical Index assessments; **source** links open the ups
 | 2 | <a id="oh-my-claudecode"></a>[oh-my-claudecode](assessments/oh/oh-my-claudecode.md) ([source](https://github.com/Yeachan-Heo/oh-my-claudecode)) | 2026-Q1 | 5/6 | 4/5 | 0 | 0 | 0 | `A A A A A —` |
 | 2 | <a id="autohand-code-cli"></a>[Autohand Code CLI](assessments/au/autohand-code-cli.md) ([source](https://github.com/autohandai/code-cli)) | 2025-Q4 | 5/6 | 4/5 | 0 | 1 | 0 | `A A A A A(P) —` |
 | 2 | <a id="gptme"></a>[gptme](assessments/gp/gptme.md) ([source](https://github.com/gptme/gptme)) | 2023-Q1 | 5/6 | 4/5 | 0 | 0 | 0 | `A A A A A —` |
+| 3 | <a id="dustinkaiwang-super-agent"></a>[Super Agent](assessments/du/dustinkaiwang-super-agent.md) ([source](https://github.com/DustinKaiWang/super-agent)) | 2026-Q4 | 4/6 | 3/5 | 0 | 2 | 0 | `A A A(P) A — P` |
 | 3 | <a id="docketship"></a>[docketship](assessments/do/docketship.md) ([source](https://github.com/docketship/docketship)) | 2026-Q4 | 4/6 | 3/5 | 0 | 3 | 0 | `A A P A A(P) P` |
 | 3 | <a id="hespa"></a>[Hespa](assessments/he/hespa.md) ([source](https://github.com/rawprogress/hespa)) | 2026-Q4 | 4/6 | 3/5 | 1 | 2 | 0 | `A A C(P) A A(P) —` |
 | 3 | <a id="syndatis-agent"></a>[Syndatis Agent](assessments/sy/syndatis-agent.md) ([source](https://github.com/Syndatis/agent)) | 2026-Q4 | 4/6 | 3/5 | 0 | 3 | 0 | `A A A(P) A P P` |
