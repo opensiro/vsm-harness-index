@@ -1542,3 +1542,4 @@ catalog_position|harness_id|project_name|repository|repository_created_at|source
 1541|switchyard|Switchyard|https://github.com/mercurial-systems/switchyard|2026-12-11T23:36:52Z|github-repository-search|1e7d06481ff3463252387a4178181a97b4dc22fc|2026-12-12
 1542|harness-colinqd|Harness (colinqd)|https://github.com/colinqd/Harness|2026-12-12T11:32:04Z|github-repository-search|3147123a0055aeacf8522ff388b0011c808fc0f6|2026-12-13
 1543|kura|Kura|https://github.com/charliie-dev/kura|2026-12-12T17:04:34Z|github-repository-search|fd1189b12bb1455cea529f430e40f41653d132cd|2026-12-13
+1544|khudi|Khudi|https://github.com/dsqstudio/khudi|2026-12-12T08:43:14Z|github-repository-search|66a21f6f27f4823c236fa76ffba0d76488e171cd|2026-12-13
