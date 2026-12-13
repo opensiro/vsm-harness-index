@@ -1540,3 +1540,4 @@ catalog_position|harness_id|project_name|repository|repository_created_at|source
 1539|ratchet|Ratchet|https://github.com/manobhisriram/Ratchet|2026-12-06T04:15:05Z|github-repository-search|fc0bcf1ffba4c59163b22872d9b00edfcec6244b|2026-12-12
 1540|ibexx|Ibexx|https://github.com/aykk/ibexx|2026-12-04T18:29:36Z|github-repository-search|edad880c6ae4277813f9f3228ed834381fc3f868|2026-12-12
 1541|switchyard|Switchyard|https://github.com/mercurial-systems/switchyard|2026-12-11T23:36:52Z|github-repository-search|1e7d06481ff3463252387a4178181a97b4dc22fc|2026-12-12
+1542|harness-colinqd|Harness (colinqd)|https://github.com/colinqd/Harness|2026-12-12T11:32:04Z|github-repository-search|3147123a0055aeacf8522ff388b0011c808fc0f6|2026-12-13
