@@ -18,8 +18,8 @@ Each assessment file counts once, at its **current `reviewed_at`**. This date is
 | --- | --- | ---: | ---: | ---: | ---: |
 | GPT-5.6 Sol era (date-inferred) | Before 2026-10-07 | 417 | 39 | 8 | 464 |
 | GPT-5.6 Sol / GPT-6 Sol (rollout; model uncertain) | 2026-10-07 | 5 | 0 | 0 | 5 |
-| GPT-6 Sol era (date-inferred) | After 2026-10-07 | 1014 | 68 | 1 | 1083 |
-| **Total** | — | **1436** | **107** | **9** | **1552** |
+| GPT-6 Sol era (date-inferred) | After 2026-10-07 | 1014 | 68 | 2 | 1084 |
+| **Total** | — | **1436** | **107** | **10** | **1553** |
 
 **Included denominator:** 1436. On the rollout day, GPT-5.6 Sol or GPT-6 Sol could have been used. The slash denotes possible alternatives, **not evidence that both models worked on the same assessment**; the day remains unassigned to either generation.
 
