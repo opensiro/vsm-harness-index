@@ -6,6 +6,7 @@ Harness names link to canonical Index assessments; **source** links open the ups
 
 | Harness | Period | S1 | S2 | S3 | S3* | S4 | S5 | Signature |
 | --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| <a id="kura"></a>[Kura](assessments/ku/kura.md) ([source](https://github.com/charliie-dev/kura)) | 2026-Q4 | A | — | A(P) | A | P | P | Plugin-defined review loops allocate fixes with parent trade-off return and fresh non-author commit challenges, while users select client adaptations and authorize weakening of governing contracts. |
 | <a id="harness-colinqd"></a>[Harness (colinqd)](assessments/ha/harness-colinqd.md) ([source](https://github.com/colinqd/Harness)) | 2026-Q4 | A | C | C | — | — | — | Tool-using coding cells run in separate worktrees, with composable writer leases and live thread capacity or cancellation controls rather than a shipped autonomous controller. |
 | <a id="switchyard"></a>[Switchyard](assessments/sw/switchyard.md) ([source](https://github.com/mercurial-systems/switchyard)) | 2026-Q4 | A | A | P | A | P | P | Agent departments gate shared repository work and return distinct review judgments, while the founder controls company commitments, authority and changes to the staffed roster. |
 | <a id="tpo-harness"></a>[TPO Harness](assessments/tp/tpo-harness.md) ([source](https://github.com/oraragon/TPO_Harness)) | 2026-Q4 | A | — | — | A | — | — | The Claude Code plugin sends raw diffs to its bundled read-only reviewer, whose blocking findings return to the implementer before the run-log-enforced project gates. |
