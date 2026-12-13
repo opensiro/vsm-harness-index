@@ -8,7 +8,7 @@ generated_profile_version: 0.2.4
 generated_assessment_procedure_version: 0.3.8
 profile_version: 0.2.4
 assessment_procedure_version: 0.3.8
-status: proposed
+status: excluded-no-agentic-vsm
 autonomy_s1: —
 autonomy_s2: —
 autonomy_s3: —
@@ -43,7 +43,7 @@ The README explicitly distinguishes the mentor from the harness and requires the
 
 Learner opens the repository in a separately installed host, the host reads the mentor instructions, chooses a skill and performs conversation or tool actions, then the host interprets results and responds to the learner. The first-party workspace specifies what a mentor should do but neither creates nor operates the autonomous decision/action loop. The standalone lab performs a deterministic login demonstration without agent involvement. The candidate is distinct from the original DIO repository named in its setup guide (GitHub repository ID 1494586428 for the reviewed candidate); no source substitution was made. 
 
-**Proposed canonical disposition: excluded-no-agentic-vsm.** This is a boundary-relative finding about first-party harness ownership, not a judgment against the usefulness of the mentor skills or the agentic behavior of a combined external host deployment.
+**Canonical disposition: excluded-no-agentic-vsm.** This is a boundary-relative finding about first-party harness ownership, not a judgment against the usefulness of the mentor skills or the agentic behavior of a combined external host deployment.
 
 ## S1 — Operations
 
