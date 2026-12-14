@@ -1455,3 +1455,4 @@ catalog_position|harness_id|signature
 1548|forgeagent|A live-capable incident agent consumes tool observations; scripted SOP checks and recoverable device-workflow receipts bind reports to operator approval without a discretionary metasystem.
 1549|finops-agent-harness|Single-agent cost anomaly investigation with durable receipts and evidence-gated handoff; deterministic monitor checks external recovery.
 1550|local-agent-harness-jorden-parker|One-shot Ollama coding loop with six tools, per-action or per-run operator permission, and local JSONL receipts; no shipped replay or adaptation loop.
+1551|agent-harness-bench-chaizedong73-arch|Real-model benchmark episodes with guarded tools and layered memory; optional failure distillation returns generalized lessons to held-out task prompts, structurally wired but no lessons observed in real training runs.
