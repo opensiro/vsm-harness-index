@@ -707,6 +707,7 @@ Harness names link to canonical Index assessments; **source** links open the ups
 | 5 | <a id="swarms"></a>[Swarms](assessments/sw/swarms.md) ([source](https://github.com/kyegomez/swarms)) | 2023-Q2 | 2/6 | 1/5 | 1 | 0 | 3 | `A C A ? ? ?` |
 | 5 | <a id="camel-workforce"></a>[CAMEL Workforce](assessments/ca/camel-workforce.md) ([source](https://github.com/camel-ai/camel)) | 2023-Q1 | 2/6 | 1/5 | 1 | 0 | 0 | `A C A — — —` |
 | 5 | <a id="go-micro"></a>[Go Micro](assessments/go/go-micro.md) ([source](https://github.com/micro/go-micro)) | 2015-Q1 | 2/6 | 1/5 | 1 | 1 | 0 | `A — — C A(P) —` |
+| 6 | <a id="local-agent-harness-jorden-parker"></a>[Local Agent Harness (jorden-parker)](assessments/lo/local-agent-harness-jorden-parker.md) ([source](https://github.com/jorden-parker/local-agent-harness)) | 2026-Q4 | 1/6 | 0/5 | 0 | 0 | 0 | `A — — — — —` |
 | 6 | <a id="agent-harness-zhifan-li001"></a>[Agent Harness (zhifan-li001)](assessments/ag/agent-harness-zhifan-li001.md) ([source](https://github.com/zhifan-li001/agent-harness)) | 2026-Q4 | 1/6 | 0/5 | 0 | 0 | 0 | `A — — — — —` |
 | 6 | <a id="forgeagent"></a>[ForgeAgent](assessments/fo/forgeagent.md) ([source](https://github.com/tangjh-hub/ForgeAgent)) | 2026-Q4 | 1/6 | 0/5 | 0 | 0 | 0 | `A — — — — —` |
 | 6 | <a id="finops-agent-harness"></a>[FinOps Agent Harness](assessments/fi/finops-agent-harness.md) ([source](https://github.com/chenyeDestroyer/finops-agent-harness)) | 2026-Q4 | 1/6 | 0/5 | 0 | 0 | 0 | `A — — — — —` |
