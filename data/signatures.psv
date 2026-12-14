@@ -1453,3 +1453,4 @@ catalog_position|harness_id|signature
 1545|dynamic-agent-harness|A single coding agent selects skills and shell actions, while deterministic context compaction and error bounds support the task loop and an external benchmark checks results.
 1547|agent-harness-zhifan-li001|A single session-bound agent selects calculation, todo and lookup actions; repeat-signature guards and paired context compaction preserve its local feedback without a separate metasystem.
 1548|forgeagent|A live-capable incident agent consumes tool observations; scripted SOP checks and recoverable device-workflow receipts bind reports to operator approval without a discretionary metasystem.
+1549|finops-agent-harness|Single-agent cost anomaly investigation with durable receipts and evidence-gated handoff; deterministic monitor checks external recovery.
