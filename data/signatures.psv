@@ -1457,3 +1457,4 @@ catalog_position|harness_id|signature
 1550|local-agent-harness-jorden-parker|One-shot Ollama coding loop with six tools, per-action or per-run operator permission, and local JSONL receipts; no shipped replay or adaptation loop.
 1551|agent-harness-bench-chaizedong73-arch|Real-model benchmark episodes with guarded tools and layered memory; optional failure distillation returns generalized lessons to held-out task prompts, structurally wired but no lessons observed in real training runs.
 1552|ply|Persistent Bash-only coding sessions can spawn and notify one another; a read-only model-assisted status observer is not an output audit, and whole-deployment supervisory closure remains unresolved.
+1553|light-harness|One local CLI/TUI model loop with mode-specific tools and operator permission gates; research coverage checks remain task-local and background shell jobs are not autonomous S1 units.
