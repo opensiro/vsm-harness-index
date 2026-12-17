@@ -1,5 +1,5 @@
 ---
-harness_id: 1497441204
+harness_id: atomharness
 project_name: AtomHarness
 repository: https://github.com/BWR-hhh/AtomHarness
 review_ref: 711e98b7195a98f26e4435bb19916fa0e6186ea8
@@ -8,7 +8,7 @@ generated_profile_version: 0.2.4
 generated_assessment_procedure_version: 0.3.8
 profile_version: 0.2.4
 assessment_procedure_version: 0.3.8
-status: proposed
+status: included
 autonomy_s1: A
 autonomy_s2: —
 autonomy_s3: —

@@ -1559,3 +1559,4 @@ catalog_position|harness_id|project_name|repository|repository_created_at|source
 1558|agert|AgeRT|https://github.com/wanghao9610/AgeRT|2026-12-01T04:14:00Z|github-repository-search|ca082f088bbbb4edbec64485d23b8e7bda43cb0b|2026-12-16
 1559|one-tool-agent|One Tool Agent|https://github.com/family-digital/one-tool-agent|2026-12-11T02:52:58Z|github-repository-search|738ed7786f56afeff63eb0f329ff485cad50a988|2026-12-17
 1560|axyharness|AxyHarness|https://github.com/khanasadi/AxyHarness|2026-12-14T22:31:22Z|github-repository-search|d662045f3b64f3864c5699ddc82b1b0d7175abf5|2026-12-17
+1561|atomharness|AtomHarness|https://github.com/BWR-hhh/AtomHarness|2026-12-15T07:47:18Z|github-repository-search|711e98b7195a98f26e4435bb19916fa0e6186ea8|2026-12-17
