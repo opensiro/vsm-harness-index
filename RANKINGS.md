@@ -711,6 +711,7 @@ Harness names link to canonical Index assessments; **source** links open the ups
 | 5 | <a id="swarms"></a>[Swarms](assessments/sw/swarms.md) ([source](https://github.com/kyegomez/swarms)) | 2023-Q2 | 2/6 | 1/5 | 1 | 0 | 3 | `A C A ? ? ?` |
 | 5 | <a id="camel-workforce"></a>[CAMEL Workforce](assessments/ca/camel-workforce.md) ([source](https://github.com/camel-ai/camel)) | 2023-Q1 | 2/6 | 1/5 | 1 | 0 | 0 | `A C A — — —` |
 | 5 | <a id="go-micro"></a>[Go Micro](assessments/go/go-micro.md) ([source](https://github.com/micro/go-micro)) | 2015-Q1 | 2/6 | 1/5 | 1 | 1 | 0 | `A — — C A(P) —` |
+| 6 | <a id="fishharness"></a>[FishHarness](assessments/fi/fishharness.md) ([source](https://github.com/bianwuqiong/fish-harness)) | 2026-Q4 | 1/6 | 0/5 | 1 | 2 | 0 | `A — P C P —` |
 | 6 | <a id="minimal-harness-hoveychen"></a>[Minimal Harness (hoveychen)](assessments/mi/minimal-harness-hoveychen.md) ([source](https://github.com/hoveychen/minimal-harness)) | 2026-Q4 | 1/6 | 0/5 | 0 | 0 | 1 | `A — ? — — —` |
 | 6 | <a id="atomharness"></a>[AtomHarness](assessments/at/atomharness.md) ([source](https://github.com/BWR-hhh/AtomHarness)) | 2026-Q4 | 1/6 | 0/5 | 0 | 0 | 0 | `A — — — — —` |
 | 6 | <a id="ply"></a>[Ply](assessments/pl/ply.md) ([source](https://github.com/theolundqvist/plywake)) | 2026-Q4 | 1/6 | 0/5 | 0 | 0 | 1 | `A — ? — — —` |

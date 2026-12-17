@@ -1465,3 +1465,4 @@ catalog_position|harness_id|signature
 1559|one-tool-agent|One model owns a persistent Python interpreter task loop with optional validated agent edits to its conversation; terminal experiment grading does not return corrective findings to the running agent.
 1560|axyharness|A native coordinator partitions shared-project work across model-owned workers with file-lock and stale-read feedback; an operator views and steers live workers, while post-join independent audit closure remains unresolved.
 1561|atomharness|A grounded robot episode uses LLM planning and exceptional tool takeover alongside scripted and frozen VLA methods; fresh final verification and repair remain within the same operational loop.
+1562|fishharness|A social-agent service uses model-owned session turns, parent-governed live/shadow control and release adaptation, with a specific complementary telemetry diagnostics path whose autonomous corrective closure remains to be composed.
