@@ -721,6 +721,7 @@ Harness names link to canonical Index assessments; **source** links open the ups
 | 6 | <a id="harness-colinqd"></a>[Harness (colinqd)](assessments/ha/harness-colinqd.md) ([source](https://github.com/colinqd/Harness)) | 2026-Q4 | 1/6 | 0/5 | 2 | 0 | 0 | `A C C — — —` |
 | 6 | <a id="khudi"></a>[Khudi](assessments/kh/khudi.md) ([source](https://github.com/dsqstudio/khudi)) | 2026-Q4 | 1/6 | 0/5 | 2 | 2 | 0 | `A C — C P P` |
 | 6 | <a id="mayank953-multi-agent-harness"></a>[Multi-Agent Harness](assessments/ma/mayank953-multi-agent-harness.md) ([source](https://github.com/mayank953/multi-agent-harness)) | 2026-Q4 | 1/6 | 0/5 | 0 | 0 | 0 | `A — — — — —` |
+| 6 | <a id="one-tool-agent"></a>[One Tool Agent](assessments/on/one-tool-agent.md) ([source](https://github.com/family-digital/one-tool-agent)) | 2026-Q4 | 1/6 | 0/5 | 0 | 0 | 0 | `A — — — — —` |
 | 6 | <a id="drash"></a>[Drash](assessments/dr/drash.md) ([source](https://github.com/timhwang/drash)) | 2026-Q4 | 1/6 | 0/5 | 0 | 0 | 0 | `A — — — — —` |
 | 6 | <a id="harness-2kfi"></a>[Harness (2kfi)](assessments/ha/harness-2kfi.md) ([source](https://github.com/2kfi/harness)) | 2026-Q4 | 1/6 | 0/5 | 0 | 1 | 0 | `A — — — P —` |
 | 6 | <a id="tongs"></a>[Tongs](assessments/to/tongs.md) ([source](https://github.com/midagedev/tongs)) | 2026-Q4 | 1/6 | 0/5 | 0 | 0 | 0 | `A — — — — —` |
