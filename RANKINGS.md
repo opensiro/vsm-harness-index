@@ -720,6 +720,7 @@ Harness names link to canonical Index assessments; **source** links open the ups
 | 6 | <a id="hashgentic"></a>[HashGentic](assessments/ha/hashgentic.md) ([source](https://github.com/Hash-7777/HashGentic-CLI)) | 2026-Q4 | 1/6 | 0/5 | 0 | 0 | 0 | `A — — — — —` |
 | 6 | <a id="local-agent-harness-jorden-parker"></a>[Local Agent Harness (jorden-parker)](assessments/lo/local-agent-harness-jorden-parker.md) ([source](https://github.com/jorden-parker/local-agent-harness)) | 2026-Q4 | 1/6 | 0/5 | 0 | 0 | 0 | `A — — — — —` |
 | 6 | <a id="agent-harness-zhifan-li001"></a>[Agent Harness (zhifan-li001)](assessments/ag/agent-harness-zhifan-li001.md) ([source](https://github.com/zhifan-li001/agent-harness)) | 2026-Q4 | 1/6 | 0/5 | 0 | 0 | 0 | `A — — — — —` |
+| 6 | <a id="mlevolver"></a>[MLEvolver](assessments/ml/mlevolver.md) ([source](https://github.com/HKUST-KnowComp/MLEvolver)) | 2026-Q4 | 1/6 | 0/5 | 0 | 0 | 0 | `A — — — — —` |
 | 6 | <a id="forgeagent"></a>[ForgeAgent](assessments/fo/forgeagent.md) ([source](https://github.com/tangjh-hub/ForgeAgent)) | 2026-Q4 | 1/6 | 0/5 | 0 | 0 | 0 | `A — — — — —` |
 | 6 | <a id="finops-agent-harness"></a>[FinOps Agent Harness](assessments/fi/finops-agent-harness.md) ([source](https://github.com/chenyeDestroyer/finops-agent-harness)) | 2026-Q4 | 1/6 | 0/5 | 0 | 0 | 0 | `A — — — — —` |
 | 6 | <a id="light-harness"></a>[Light Harness](assessments/li/light-harness.md) ([source](https://github.com/xwara881-eng/light-harness)) | 2026-Q4 | 1/6 | 0/5 | 0 | 0 | 0 | `A — — — — —` |
