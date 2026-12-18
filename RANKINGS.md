@@ -715,6 +715,7 @@ Harness names link to canonical Index assessments; **source** links open the ups
 | 6 | <a id="fishharness"></a>[FishHarness](assessments/fi/fishharness.md) ([source](https://github.com/bianwuqiong/fish-harness)) | 2026-Q4 | 1/6 | 0/5 | 1 | 2 | 0 | `A — P C P —` |
 | 6 | <a id="minimal-harness-hoveychen"></a>[Minimal Harness (hoveychen)](assessments/mi/minimal-harness-hoveychen.md) ([source](https://github.com/hoveychen/minimal-harness)) | 2026-Q4 | 1/6 | 0/5 | 0 | 0 | 1 | `A — ? — — —` |
 | 6 | <a id="atomharness"></a>[AtomHarness](assessments/at/atomharness.md) ([source](https://github.com/BWR-hhh/AtomHarness)) | 2026-Q4 | 1/6 | 0/5 | 0 | 0 | 0 | `A — — — — —` |
+| 6 | <a id="rookcode"></a>[rookcode](assessments/ro/rookcode.md) ([source](https://github.com/tails1154/rookcode)) | 2026-Q4 | 1/6 | 0/5 | 0 | 1 | 0 | `A — — — P —` |
 | 6 | <a id="ply"></a>[Ply](assessments/pl/ply.md) ([source](https://github.com/theolundqvist/plywake)) | 2026-Q4 | 1/6 | 0/5 | 0 | 0 | 1 | `A — ? — — —` |
 | 6 | <a id="local-agent-harness-jorden-parker"></a>[Local Agent Harness (jorden-parker)](assessments/lo/local-agent-harness-jorden-parker.md) ([source](https://github.com/jorden-parker/local-agent-harness)) | 2026-Q4 | 1/6 | 0/5 | 0 | 0 | 0 | `A — — — — —` |
 | 6 | <a id="agent-harness-zhifan-li001"></a>[Agent Harness (zhifan-li001)](assessments/ag/agent-harness-zhifan-li001.md) ([source](https://github.com/zhifan-li001/agent-harness)) | 2026-Q4 | 1/6 | 0/5 | 0 | 0 | 0 | `A — — — — —` |
