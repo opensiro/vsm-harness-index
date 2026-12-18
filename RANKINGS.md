@@ -717,6 +717,7 @@ Harness names link to canonical Index assessments; **source** links open the ups
 | 6 | <a id="atomharness"></a>[AtomHarness](assessments/at/atomharness.md) ([source](https://github.com/BWR-hhh/AtomHarness)) | 2026-Q4 | 1/6 | 0/5 | 0 | 0 | 0 | `A — — — — —` |
 | 6 | <a id="rookcode"></a>[rookcode](assessments/ro/rookcode.md) ([source](https://github.com/tails1154/rookcode)) | 2026-Q4 | 1/6 | 0/5 | 0 | 1 | 0 | `A — — — P —` |
 | 6 | <a id="ply"></a>[Ply](assessments/pl/ply.md) ([source](https://github.com/theolundqvist/plywake)) | 2026-Q4 | 1/6 | 0/5 | 0 | 0 | 1 | `A — ? — — —` |
+| 6 | <a id="hashgentic"></a>[HashGentic](assessments/ha/hashgentic.md) ([source](https://github.com/Hash-7777/HashGentic-CLI)) | 2026-Q4 | 1/6 | 0/5 | 0 | 0 | 0 | `A — — — — —` |
 | 6 | <a id="local-agent-harness-jorden-parker"></a>[Local Agent Harness (jorden-parker)](assessments/lo/local-agent-harness-jorden-parker.md) ([source](https://github.com/jorden-parker/local-agent-harness)) | 2026-Q4 | 1/6 | 0/5 | 0 | 0 | 0 | `A — — — — —` |
 | 6 | <a id="agent-harness-zhifan-li001"></a>[Agent Harness (zhifan-li001)](assessments/ag/agent-harness-zhifan-li001.md) ([source](https://github.com/zhifan-li001/agent-harness)) | 2026-Q4 | 1/6 | 0/5 | 0 | 0 | 0 | `A — — — — —` |
 | 6 | <a id="forgeagent"></a>[ForgeAgent](assessments/fo/forgeagent.md) ([source](https://github.com/tangjh-hub/ForgeAgent)) | 2026-Q4 | 1/6 | 0/5 | 0 | 0 | 0 | `A — — — — —` |
