@@ -1569,3 +1569,4 @@ catalog_position|harness_id|project_name|repository|repository_created_at|source
 1568|xenide|XENIDE|https://github.com/XNCORP/XENIDE-HARNESS|2026-12-18T01:59:00Z|github-repository-search|af97450a3c049bfa19279a000c00083ecc16449a|2026-12-18
 1569|pdlcflow|pdlcflow|https://github.com/pdlc-os/pdlcflow|2026-06-05T08:00:01Z|github-repository-search|b93c0db0d71adcb68b8e2ffbf079a229d31a1c9b|2026-12-19
 1570|aws-ai-pdlc-amazon-quick|AWS AI-PDLC (Amazon Quick)|https://github.com/aws-samples/sample-AI-PDLC-using-AmazonQuick|2026-08-19T21:41:28Z|github-repository-search|0db571d7cf0d90fb2e808b5aeb6eceb84d03943d|2026-12-19
+1571|bmad-method|BMad Method|https://github.com/bmad-code-org/BMAD-METHOD|2025-04-13T14:54:25Z|github-repository-search|466d3822ba28eeff215d08a52500b2aa4df06cf3|2026-12-19
