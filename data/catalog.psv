@@ -1570,3 +1570,4 @@ catalog_position|harness_id|project_name|repository|repository_created_at|source
 1569|pdlcflow|pdlcflow|https://github.com/pdlc-os/pdlcflow|2026-06-05T08:00:01Z|github-repository-search|b93c0db0d71adcb68b8e2ffbf079a229d31a1c9b|2026-12-19
 1570|aws-ai-pdlc-amazon-quick|AWS AI-PDLC (Amazon Quick)|https://github.com/aws-samples/sample-AI-PDLC-using-AmazonQuick|2026-08-19T21:41:28Z|github-repository-search|0db571d7cf0d90fb2e808b5aeb6eceb84d03943d|2026-12-19
 1571|bmad-method|BMad Method|https://github.com/bmad-code-org/BMAD-METHOD|2025-04-13T14:54:25Z|github-repository-search|466d3822ba28eeff215d08a52500b2aa4df06cf3|2026-12-19
+1572|pdlc-autopilot|PDLC Autopilot|https://github.com/vishnujayvel/pdlc-autopilot|2026-02-07T02:47:10Z|github-repository-search|5136a08be3031d4114459e2ceab6b3d9066817e8|2026-12-19

@@ -1290,6 +1290,7 @@ Harness names link to canonical Index assessments; **source** links open the ups
 | 6 | <a id="dashclaw"></a>[DashClaw](assessments/da/dashclaw.md) ([source](https://github.com/ucsandman/DashClaw)) | 2026-Q1 | 1/6 | 0/5 | 2 | 1 | 0 | `A — C — C(P) —` |
 | 6 | <a id="flue"></a>[Flue](assessments/fl/flue.md) ([source](https://github.com/withastro/flue)) | 2026-Q1 | 1/6 | 0/5 | 0 | 0 | 0 | `A — — — — —` |
 | 6 | <a id="harness-remote"></a>[Harness Remote](assessments/ha/harness-remote.md) ([source](https://github.com/giuliastro/harness-remote)) | 2026-Q1 | 1/6 | 0/5 | 1 | 0 | 4 | `A C ? ? ? ?` |
+| 6 | <a id="pdlc-autopilot"></a>[PDLC Autopilot](assessments/pd/pdlc-autopilot.md) ([source](https://github.com/vishnujayvel/pdlc-autopilot)) | 2026-Q1 | 1/6 | 0/5 | 0 | 1 | 0 | `A — P — — —` |
 | 6 | <a id="awaken"></a>[Awaken](assessments/aw/awaken.md) ([source](https://github.com/awakenworks/awaken)) | 2026-Q1 | 1/6 | 0/5 | 1 | 1 | 0 | `A — C(P) — — —` |
 | 6 | <a id="agentik"></a>[Agentik](assessments/ag/agentik.md) ([source](https://github.com/jaredpalmer/agentik)) | 2026-Q1 | 1/6 | 0/5 | 0 | 0 | 0 | `A — — — — —` |
 | 6 | <a id="ai-native-developer-experience-join-the-team"></a>[AI-Native Developer Experience / join-the-team](assessments/ai/ai-native-developer-experience-join-the-team.md) ([source](https://github.com/jpantsjoha/ai-native-developer-experience)) | 2026-Q1 | 1/6 | 0/5 | 0 | 0 | 0 | `A — — — — —` |
