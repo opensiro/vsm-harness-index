@@ -1572,3 +1572,4 @@ catalog_position|harness_id|project_name|repository|repository_created_at|source
 1571|bmad-method|BMad Method|https://github.com/bmad-code-org/BMAD-METHOD|2025-04-13T14:54:25Z|github-repository-search|466d3822ba28eeff215d08a52500b2aa4df06cf3|2026-12-19
 1572|pdlc-autopilot|PDLC Autopilot|https://github.com/vishnujayvel/pdlc-autopilot|2026-02-07T02:47:10Z|github-repository-search|5136a08be3031d4114459e2ceab6b3d9066817e8|2026-12-19
 1573|idea-harness|idea-harness|https://github.com/devarispbrown/idea-harness|2026-08-31T21:35:57Z|github-repository-search|df0a283c330ac628745458e32d82728098133959|2026-12-19
+1574|gauss|Gauss|https://github.com/michael-berardi/gauss|2026-12-09T23:31:42Z|github-topic-agent-harness|94d8883d18a0cf1e81e76b721651bae82e8ed302|2026-12-20
