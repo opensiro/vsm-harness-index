@@ -397,6 +397,7 @@ Harness names link to canonical Index assessments; **source** links open the ups
 | 5 | <a id="agent-harness-1nm"></a>[Agent Harness (1nm)](assessments/ag/agent-harness-1nm.md) ([source](https://github.com/1nm/agent-harness)) | 2026-Q4 | 2/6 | 1/5 | 0 | 1 | 0 | `A — P A — —` |
 | 5 | <a id="noegenesis-harness"></a>[Noegenesis Harness](assessments/no/noegenesis-harness.md) ([source](https://github.com/noegenesis-lab/harness)) | 2026-Q4 | 2/6 | 1/5 | 0 | 0 | 0 | `A — A — — —` |
 | 5 | <a id="rewind"></a>[Rewind](assessments/re/rewind.md) ([source](https://github.com/Venu005/rewind)) | 2026-Q4 | 2/6 | 1/5 | 0 | 0 | 0 | `A — — A — —` |
+| 5 | <a id="pipal"></a>[Pipal](assessments/pi/pipal.md) ([source](https://github.com/PipalAI/pipal)) | 2026-Q4 | 2/6 | 1/5 | 0 | 1 | 0 | `A A P — — —` |
 | 5 | <a id="harness-lab"></a>[Harness Lab](assessments/ha/harness-lab.md) ([source](https://github.com/FarukValjevac/Harness-Lab)) | 2026-Q4 | 2/6 | 1/5 | 0 | 1 | 0 | `A — — A P —` |
 | 5 | <a id="jobharness"></a>[jobharness](assessments/jo/jobharness.md) ([source](https://github.com/bblurock/jobharness)) | 2026-Q4 | 2/6 | 1/5 | 0 | 1 | 0 | `A — P A — —` |
 | 5 | <a id="dcode"></a>[DCode](assessments/dc/dcode.md) ([source](https://github.com/dikaofcx/dcode)) | 2026-Q4 | 2/6 | 1/5 | 0 | 0 | 0 | `A A — — — —` |
