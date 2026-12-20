@@ -802,6 +802,7 @@ Harness names link to canonical Index assessments; **source** links open the ups
 | 6 | <a id="byob"></a>[byob](assessments/by/byob.md) ([source](https://github.com/Scronkfinkle/byob)) | 2026-Q4 | 1/6 | 0/5 | 1 | 2 | 0 | `A C — — P P` |
 | 6 | <a id="axi"></a>[Axi](assessments/ax/axi.md) ([source](https://github.com/devsohm/axi)) | 2026-Q4 | 1/6 | 0/5 | 0 | 0 | 0 | `A — — — — —` |
 | 6 | <a id="ruhui-agent"></a>[RuHui Agent](assessments/ru/ruhui-agent.md) ([source](https://github.com/Andy1890/ruhui-agent)) | 2026-Q4 | 1/6 | 0/5 | 0 | 0 | 0 | `A — — — — —` |
+| 6 | <a id="necro-agent"></a>[Necro Agent](assessments/ne/necro-agent.md) ([source](https://github.com/dneuhaus76/necro-agent)) | 2026-Q4 | 1/6 | 0/5 | 1 | 0 | 0 | `A C — — — —` |
 | 6 | <a id="markov-harness"></a>[markov-harness](assessments/ma/markov-harness.md) ([source](https://github.com/vokramd/markov-harness)) | 2026-Q4 | 1/6 | 0/5 | 0 | 0 | 0 | `A — — — — —` |
 | 6 | <a id="justrua"></a>[JustRUA](assessments/ju/justrua.md) ([source](https://github.com/ZefanW/JustRUA)) | 2026-Q4 | 1/6 | 0/5 | 0 | 0 | 0 | `A — — — — —` |
 | 6 | <a id="openprogram"></a>[OpenProgram](assessments/op/openprogram.md) ([source](https://github.com/FuzzyKuji/OpenProgram)) | 2026-Q4 | 1/6 | 0/5 | 3 | 1 | 0 | `A C C C — P` |
