@@ -84,20 +84,20 @@ A root conversation admits a user submission and the configured model drives sub
 ## S3 — Inside-and-now control
 
 - State: P
-- Function: Bounded inside-and-now control of an owned root conversation's delegated work portfolio; no established agent-owned whole-workspace current-control layer.
-- Disturbance / variety regulated: Running, failed or unnecessary child assignments and inherited workspace constraints.
-- Decisive decision or feedback right: Root model uses delegation_status/wait_delegate, continue_delegate and cancel_delegate to redirect its own child assignments. Runtime separately enforces host admissions/deadlines under fixed config.
-- Decision owner: Parent model for assigned children only; human selects host policy and root chat settings.
-- Supporting / enforcement mechanisms: Parent Chat.delegations and owned() restrict visibility/control to its children; status exposes live tools, results and failures; no model control over independent root chats.
-- Closure path: Child state -> parent inspection -> continue or cancel -> durable assignment or abort -> next child result. Host-level caps and location disablement are deterministic/admin-owned.
-- Boundary reachability: Root's owned children only, not independent root conversations or host policy.
-- Why this is / is not agent-owned: Model-owned current intervention exists but is partial relative to whole Pipal workspace; generic host resource caps do not promote it to full S3.
-- Whole-system current view: Partial: parent can inspect all its own delegated tasks individually through status and wait; no model-visible whole-workspace control view demonstrated. Host runtime separately inspects current tasks for disabled locations.
-- Current-control decision scope: Only its own current delegated assignment portfolio; no established agent authority over other root conversations, host budgets or workspace selection.
-- Evidence: [packages/core/src/workers.ts](https://github.com/PipalAI/pipal/blob/0b059150f51c9b269fbe74ae41b64f5fa930f2c7/packages/core/src/workers.ts); [packages/core/src/index.ts](https://github.com/PipalAI/pipal/blob/0b059150f51c9b269fbe74ae41b64f5fa930f2c7/packages/core/src/index.ts); [docs/architecture.md](https://github.com/PipalAI/pipal/blob/0b059150f51c9b269fbe74ae41b64f5fa930f2c7/docs/architecture.md)
+- Function: Current-control regulation of the self-hosted workspace's root and delegated operational conversations and shared workspace resource access.
+- Disturbance / variety regulated: Concurrent active commitments, waiting approvals, continuing specialist assignments, or current workspace resource access that the owner needs to withdraw across sessions.
+- Decisive decision or feedback right: The authenticated single-user workspace owner inspects root conversations and their current run/delegation status, can selectively stop a root run or cancel a child assignment, and can disable a shared workspace location; the latter affects active work across roots and independent children. The owner chooses which current operation or resource capability to withdraw, rather than a fixed runtime rule choosing it.
+- Decision owner: Human workspace owner as the legitimate parent of the one self-hosted operational workspace. The root model's task-management rights are restricted to its own children and do not establish agent-owned whole-workspace S3.
+- Supporting / enforcement mechanisms: list() enumerates root conversations; currentSnapshot uses view.snapshot to expose running/idle/stopped status, run ID and current delegated assignments, including children when their root is idle; waitingForApproval scans sleeping decisions and maps them to roots. API stop fences intervention by current task ID; cancelDelegation fences by assignment ID. DeveloperWorkspace saves revision-checked enabled locations; workspace-locations persists selection and revokes life-time bindings; setWorkspaceSettings calls interruptLocations over inspected current tasks and aborts impacted runs durably.
+- Closure path: Owner reads root list and current per-root snapshots/approval list -> chooses a selective stop/cancel or shared-location withdrawal -> authenticated API records the decision -> runtime signals/aborts the specific assignment or every affected active run and removes the workspace binding -> snapshots/availability reflect changed operation, enabling subsequent owner decisions. Restart re-applies interruption for disabled locations.
+- Boundary reachability: First-party authenticated workspace API and browser controls; global location withdrawal applies where workspace locations are configured, while root and child intervention is available through the standard workspace even without a configured code workspace.
+- Why this is / is not agent-owned: The workspace owner has a current control view and actual cross-conversation intervention rights. Model tools only enumerate/control the owning chat's children, and deterministic runtime enforcement cannot confer organization-wide agency. P records the evidenced parent-governed mode, not partial autonomy. No autonomous A or C whole-workspace S3 mode is established.
+- Whole-system current view: The authenticated owner can enumerate all top-level conversations with list(), retrieve each current snapshot containing run status and its active/independent delegated assignments, and scan the waiting-approval roots. Global workspace settings expose enabled shared locations and their availability; this is a reconstructable portfolio view through multiple requests, not a claim of a single real-time consolidated dashboard.
+- Current-control decision scope: Current root-run and delegated-assignment intervention, and withdrawal of workspace-resource access across all affected root/child runs; current task identity fences protect successors. No claim of autonomous host-wide priority, model budget reallocation or S5 policy authority.
+- Evidence: [packages/core/src/index.ts](https://github.com/PipalAI/pipal/blob/0b059150f51c9b269fbe74ae41b64f5fa930f2c7/packages/core/src/index.ts); [packages/core/src/view.ts](https://github.com/PipalAI/pipal/blob/0b059150f51c9b269fbe74ae41b64f5fa930f2c7/packages/core/src/view.ts); [packages/core/src/workers.ts](https://github.com/PipalAI/pipal/blob/0b059150f51c9b269fbe74ae41b64f5fa930f2c7/packages/core/src/workers.ts); [packages/server/src/app.ts](https://github.com/PipalAI/pipal/blob/0b059150f51c9b269fbe74ae41b64f5fa930f2c7/packages/server/src/app.ts); [packages/server/src/workspace-locations.ts](https://github.com/PipalAI/pipal/blob/0b059150f51c9b269fbe74ae41b64f5fa930f2c7/packages/server/src/workspace-locations.ts); [packages/web/src/lib/DeveloperWorkspace.svelte](https://github.com/PipalAI/pipal/blob/0b059150f51c9b269fbe74ae41b64f5fa930f2c7/packages/web/src/lib/DeveloperWorkspace.svelte); [docs/architecture.md](https://github.com/PipalAI/pipal/blob/0b059150f51c9b269fbe74ae41b64f5fa930f2c7/docs/architecture.md)
 - Basis: structural
 - Confidence: high
-- Caveats: P reflects limited operational scope, not full S3 autonomy.
+- Caveats: Parent mode is human-owned, not a partial autonomous grade; shared-location resource control is configuration-dependent. Current-control evidence is the operator portfolio visibility plus selective and cross-session resource intervention, not generic per-call approval. No live execution was performed.
 
 ## S3* — Complementary audit
 
@@ -176,7 +176,7 @@ Root and independent child model conversations provide operational units; child 
 
 ## Variety and escalation
 
-Durable admission, workspace grants, slots, deadlines, cancellation and scoped task status constrain current variety; parent task feedback allows limited redirection. Escalation to human remains where workspace authority or configuration is required.
+Durable admission, workspace grants, slots, deadlines, cancellation and scoped task status constrain current variety; parent-model task feedback allows limited redirection inside its own conversation. The authenticated operator can intervene across the workspace portfolio and revoke shared location access; this is the evidenced parent-governed S3 mode.
 
 ## Evidence gaps
 
