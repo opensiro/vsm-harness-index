@@ -385,6 +385,7 @@ Harness names link to canonical Index assessments; **source** links open the ups
 | 4 | <a id="data-to-paper"></a>[data-to-paper](assessments/da/data-to-paper.md) ([source](https://github.com/Technion-Kishony-lab/data-to-paper)) | 2023-Q2 | 3/6 | 2/5 | 0 | 1 | 0 | `A — — A A(P) —` |
 | 4 | <a id="cowagent"></a>[CowAgent](assessments/co/cowagent.md) ([source](https://github.com/zhayujie/CowAgent)) | 2022-Q3 | 3/6 | 2/5 | 1 | 2 | 0 | `A C P — A A(P)` |
 | 4 | <a id="agno"></a>[Agno](assessments/ag/agno.md) ([source](https://github.com/agno-agi/agno)) | 2022-Q2 | 3/6 | 2/5 | 0 | 0 | 0 | `A A A — — —` |
+| 5 | <a id="inkfall"></a>[Inkfall](assessments/in/inkfall.md) ([source](https://github.com/inkfall-app/inkfall)) | 2026-Q4 | 2/6 | 1/5 | 0 | 1 | 0 | `A — P — A —` |
 | 5 | <a id="sllh"></a>[SLLH](assessments/sl/sllh.md) ([source](https://github.com/Gubir34/self-learning-llm-harness)) | 2026-Q4 | 2/6 | 1/5 | 0 | 2 | 0 | `A — P — A(P) —` |
 | 5 | <a id="axyharness"></a>[AxyHarness](assessments/ax/axyharness.md) ([source](https://github.com/khanasadi/AxyHarness)) | 2026-Q4 | 2/6 | 1/5 | 0 | 1 | 1 | `A A P ? — —` |
 | 5 | <a id="agent-harness-bench-chaizedong73-arch"></a>[Agent Harness Bench (chaizedong73-arch)](assessments/ag/agent-harness-bench-chaizedong73-arch.md) ([source](https://github.com/chaizedong73-arch/agent-harness-bench)) | 2026-Q4 | 2/6 | 1/5 | 0 | 0 | 0 | `A — — — A —` |
