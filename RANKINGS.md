@@ -163,6 +163,7 @@ Harness names link to canonical Index assessments; **source** links open the ups
 | 3 | <a id="openags"></a>[OpenAGS](assessments/op/openags.md) ([source](https://github.com/openags/auto-researcher)) | 2024-Q2 | 4/6 | 3/5 | 0 | 0 | 0 | `A — A A A —` |
 | 3 | <a id="konductor"></a>[Konductor](assessments/ko/konductor.md) ([source](https://github.com/aws-solutions/konductor)) | 2023-Q1 | 4/6 | 3/5 | 0 | 0 | 1 | `A A A A ? —` |
 | 3 | <a id="opencursor"></a>[OpenCursor](assessments/op/opencursor.md) ([source](https://github.com/PawanOsman/OpenCursor)) | 2022-Q4 | 4/6 | 3/5 | 0 | 0 | 0 | `A A A A — —` |
+| 4 | <a id="nived-factory"></a>[Nived Factory](assessments/ni/nived-factory.md) ([source](https://github.com/shashanihumanth/nived-factory)) | 2026-Q4 | 3/6 | 2/5 | 0 | 0 | 1 | `A A A — ? —` |
 | 4 | <a id="kura"></a>[Kura](assessments/ku/kura.md) ([source](https://github.com/charliie-dev/kura)) | 2026-Q4 | 3/6 | 2/5 | 0 | 3 | 0 | `A — A(P) A P P` |
 | 4 | <a id="switchyard"></a>[Switchyard](assessments/sw/switchyard.md) ([source](https://github.com/mercurial-systems/switchyard)) | 2026-Q4 | 3/6 | 2/5 | 0 | 3 | 0 | `A A P A P P` |
 | 4 | <a id="gauss"></a>[Gauss](assessments/ga/gauss.md) ([source](https://github.com/michael-berardi/gauss)) | 2026-Q4 | 3/6 | 2/5 | 0 | 1 | 0 | `A A A — P —` |
