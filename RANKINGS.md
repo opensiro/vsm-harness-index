@@ -174,6 +174,7 @@ Harness names link to canonical Index assessments; **source** links open the ups
 | 4 | <a id="icolink"></a>[icolink](assessments/ic/icolink.md) ([source](https://github.com/Octangulus-1130/icolink)) | 2026-Q4 | 3/6 | 2/5 | 0 | 1 | 0 | `A A P A — —` |
 | 4 | <a id="brood"></a>[Brood](assessments/br/brood.md) ([source](https://github.com/dextermiguel/brood)) | 2026-Q4 | 3/6 | 2/5 | 0 | 1 | 0 | `A A A(P) — — —` |
 | 4 | <a id="ibexx"></a>[Ibexx](assessments/ib/ibexx.md) ([source](https://github.com/aykk/ibexx)) | 2026-Q4 | 3/6 | 2/5 | 0 | 1 | 0 | `A A P A — —` |
+| 4 | <a id="entropy-quat3rnion"></a>[Entropy (Quat3rnion)](assessments/en/entropy-quat3rnion.md) ([source](https://github.com/Quat3rnion/entropy)) | 2026-Q4 | 3/6 | 2/5 | 1 | 2 | 1 | `A A C(P) A ? P` |
 | 4 | <a id="panesmith-harness"></a>[Panesmith Harness](assessments/pa/panesmith-harness.md) ([source](https://github.com/astaldo-dev/harness)) | 2026-Q4 | 3/6 | 2/5 | 0 | 1 | 0 | `A — A(P) A — —` |
 | 4 | <a id="evocrew"></a>[EvoCrew](assessments/ev/evocrew.md) ([source](https://github.com/Zuckli/evocrew)) | 2026-Q4 | 3/6 | 2/5 | 1 | 1 | 0 | `A C A(P) — A —` |
 | 4 | <a id="harnaissance"></a>[Harnaissance](assessments/ha/harnaissance.md) ([source](https://github.com/lucianodiisouza/harnaissance)) | 2026-Q4 | 3/6 | 2/5 | 0 | 1 | 2 | `A A P A ? ?` |
