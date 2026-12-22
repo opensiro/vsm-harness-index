@@ -171,6 +171,7 @@ Harness names link to canonical Index assessments; **source** links open the ups
 | 4 | <a id="lattice"></a>[Lattice](assessments/la/lattice.md) ([source](https://github.com/actava-ai/lattice)) | 2026-Q4 | 3/6 | 2/5 | 1 | 2 | 0 | `A A A(P) C — P` |
 | 4 | <a id="quip"></a>[Quip](assessments/qu/quip.md) ([source](https://github.com/sam0x17/quip)) | 2026-Q4 | 3/6 | 2/5 | 0 | 1 | 0 | `A A A(P) — — —` |
 | 4 | <a id="agentmux"></a>[agentmux](assessments/ag/agentmux.md) ([source](https://github.com/adam0307a/agentmux)) | 2026-Q4 | 3/6 | 2/5 | 1 | 0 | 0 | `A A C A — —` |
+| 4 | <a id="pralite"></a>[Pralite](assessments/pr/pralite.md) ([source](https://github.com/Nayerim-AI/pralite)) | 2026-Q4 | 3/6 | 2/5 | 1 | 2 | 0 | `A A C(P) A — P` |
 | 4 | <a id="icolink"></a>[icolink](assessments/ic/icolink.md) ([source](https://github.com/Octangulus-1130/icolink)) | 2026-Q4 | 3/6 | 2/5 | 0 | 1 | 0 | `A A P A — —` |
 | 4 | <a id="brood"></a>[Brood](assessments/br/brood.md) ([source](https://github.com/dextermiguel/brood)) | 2026-Q4 | 3/6 | 2/5 | 0 | 1 | 0 | `A A A(P) — — —` |
 | 4 | <a id="ibexx"></a>[Ibexx](assessments/ib/ibexx.md) ([source](https://github.com/aykk/ibexx)) | 2026-Q4 | 3/6 | 2/5 | 0 | 1 | 0 | `A A P A — —` |

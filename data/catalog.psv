@@ -1584,3 +1584,4 @@ catalog_position|harness_id|project_name|repository|repository_created_at|source
 1583|supersonic-cli|Supersonic CLI|https://github.com/supersonic-hq/supersonic-cli|2026-12-20T07:05:15Z|github-repository-search|7488d8eadbadd33ecf6ad47b466789483d39ec6a|2026-12-21
 1584|entropy-quat3rnion|Entropy (Quat3rnion)|https://github.com/Quat3rnion/entropy|2026-12-04T06:58:51Z|github-repository-search|7bf08fc73f0ccdc57601ad77ba6c671c52884023|2026-12-16
 1585|unified-research-harness|Unified Research Harness|https://github.com/Bool1020/unified-research-harness|2026-12-02T14:54:11Z|github-repository-search|40ae46ac4b3c337312dfecbf53fbf3e830b6b03f|2026-12-16
+1586|pralite|Pralite|https://github.com/Nayerim-AI/pralite|2026-12-07T06:41:27Z|github-repository-search|e2b2545ffa598faa540c753915211d6e8be04c89|2026-12-16
