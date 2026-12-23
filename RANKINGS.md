@@ -721,6 +721,7 @@ Harness names link to canonical Index assessments; **source** links open the ups
 | 5 | <a id="go-micro"></a>[Go Micro](assessments/go/go-micro.md) ([source](https://github.com/micro/go-micro)) | 2015-Q1 | 2/6 | 1/5 | 1 | 1 | 0 | `A — — C A(P) —` |
 | 6 | <a id="agent-runtime-sharmis-tp"></a>[Agent Runtime (sharmis-tp)](assessments/ag/agent-runtime-sharmis-tp.md) ([source](https://github.com/sharmis-tp/agent-runtime)) | 2026-Q4 | 1/6 | 0/5 | 0 | 0 | 0 | `A — — — — —` |
 | 6 | <a id="migration-agent-brusia"></a>[Migration Agent (brusia)](assessments/mi/migration-agent-brusia.md) ([source](https://github.com/brusia/migration-agent)) | 2026-Q4 | 1/6 | 0/5 | 0 | 0 | 0 | `A — — — — —` |
+| 6 | <a id="poly-agent-harness"></a>[Poly Agent Harness](assessments/po/poly-agent-harness.md) ([source](https://github.com/renshuomeng/poly-agent-harness)) | 2026-Q4 | 1/6 | 0/5 | 0 | 0 | 0 | `A — — — — —` |
 | 6 | <a id="supersonic-cli"></a>[Supersonic CLI](assessments/su/supersonic-cli.md) ([source](https://github.com/supersonic-hq/supersonic-cli)) | 2026-Q4 | 1/6 | 0/5 | 0 | 1 | 0 | `A — P — — —` |
 | 6 | <a id="xenide"></a>[XENIDE](assessments/xe/xenide.md) ([source](https://github.com/XNCORP/XENIDE-HARNESS)) | 2026-Q4 | 1/6 | 0/5 | 0 | 0 | 0 | `A — — — — —` |
 | 6 | <a id="agent-runtime-ayesha-akram"></a>[Agent Runtime (Ayesha Akram)](assessments/ag/agent-runtime-ayesha-akram.md) ([source](https://github.com/ayesha-akram-dev/agent-runtime)) | 2026-Q4 | 1/6 | 0/5 | 0 | 0 | 0 | `A — — — — —` |
