@@ -722,6 +722,7 @@ Harness names link to canonical Index assessments; **source** links open the ups
 | 6 | <a id="migration-agent-brusia"></a>[Migration Agent (brusia)](assessments/mi/migration-agent-brusia.md) ([source](https://github.com/brusia/migration-agent)) | 2026-Q4 | 1/6 | 0/5 | 0 | 0 | 0 | `A — — — — —` |
 | 6 | <a id="supersonic-cli"></a>[Supersonic CLI](assessments/su/supersonic-cli.md) ([source](https://github.com/supersonic-hq/supersonic-cli)) | 2026-Q4 | 1/6 | 0/5 | 0 | 1 | 0 | `A — P — — —` |
 | 6 | <a id="xenide"></a>[XENIDE](assessments/xe/xenide.md) ([source](https://github.com/XNCORP/XENIDE-HARNESS)) | 2026-Q4 | 1/6 | 0/5 | 0 | 0 | 0 | `A — — — — —` |
+| 6 | <a id="agent-runtime-ayesha-akram"></a>[Agent Runtime (Ayesha Akram)](assessments/ag/agent-runtime-ayesha-akram.md) ([source](https://github.com/ayesha-akram-dev/agent-runtime)) | 2026-Q4 | 1/6 | 0/5 | 0 | 0 | 0 | `A — — — — —` |
 | 6 | <a id="agentharness-simhadriuttareni"></a>[AgentHarness (simhadriuttareni)](assessments/ag/agentharness-simhadriuttareni.md) ([source](https://github.com/simhadriuttareni/AgentHarness)) | 2026-Q4 | 1/6 | 0/5 | 0 | 0 | 0 | `A — — — — —` |
 | 6 | <a id="fishharness"></a>[FishHarness](assessments/fi/fishharness.md) ([source](https://github.com/bianwuqiong/fish-harness)) | 2026-Q4 | 1/6 | 0/5 | 1 | 2 | 0 | `A — P C P —` |
 | 6 | <a id="minimal-harness-hoveychen"></a>[Minimal Harness (hoveychen)](assessments/mi/minimal-harness-hoveychen.md) ([source](https://github.com/hoveychen/minimal-harness)) | 2026-Q4 | 1/6 | 0/5 | 0 | 0 | 1 | `A — ? — — —` |
