@@ -721,6 +721,7 @@ Harness names link to canonical Index assessments; **source** links open the ups
 | 5 | <a id="swarms"></a>[Swarms](assessments/sw/swarms.md) ([source](https://github.com/kyegomez/swarms)) | 2023-Q2 | 2/6 | 1/5 | 1 | 0 | 3 | `A C A ? ? ?` |
 | 5 | <a id="camel-workforce"></a>[CAMEL Workforce](assessments/ca/camel-workforce.md) ([source](https://github.com/camel-ai/camel)) | 2023-Q1 | 2/6 | 1/5 | 1 | 0 | 0 | `A C A — — —` |
 | 5 | <a id="go-micro"></a>[Go Micro](assessments/go/go-micro.md) ([source](https://github.com/micro/go-micro)) | 2015-Q1 | 2/6 | 1/5 | 1 | 1 | 0 | `A — — C A(P) —` |
+| 6 | <a id="rust-agent-harness-jagadeesh"></a>[Rust Agent Harness (Jagadeesh)](assessments/ru/rust-agent-harness-jagadeesh.md) ([source](https://github.com/jagadeesh1991/rust-agent-harness)) | 2026-Q4 | 1/6 | 0/5 | 0 | 0 | 0 | `A — — — — —` |
 | 6 | <a id="agent-runtime-sharmis-tp"></a>[Agent Runtime (sharmis-tp)](assessments/ag/agent-runtime-sharmis-tp.md) ([source](https://github.com/sharmis-tp/agent-runtime)) | 2026-Q4 | 1/6 | 0/5 | 0 | 0 | 0 | `A — — — — —` |
 | 6 | <a id="migration-agent-brusia"></a>[Migration Agent (brusia)](assessments/mi/migration-agent-brusia.md) ([source](https://github.com/brusia/migration-agent)) | 2026-Q4 | 1/6 | 0/5 | 0 | 0 | 0 | `A — — — — —` |
 | 6 | <a id="poly-agent-harness"></a>[Poly Agent Harness](assessments/po/poly-agent-harness.md) ([source](https://github.com/renshuomeng/poly-agent-harness)) | 2026-Q4 | 1/6 | 0/5 | 0 | 0 | 0 | `A — — — — —` |

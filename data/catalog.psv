@@ -1592,3 +1592,4 @@ catalog_position|harness_id|project_name|repository|repository_created_at|source
 1591|neopi|NeoPi|https://github.com/kukuvs/NeoPi|2026-12-21T19:19:02Z|github-repository-search|30dcc1405a3054b57790719a9cca4f7881ef03a0|2026-12-24
 1592|agentic-harness-ibadmh|Agentic Harness (ibadmh)|https://github.com/ibadmh/Agentic-Harness|2026-12-24T17:58:09Z|github-repository-search|6b077bd2497a3553fe8541299c5348e29c72f1b5|2026-12-25
 1593|agenttape|AgentTape|https://github.com/waqas-rashid1/agent-tape|2026-12-24T12:10:53Z|github-repository-search|0aac7de24873551e94f2deed6143947276b332a3|2026-12-25
+1594|rust-agent-harness-jagadeesh|Rust Agent Harness (Jagadeesh)|https://github.com/jagadeesh1991/rust-agent-harness|2026-12-25T03:13:20Z|github-repository-search|4be8c1dba6d66bd4526bedeb1535cd85db77da3b|2026-12-25
