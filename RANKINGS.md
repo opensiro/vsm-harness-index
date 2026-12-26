@@ -724,6 +724,7 @@ Harness names link to canonical Index assessments; **source** links open the ups
 | 5 | <a id="camel-workforce"></a>[CAMEL Workforce](assessments/ca/camel-workforce.md) ([source](https://github.com/camel-ai/camel)) | 2023-Q1 | 2/6 | 1/5 | 1 | 0 | 0 | `A C A — — —` |
 | 5 | <a id="go-micro"></a>[Go Micro](assessments/go/go-micro.md) ([source](https://github.com/micro/go-micro)) | 2015-Q1 | 2/6 | 1/5 | 1 | 1 | 0 | `A — — C A(P) —` |
 | 6 | <a id="underkill"></a>[Underkill](assessments/un/underkill.md) ([source](https://github.com/lanesket/underkill-agent)) | 2026-Q4 | 1/6 | 0/5 | 0 | 0 | 0 | `A — — — — —` |
+| 6 | <a id="agent-harness-yv"></a>[Agent Harness (yv)](assessments/ag/agent-harness-yv.md) ([source](https://github.com/yv/agent_harness)) | 2026-Q4 | 1/6 | 0/5 | 0 | 1 | 0 | `A — P — — —` |
 | 6 | <a id="rust-agent-harness-jagadeesh"></a>[Rust Agent Harness (Jagadeesh)](assessments/ru/rust-agent-harness-jagadeesh.md) ([source](https://github.com/jagadeesh1991/rust-agent-harness)) | 2026-Q4 | 1/6 | 0/5 | 0 | 0 | 0 | `A — — — — —` |
 | 6 | <a id="nano-harness-willyii"></a>[nano-harness (willyii)](assessments/na/nano-harness-willyii.md) ([source](https://github.com/willyii/nano-harness)) | 2026-Q4 | 1/6 | 0/5 | 0 | 0 | 0 | `A — — — — —` |
 | 6 | <a id="agentic-rag-harness-dline666"></a>[Agentic RAG Harness (Dline666)](assessments/ag/agentic-rag-harness-dline666.md) ([source](https://github.com/Dline666/agentic-rag-harness)) | 2026-Q4 | 1/6 | 0/5 | 0 | 0 | 0 | `A — — — — —` |
