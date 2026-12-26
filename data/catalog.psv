@@ -1595,3 +1595,4 @@ catalog_position|harness_id|project_name|repository|repository_created_at|source
 1594|rust-agent-harness-jagadeesh|Rust Agent Harness (Jagadeesh)|https://github.com/jagadeesh1991/rust-agent-harness|2026-12-25T03:13:20Z|github-repository-search|4be8c1dba6d66bd4526bedeb1535cd85db77da3b|2026-12-25
 1595|agent-memory-harness|Agent Memory Harness|https://github.com/Amitkumar4920/Agent-memory-harness|2026-12-24T19:08:29Z|github-repository-search|1dc6ead4af4c122505b992d5b3a7dc58999373d4e5585506093f7349fc83ece0|2026-12-25
 1596|agent-orchestration-lab|Agent Orchestration Lab|https://github.com/Starksm/agent-orchestration|2026-12-24T10:49:34Z|github-repository-search|1bcf328babd02f593d2e66ee8b056bd62f122395|2026-12-25
+1597|underkill|Underkill|https://github.com/lanesket/underkill-agent|2026-12-26T08:27:05Z|github-repository-search|a85cdd8fe2c27997965604c28a58907115ced0bd|2026-12-26
