@@ -1496,3 +1496,4 @@ catalog_position|harness_id|signature
 1595|agent-memory-harness|A Q&A loop and thresholded memory summarizer populate later context; a fresh judge evaluates captured tool outcomes, while an operator can roll back and explicitly adopt revised prompt and retrieval releases despite candidate-gate identity limitations.
 1596|agent-orchestration-lab|Selectable calculator-building experiments combine stub-separated engine and UI lanes via a model integrator, or independently inspect produced code and return verifier findings to fixers; the hidden benchmark remains post-delivery measurement.
 1597|underkill|A single terminal model selects Bash actions and checkpoints its own task history, with optional per-command operator consent and a separate post-run benchmark.
+1598|nano-harness-willyii|A Go Gemini tool loop persists raw SQLite turns and separate compaction checkpoints, using in-loop pruning and model summaries while JSONL events preserve the execution history.
