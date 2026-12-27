@@ -1603,3 +1603,4 @@ catalog_position|harness_id|project_name|repository|repository_created_at|source
 1602|agent-harness-visshal|Agent Harness (visshal)|https://github.com/visshal/agent-harness|2026-12-26T22:24:19Z|github-repository-search|6eb90e5cc9f82b3725d855d05473ff532a0d69e2|2026-12-27
 1603|titan-coding-agent|TITAN Coding Agent|https://github.com/shaurya-afk/TITAN-Coding-Agent-Harness|2026-12-25T16:10:05Z|github-repository-search|f1c042df3e5d1e45d41096a600f0b53beba1ee78|2026-12-27
 1604|mini-agent-thecnfor|mini-agent (Thecnfor)|https://github.com/Thecnfor/mini-agent|2026-12-25T15:04:12Z|github-repository-search|6c8f9938e2d79170e1870dc11ed23e92bf072385|2026-12-27
+1605|cairn-harness|Cairn Harness|https://github.com/olegmarchan/cairn-harness|2026-12-26T16:02:08Z|github-repository-search|da1359626d966c97167570815cbadda4c37015a9|2026-12-27
