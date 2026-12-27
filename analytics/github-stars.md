@@ -7,36 +7,36 @@ rating, VSM ownership measurement, or admission criterion. GitHub stars change,
 and GitHub popularity is neither an assessment criterion nor evidence of S1–S5.
 
 - Included-cohort boundary: `data/catalog.psv` joined to `data/signatures.psv`
-  at commit `a7c59ff1e31797fecb7230dc6eb2292f5df1029d`. Proposed and excluded rows are not counted.
-- GitHub observation window (UTC): 2026-10-11T18:13:11Z to 2026-10-11T18:15:03Z.
-- Included: **453**; observed: **452**;
-  unavailable: **1** (shown as missing, *not* zero).
-- Median: **281.0** stars; mean: **13 414** stars.
-- Under 10: **125** (27.7%);
-  under 100: **181** (40.0%);
-  at least 10,000: **98** (21.7%).
-- Unavailable repository: [korus](https://github.com/surefire-ai/korus).
+  at commit `79a1a89ed25aeb41eb28011e69612af9d93dd9bb`. Proposed and excluded rows are not counted.
+- GitHub observation window (UTC): 2026-12-27T13:33:00Z to 2026-12-27T13:36:29Z.
+- Included: **1 487**; observed: **1 453**;
+  unavailable: **34** (shown as missing, *not* zero).
+- Median: **29** stars; mean: **5 235** stars.
+- Under 10: **547** (37.6%);
+  under 100: **887** (61.0%);
+  at least 10,000: **120** (8.3%).
+- Unavailable repository: [proliferate](https://github.com/proliferate-ai/proliferate), [veritas](https://github.com/matiasrodlo/veritas), [korus](https://github.com/surefire-ai/korus), [surogates](https://github.com/invergent-ai/surogates), [polyphemus](https://github.com/polyphemus-ai/release-rehearsal), [agent-runtime-mattbusel](https://github.com/Mattbusel/agent-runtime), [codehamr](https://github.com/plaxtoris/codehamr), [few](https://github.com/moloo4ni/few), [visvoai](https://github.com/VisvoAI/visvoai), [shelracode](https://github.com/Shelra/ShelraCode), [qcode](https://github.com/fwtllh-png/QCode), [herd](https://github.com/NickGuAI/Herd), [gopi](https://github.com/cgund98/gopi), [ada](https://github.com/black141312/ada), [dtadpole-heddle](https://github.com/dtadpole/heddle), [setup-ai-core](https://github.com/kartalbas/setup-ai-core), [coding-orchestrator](https://github.com/davesheffer/coding-orchestrator), [agentworks](https://github.com/manishiitg/agentworks), [agent-harness-cmabery](https://github.com/CMABERY/agent-harness), [gifford](https://github.com/smellak/gifford), [nipus-harness](https://github.com/cUDGk/nipus-harness), [rubin-johnson-maestro](https://github.com/rubin-johnson/maestro), [agentwork](https://github.com/Sinkear/agentwork), [quickcode](https://github.com/devincii-io/QuickCode), [axi](https://github.com/devsohm/axi), [cuijiejie-open-agent-harness](https://github.com/cuijiejie/open-agent-harness), [piglet](https://github.com/mcpcpc/piglet), [beastron](https://github.com/baokhang83/beastron), [forge-debarshi29](https://github.com/debarshi29/forge), [dcode](https://github.com/dikaofcx/dcode), [hrn-lunateque](https://github.com/lunateque/hrn), [overseer](https://github.com/Ephasme/overseer), [wombat-go](https://github.com/hoobean1996/wombat-go), [jani](https://github.com/ifinsta/jani).
 
 ## Histogram
 
 | GitHub stars (bin) | Harnesses | Share of observed |
 | --- | ---: | ---: |
-| 0 | 38 | 8.4% |
-| 1–4 | 56 | 12.4% |
-| 5–9 | 31 | 6.9% |
-| 10–24 | 22 | 4.9% |
-| 25–49 | 13 | 2.9% |
-| 50–99 | 21 | 4.6% |
-| 100–249 | 37 | 8.2% |
-| 250–499 | 26 | 5.8% |
-| 500–999 | 33 | 7.3% |
-| 1k–2.5k | 41 | 9.1% |
-| 2.5k–5k | 12 | 2.7% |
-| 5k–10k | 24 | 5.3% |
-| 10k–25k | 34 | 7.5% |
-| 25k–50k | 32 | 7.1% |
-| 50k–100k | 16 | 3.5% |
-| 100k+ | 16 | 3.5% |
+| 0 | 197 | 13.6% |
+| 1–4 | 226 | 15.6% |
+| 5–9 | 124 | 8.5% |
+| 10–24 | 151 | 10.4% |
+| 25–49 | 93 | 6.4% |
+| 50–99 | 96 | 6.6% |
+| 100–249 | 127 | 8.7% |
+| 250–499 | 82 | 5.6% |
+| 500–999 | 82 | 5.6% |
+| 1k–2.5k | 79 | 5.4% |
+| 2.5k–5k | 32 | 2.2% |
+| 5k–10k | 44 | 3.0% |
+| 10k–25k | 48 | 3.3% |
+| 25k–50k | 35 | 2.4% |
+| 50k–100k | 19 | 1.3% |
+| 100k+ | 18 | 1.2% |
 
 Bins are **unequal-width categories**; bars show the number of projects in
 each category, not a density and not a continuous linear-scale histogram.
