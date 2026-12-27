@@ -164,6 +164,7 @@ Harness names link to canonical Index assessments; **source** links open the ups
 | 3 | <a id="openags"></a>[OpenAGS](assessments/op/openags.md) ([source](https://github.com/openags/auto-researcher)) | 2024-Q2 | 4/6 | 3/5 | 0 | 0 | 0 | `A — A A A —` |
 | 3 | <a id="konductor"></a>[Konductor](assessments/ko/konductor.md) ([source](https://github.com/aws-solutions/konductor)) | 2023-Q1 | 4/6 | 3/5 | 0 | 0 | 1 | `A A A A ? —` |
 | 3 | <a id="opencursor"></a>[OpenCursor](assessments/op/opencursor.md) ([source](https://github.com/PawanOsman/OpenCursor)) | 2022-Q4 | 4/6 | 3/5 | 0 | 0 | 0 | `A A A A — —` |
+| 4 | <a id="cairn-harness"></a>[Cairn Harness](assessments/ca/cairn-harness.md) ([source](https://github.com/olegmarchan/cairn-harness)) | 2026-Q4 | 3/6 | 2/5 | 0 | 1 | 0 | `A A A(P) — — —` |
 | 4 | <a id="agentic-harness-ibadmh"></a>[Agentic Harness (ibadmh)](assessments/ag/agentic-harness-ibadmh.md) ([source](https://github.com/ibadmh/Agentic-Harness)) | 2026-Q4 | 3/6 | 2/5 | 0 | 1 | 0 | `A A P A — —` |
 | 4 | <a id="agent-orchestration-lab"></a>[Agent Orchestration Lab](assessments/ag/agent-orchestration-lab.md) ([source](https://github.com/Starksm/agent-orchestration)) | 2026-Q4 | 3/6 | 2/5 | 0 | 0 | 0 | `A A — A — —` |
 | 4 | <a id="nived-factory"></a>[Nived Factory](assessments/ni/nived-factory.md) ([source](https://github.com/shashanihumanth/nived-factory)) | 2026-Q4 | 3/6 | 2/5 | 0 | 0 | 1 | `A A A — ? —` |
@@ -723,7 +724,10 @@ Harness names link to canonical Index assessments; **source** links open the ups
 | 5 | <a id="swarms"></a>[Swarms](assessments/sw/swarms.md) ([source](https://github.com/kyegomez/swarms)) | 2023-Q2 | 2/6 | 1/5 | 1 | 0 | 3 | `A C A ? ? ?` |
 | 5 | <a id="camel-workforce"></a>[CAMEL Workforce](assessments/ca/camel-workforce.md) ([source](https://github.com/camel-ai/camel)) | 2023-Q1 | 2/6 | 1/5 | 1 | 0 | 0 | `A C A — — —` |
 | 5 | <a id="go-micro"></a>[Go Micro](assessments/go/go-micro.md) ([source](https://github.com/micro/go-micro)) | 2015-Q1 | 2/6 | 1/5 | 1 | 1 | 0 | `A — — C A(P) —` |
+| 6 | <a id="gaia-harness"></a>[Gaia Harness](assessments/ga/gaia-harness.md) ([source](https://github.com/renonreis/gaia-harness)) | 2026-Q4 | 1/6 | 0/5 | 0 | 1 | 0 | `A — P — — —` |
 | 6 | <a id="underkill"></a>[Underkill](assessments/un/underkill.md) ([source](https://github.com/lanesket/underkill-agent)) | 2026-Q4 | 1/6 | 0/5 | 0 | 0 | 0 | `A — — — — —` |
+| 6 | <a id="titan-coding-agent"></a>[TITAN Coding Agent](assessments/ti/titan-coding-agent.md) ([source](https://github.com/shaurya-afk/TITAN-Coding-Agent-Harness)) | 2026-Q4 | 1/6 | 0/5 | 0 | 0 | 0 | `A — — — — —` |
+| 6 | <a id="mini-agent-thecnfor"></a>[mini-agent (Thecnfor)](assessments/mi/mini-agent-thecnfor.md) ([source](https://github.com/Thecnfor/mini-agent)) | 2026-Q4 | 1/6 | 0/5 | 0 | 1 | 0 | `A — P — — —` |
 | 6 | <a id="mini-harness-isostress"></a>[mini-harness (isostress)](assessments/mi/mini-harness-isostress.md) ([source](https://github.com/isostress/mini-harness)) | 2026-Q4 | 1/6 | 0/5 | 0 | 0 | 0 | `A — — — — —` |
 | 6 | <a id="agent-harness-yv"></a>[Agent Harness (yv)](assessments/ag/agent-harness-yv.md) ([source](https://github.com/yv/agent_harness)) | 2026-Q4 | 1/6 | 0/5 | 0 | 1 | 0 | `A — P — — —` |
 | 6 | <a id="rust-agent-harness-jagadeesh"></a>[Rust Agent Harness (Jagadeesh)](assessments/ru/rust-agent-harness-jagadeesh.md) ([source](https://github.com/jagadeesh1991/rust-agent-harness)) | 2026-Q4 | 1/6 | 0/5 | 0 | 0 | 0 | `A — — — — —` |
