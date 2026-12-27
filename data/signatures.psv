@@ -1501,3 +1501,4 @@ catalog_position|harness_id|signature
 1600|agent-harness-yv|An ACP orchestrator uses typed handoffs to a separate read-only explorer and validates cited spans; operator-visible aggregate delegated usage and session profile controls govern model bindings across both roles.
 1601|mini-harness-isostress|A Rust kernel mediates provider-selected tools through JSON-RPC plugin subprocesses and preserves raw session history under summary checkpoints and exportable event logs.
 1603|titan-coding-agent|A LangGraph coding loop returns tool results and completion checks to the same model for bounded retry, with SQLite recovery and operator approval for restricted calls.
+1604|mini-agent-thecnfor|A TypeScript tool loop combines per-session locking, causal execution and durable memory with an operator view of running sessions and an application-wide model/profile switch.
