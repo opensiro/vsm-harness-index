@@ -29,7 +29,7 @@ For the sequential workflow:
 9. complete the separate canonical admission/exclusion transaction and verify the resulting `main` before advancing the row;
 10. advance the board only after the current row reaches a terminal state.
 
-If preflight reports [a separate identity review](INDEXING.md#separate-identity-review) (exit 3), retain the frozen row and its evidence. Use `--json` for the review record. Resolve the identity before creating or reusing an assessment. Other independent batches can proceed.
+If preflight reports [a separate identity review](INDEXING.md#separate-identity-review) (exit 3), retain the frozen row and its evidence. Use `--json` for the review record. Confirm the repository ID, subject and full pinned revision before creating or reusing an assessment. Other independent batches can proceed.
 
 ### PR review versus independent review and S3* audit
 

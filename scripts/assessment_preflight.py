@@ -17,7 +17,9 @@ from pathlib import Path
 from typing import Any
 
 from assessment_paths import flat_path, is_sharded, paths as assessment_paths, sharded_path
-from check_discovery_queues import GitHubAPI, GitHubAPIError, normalize_repo
+from check_discovery_queues import (
+    GitHubAPI, GitHubAPIError, candidate_details, normalize_repo, recorded_ids, source_candidate_batches,
+)
 
 DEFAULT_REPOSITORY = "opensiro/vsm-harness-index"
 ROOT = Path(__file__).resolve().parents[1]
@@ -82,6 +84,7 @@ class IdentityReview:
     related_records: list[str]
     github_repository_id: int | None
     current_repository: str | None
+    recorded_repository_ids: tuple[int, ...] = ()
     task_type: str = "identity-review"
 
 
@@ -232,8 +235,27 @@ def _live_matches(
     return live, matches
 
 
+def _check_frozen_source(api: GitHubAPI, live: Repository, records: list[Record],
+                         review_ref: str, expected_ids: tuple[int, ...]) -> None:
+    if expected_ids and expected_ids != (live.id,):
+        raise ReviewRequired("The current GitHub ID differs from the frozen intake", records, live)
+    if not re.fullmatch(r"[0-9a-f]{40}(?:[0-9a-f]{24})?", review_ref):
+        raise PreflightError("A complete frozen revision is required")
+    # Bind this read to the numeric repository. A name can be reassigned.
+    try:
+        commit = api.get(f"/repositories/{live.id}/git/commits/{review_ref}")
+    except GitHubAPIError as exc:
+        if exc.status_code in (404, 409, 410, 422, 451):
+            raise ReviewRequired(f"Frozen commit unavailable (HTTP {exc.status_code})",
+                                 records, live) from exc
+        raise PreflightError(f"GitHub commit lookup failed: {exc}") from exc
+    if not isinstance(commit, dict) or commit.get("sha") != review_ref:
+        raise ReviewRequired("GitHub did not confirm the full frozen commit", records, live)
+
+
 def resolve_assessment_path(
     root: Path, project: str, repository: str, *, api: GitHubAPI | None = None, review_ref: str = "",
+    expected_ids: tuple[int, ...] = (),
 ) -> tuple[str, str]:
     """The CLI supplies a live API. Offline callers get a local path check only."""
     directory = root / "assessments"
@@ -251,6 +273,7 @@ def resolve_assessment_path(
         else:
             live, matches = _live_matches(api, root / "data/catalog.psv", records, canonical,
                                           project, review_ref)
+            _check_frozen_source(api, live, matches, review_ref, expected_ids)
     except ValueError as exc:
         raise PreflightError(f"cannot identify assessment repository: {exc}") from exc
     if len(matches) > 1:
@@ -348,6 +371,32 @@ def extract_candidate(issue_body: str, row_number: int,
     return match.group("project").strip(), match.group("repository").strip(), frozen_ref
 
 
+def _intake_ids(api: GitHubAPI, index: str, body: str, project: str,
+                repository: str, ref: str) -> tuple[int, ...]:
+    ids = recorded_ids(body, project)
+    sources = source_candidate_batches(body)
+    if not sources:
+        return ids
+    if len(sources) > 1:
+        raise ReviewRequired("Conflicting frozen intake links " + ", ".join(f"#{n}" for n in sources), [])
+    number = sources[0]
+    try:
+        issue = api.get(f"/repos/{normalize_repo(index)}/issues/{number}")
+    except GitHubAPIError as exc:
+        if exc.status_code in (404, 410, 451):
+            raise ReviewRequired(f"Frozen intake #{number} unavailable", []) from exc
+        raise PreflightError(f"GitHub intake lookup failed: {exc}") from exc
+    if (not isinstance(issue, dict) or issue.get("number") != number or "pull_request" in issue
+            or not isinstance(issue.get("body"), str)):
+        raise ReviewRequired(f"Cannot confirm frozen intake #{number}", [])
+    original = issue["body"]
+    matches = [label for label, name, pin in candidate_details(original)
+               if name.casefold() == repository.casefold() and pin == ref]
+    if len(matches) != 1 or matches[0].casefold() != project.casefold():
+        raise ReviewRequired(f"Check project, repository and revision in frozen intake #{number}", [])
+    return tuple(sorted(set(ids).union(recorded_ids(original, project))))
+
+
 def build_envelope(
     issue_number: int,
     issue: dict[str, Any],
@@ -356,6 +405,7 @@ def build_envelope(
     contract_path: Path = ACTIVE_CONTRACT,
     *,
     api: GitHubAPI | None = None,
+    index: str = DEFAULT_REPOSITORY,
 ) -> TaskEnvelope | IdentityReview:
     title = str(issue.get("title") or "").strip()
     body = str(issue.get("body") or "")
@@ -371,9 +421,13 @@ def build_envelope(
         )
 
     profile, methodology = read_active_contract(contract_path)
+    expected_ids = ()
     try:
+        if api is not None:
+            expected_ids = _intake_ids(api, index, body, candidate_project, repository, frozen_ref)
         assessment_path, state = resolve_assessment_path(
-            root, candidate_project, repository, api=api, review_ref=frozen_ref
+            root, candidate_project, repository, api=api, review_ref=frozen_ref,
+            expected_ids=expected_ids,
         )
     except ReviewRequired as exc:
         return IdentityReview(
@@ -382,6 +436,7 @@ def build_envelope(
             related_records=exc.related,
             github_repository_id=exc.live.id if exc.live else None,
             current_repository=exc.live.name if exc.live else None,
+            recorded_repository_ids=expected_ids,
         )
 
     return TaskEnvelope(
@@ -405,6 +460,7 @@ def render_text(task: TaskEnvelope | IdentityReview) -> str:
             f"Separate identity review for #{task.issue_number} row {task.row} — {task.project}",
             f"Frozen source: {task.repository} @ {task.review_ref}",
             f"Reason: {task.reason}",
+            f"Recorded repository IDs: {', '.join(map(str, task.recorded_repository_ids)) or 'unconfirmed'}",
             f"Current repository: {task.current_repository or 'unconfirmed'} "
             f"(ID {task.github_repository_id or 'unconfirmed'})",
             f"Related records: {', '.join(task.related_records) or 'none identified'}",
@@ -455,7 +511,7 @@ def main(argv: list[str] | None = None) -> int:
     try:
         issue, comments = fetch_issue(args.repository, args.issue_number)
         task = build_envelope(args.issue_number, issue, comments,
-                              api=GitHubAPI(os.environ.get("GITHUB_TOKEN")))
+                              api=GitHubAPI(os.environ.get("GITHUB_TOKEN")), index=args.repository)
     except (PreflightError, OSError, csv.Error, ValueError) as exc:
         print(f"assessment preflight failed: {exc}", file=sys.stderr)
         return 2

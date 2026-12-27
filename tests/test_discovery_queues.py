@@ -10,6 +10,7 @@ from unittest import mock
 
 
 MODULE_PATH = Path(__file__).resolve().parents[1] / "scripts" / "check_discovery_queues.py"
+sys.path.insert(0, str(MODULE_PATH.parent))
 SPEC = importlib.util.spec_from_file_location("check_discovery_queues", MODULE_PATH)
 assert SPEC is not None and SPEC.loader is not None
 module = importlib.util.module_from_spec(SPEC)
@@ -18,6 +19,13 @@ SPEC.loader.exec_module(module)
 
 
 class DiscoveryQueueParsingTests(unittest.TestCase):
+    def test_partial_identity_list_matches_only_explicit_labels(self):
+        body = "Stable GitHub repository IDs: Second `8`; Third `9`; Second `10`."
+        self.assertEqual(module.recorded_ids(body, "First"), ())
+        self.assertEqual(module.recorded_ids(body, "second"), (8, 10))
+        self.assertEqual(module.recorded_ids(body, "Third"), (9,))
+        self.assertEqual(module.recorded_ids(body, "Third project"), ())
+
     def test_normalize_repository_url(self) -> None:
         self.assertEqual(
             module.normalize_repo("https://github.com/openai/openai-agents-js.git/"),
@@ -134,6 +142,14 @@ class DiscoveryQueueParsingTests(unittest.TestCase):
                 self.assertTrue(module.is_frozen_control_queue(body))
         self.assertFalse(module.is_frozen_control_queue("Review ref frozen at HEAD."))
         self.assertFalse(module.is_frozen_control_queue("Candidate batch occupancy 3/10."))
+
+    def test_conflicting_links_keep_the_snapshot_frozen_without_picking_a_queue(self):
+        body = "Source candidate batch: #12\nImmutable candidate intake: #12"
+        self.assertEqual(module.source_candidate_batch(body), 12)
+        body += "\nSource candidate intake: #13"
+        self.assertEqual(module.source_candidate_batches(body), (12, 13))
+        self.assertIsNone(module.source_candidate_batch(body))
+        self.assertTrue(module.is_frozen_control_queue(body))
 
     def test_current_serial_controller_owner_link_forms(self) -> None:
         for body, owner in (
@@ -447,6 +463,53 @@ class DiscoveryQueueParsingTests(unittest.TestCase):
 
 
 class DiscoveryQueueGitHubAPITests(unittest.TestCase):
+    def test_missing_and_reassigned_sources_have_a_separate_review_section(self):
+        ref = "a" * 40
+        issue = {
+            "number": 20,
+            "title": "[Candidate batch] Frozen projects",
+            "body": (
+                "| # | Project | Repository | Review ref |\n"
+                "| ---: | --- | --- | --- |\n"
+                f"| 1 | Original | `owner/original` | `{ref}` |\n"
+                f"| 2 | Lost | `owner/lost` | `{ref}` |\n"
+                f"| 3 | Renamed | `owner/before` | `{ref}` |\n"
+                "Stable GitHub repository IDs: Original `5`; Lost `6`; Renamed `7`."
+            ),
+        }
+        out = StringIO()
+        with (
+            mock.patch.object(sys, "argv", ["check_discovery_queues.py"]),
+            mock.patch.object(module, "load_assessments", return_value={"included": [], "proposed": []}),
+            mock.patch.object(module, "load_catalog", return_value=[]),
+            mock.patch.object(module.GitHubAPI, "open_issues", return_value=[issue]),
+            mock.patch.object(module.GitHubAPI, "repository_identities", return_value=[
+                (15, "owner/original"), None, (7, "owner/after")]),
+            redirect_stdout(out),
+        ):
+            self.assertEqual(module.main(), 0)
+        report = out.getvalue()
+        self.assertIn("Separate identity review", report)
+        self.assertIn(f"#20: owner/lost @ {ref}: HTTP 404", report)
+        self.assertIn("recorded IDs [5], current ID 15", report)
+        self.assertNotIn("owner/before", report)
+        self.assertEqual(report.count("REVIEW:"), 2)
+        self.assertIn("2 requiring separate review", report)
+
+    def test_address_only_run_does_not_claim_to_have_checked_ids(self):
+        out = StringIO()
+        with (
+            mock.patch.object(sys, "argv", ["check_discovery_queues.py", "--no-github-id-resolution"]),
+            mock.patch.object(module, "load_assessments", return_value={"included": [], "proposed": []}),
+            mock.patch.object(module, "load_catalog", return_value=[]),
+            mock.patch.object(module.GitHubAPI, "open_issues", return_value=[]),
+            mock.patch.object(module.GitHubAPI, "repository_identities") as lookup,
+            redirect_stdout(out),
+        ):
+            self.assertEqual(module.main(), 0)
+        lookup.assert_not_called()
+        self.assertIn("addresses only, GitHub ID checks disabled", out.getvalue())
+
     def test_genuine_duplicate_frozen_repo_id_fails_closed(self) -> None:
         # #2730: two distinct immutable intakes may freeze the same stable repo
         # ID/SHA. Neither is a controller of the other, so this must fail.

@@ -288,12 +288,16 @@ Before deriving a path from a project label, `scripts/assessment_preflight.py` c
 
 ### Separate identity review
 
+Preflight checks the project, repository and frozen revision against the explicitly linked intake when present. It reads stable IDs by exact project label (ignoring case). Some intakes record only part of the batch, so row position cannot identify a repository. If a recorded ID conflicts with the public repository, stop for review. Even when no ID was recorded, preflight must confirm the complete pinned commit through the current numeric repository ID. It never substitutes the latest revision.
+
 The command reads the public GitHub repository for the frozen row. A redirect, a matching creation time in the catalog or a matching title or revision for an uncataloged proposal can identify an earlier address to check. Only matching GitHub repository IDs can link different addresses. A change of subject still requires review. The date, label and commit alone never establish identity.
 
-The command returns `identity-review` (exit 3) when the public source is unavailable, an old address appears to have changed hands, multiple assessments match, the project label differs or no safe filename is available. The report keeps the batch, row, repository and frozen revision. It lists relevant record IDs and the current GitHub identity when known. It supplies no assessment path.
+The command returns `identity-review` (exit 3) when the source, linked intake or pinned revision cannot be confirmed, an address appears to have changed hands, multiple assessments match, the project label differs or no safe filename is available. The report keeps the batch, row, repository and frozen revision. It lists relevant assessment IDs and the recorded and current GitHub identities when known. It supplies no assessment path.
 
 1. Keep this row under separate consideration. Verify the source, GitHub ID and scope against the frozen evidence. A 404 alone establishes neither deletion nor a new project.
 2. Resolve the specific discrepancy through the owning Index process, then run preflight again. Preserve the existing assessment and its history in the meantime.
 3. Independent work can continue. Within a sequential board, keep the same `NEXT` row until the existing workflow allows advancement. The report never edits the board, changes a grade, creates an issue or requests an audit.
 
 Ordinary tasks return exit 0. Malformed boards, invalid contracts and transient API failures return exit 2. Local path checks without a GitHub client cannot verify transfers or source availability.
+
+The queue check (`scripts/check_discovery_queues.py`) lists HTTP 404 responses and conflicts with IDs recorded directly in an active issue under `REVIEW`. The rows still count toward queue occupancy and duplicate checks. Duplicate identities across independent queues still fail validation. A successful queue check leaves linked intake and commit verification to preflight for the selected row.
