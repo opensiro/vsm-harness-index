@@ -53,6 +53,9 @@ FROZEN_QUEUE_RE = re.compile(
     re.IGNORECASE,
 )
 SOURCE_CANDIDATE_RE = re.compile(r"Source candidate batch:\s*#(\d+)", re.IGNORECASE)
+SOURCE_INTAKE_RE = re.compile(
+    r"^Source candidate intake:[ \t]*#([1-9]\d*)\b", re.IGNORECASE | re.MULTILINE
+)
 IMMUTABLE_DISCOVERY_OWNER_RE = re.compile(
     # The source intake may be named with Markdown bold punctuation.
     r"\bImmutable\s+(?:discovery owner|source-discovery owner|candidate intake)"
@@ -119,7 +122,11 @@ def source_candidate_batch(body: str) -> int | None:
     # Recent serial controllers link their immutable intake under this explicit
     # heading instead of the older "Source candidate batch" marker.  Do not
     # infer an owner from arbitrary links to other batches in the issue body.
-    match = SOURCE_CANDIDATE_RE.search(body) or IMMUTABLE_DISCOVERY_OWNER_RE.search(body)
+    match = (
+        SOURCE_CANDIDATE_RE.search(body)
+        or IMMUTABLE_DISCOVERY_OWNER_RE.search(body)
+        or SOURCE_INTAKE_RE.search(body)
+    )
     return int(match.group(1)) if match else None
 
 
