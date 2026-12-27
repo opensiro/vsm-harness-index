@@ -21,6 +21,7 @@ import time
 import urllib.error
 import urllib.request
 from datetime import datetime, timezone
+from http.client import IncompleteRead, RemoteDisconnected
 from pathlib import Path
 
 BINS = [
@@ -80,7 +81,7 @@ def request_stars(repo: str, token: str | None) -> tuple[int | None, str]:
                 raise RuntimeError(f"GitHub HTTP {exc.code} for {repo}") from exc
             if attempt == 3:
                 raise RuntimeError(f"GitHub HTTP {exc.code} after retries for {repo}") from exc
-        except (urllib.error.URLError, TimeoutError) as exc:
+        except (urllib.error.URLError, TimeoutError, RemoteDisconnected, IncompleteRead) as exc:
             if attempt == 3:
                 raise RuntimeError(f"GitHub fetch failed after retries for {repo}") from exc
         if attempt != 3:
