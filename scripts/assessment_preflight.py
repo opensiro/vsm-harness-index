@@ -17,9 +17,10 @@ import urllib.error
 import urllib.request
 from dataclasses import asdict, dataclass
 from pathlib import Path
-
-from assessment_paths import flat_path, sharded_path, is_sharded
 from typing import Any
+
+from assessment_paths import flat_path, is_sharded, paths as assessment_paths, sharded_path
+from check_discovery_queues import normalize_repo
 
 DEFAULT_REPOSITORY = "opensiro/vsm-harness-index"
 ROOT = Path(__file__).resolve().parents[1]
@@ -83,28 +84,53 @@ def slugify_project(project: str) -> str:
     return slug
 
 
-def resolve_assessment_path(root: Path, project: str, repository: str) -> tuple[str, str]:
-    """Disambiguate same-label repositories without changing frozen source identity.
+def _record_repository(path: Path) -> str:
+    """Read only the repository declaration, never examples in the assessment body."""
+    with path.open(encoding="utf-8") as handle:
+        first = handle.readline()
+        if first.strip() == "---":
+            fields = []
+            for line in handle:
+                if line.strip() == "---":
+                    break
+                if line.startswith("repository:"):
+                    fields.append(line)
+            else:
+                raise PreflightError(f"{path}: unterminated assessment header")
+        else:
+            # Retain the preflight reader's leading repository declaration form.
+            fields = [first] if first.startswith("repository:") else []
+    if len(fields) != 1:
+        raise PreflightError(f"{path}: missing or duplicate repository declaration")
+    value = fields[0].split(":", 1)[1].strip().strip('"').strip("'").casefold()
+    return normalize_repo(value.removeprefix("http://github.com/"))
 
-    The owner-prefixed fallback is used only when an existing slug names a
-    *different* upstream. A second collision must fail closed, not overwrite.
-    """
-    canonical = repository.casefold().strip("/")
-    slug = slugify_project(project)
+
+def resolve_assessment_path(root: Path, project: str, repository: str) -> tuple[str, str]:
+    """Reuse an existing upstream identity before deriving a name for new work."""
     directory = root / "assessments"
+    try:
+        canonical = normalize_repo(repository.casefold())
+        matches = []
+        occupied = set()
+        for path in assessment_paths(directory):
+            if path.stem in occupied:
+                raise PreflightError(f"duplicate assessment across flat and shard: {path.stem}")
+            occupied.add(path.stem)
+            if _record_repository(path) == canonical:
+                matches.append(path)
+    except ValueError as exc:
+        raise PreflightError(f"cannot identify assessment repository: {exc}") from exc
+    if len(matches) > 1:
+        raise PreflightError(f"duplicate assessments for repository {repository}: {matches}")
+    if matches:
+        return matches[0].relative_to(root).as_posix(), "existing"
+
+    slug = slugify_project(project)
     for candidate in (slug, f"{slugify_project(canonical.split('/')[0])}-{slug}"):
-        locations = (flat_path(directory, candidate), sharded_path(directory, candidate))
-        existing = [path for path in locations if path.is_file()]
-        if len(existing) > 1:
-            raise PreflightError(f"duplicate assessment across flat and shard: {candidate}")
-        if not existing:
-            target = locations[1] if is_sharded(directory) else locations[0]
-            return target.relative_to(root).as_posix(), "new"
-        path = existing[0]
-        text = path.read_text(encoding="utf-8")
-        match = re.search(r"(?m)^repository:\s*https?://github\.com/([^\s#]+)", text)
-        if match and match.group(1).casefold().strip("/") == canonical:
-            return path.relative_to(root).as_posix(), "existing"
+        if candidate not in occupied:
+            build_path = sharded_path if is_sharded(directory) else flat_path
+            return build_path(directory, candidate).relative_to(root).as_posix(), "new"
     raise PreflightError(
         f"assessment slug collision for {project!r} ({repository}); "
         f"both base and owner-qualified paths are already occupied"

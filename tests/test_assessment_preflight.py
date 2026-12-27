@@ -6,6 +6,7 @@ from pathlib import Path
 
 
 ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / "scripts"))
 SPEC = importlib.util.spec_from_file_location(
     "assessment_preflight", ROOT / "scripts" / "assessment_preflight.py"
 )
@@ -59,6 +60,43 @@ class AssessmentPreflightTests(unittest.TestCase):
         self.assertEqual(task.assessment_path_state, "new")
         self.assertEqual(task.profile_version, "0.2.3")
         self.assertEqual(task.methodology_version, "0.3.5")
+
+    def test_existing_repository_keeps_frozen_batch_identity_and_ref(self):
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            contract = root / "active-contract.psv"
+            contract.write_text(
+                "profile_version|methodology_version\n0.2.4|0.3.10\n", encoding="utf-8"
+            )
+            previous = root / "assessments" / "ir" / "iron-claw-nearai.md"
+            previous.parent.mkdir(parents=True)
+            previous.write_text(
+                "---\nharness_id: iron-claw-nearai\nrepository: https://github.com/NearAI/IronClaw\n"
+                "status: proposed\nreview_ref: " + "9" * 40 + "\n---\n",
+                encoding="utf-8",
+            )
+            task = preflight.build_envelope(
+                159, ISSUE, COMMENTS, root=root, contract_path=contract
+            )
+            self.assertEqual(task.assessment_path, "assessments/ir/iron-claw-nearai.md")
+            self.assertEqual(task.assessment_path_state, "existing")
+            self.assertEqual(task.repository, "nearai/ironclaw")
+            self.assertEqual(task.review_ref, "b0b999d96781516ee05e6ba961d6f3ead900da96")
+
+    def test_incomplete_or_ambiguous_headers_cannot_allocate_another_record(self):
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            path = root / "assessments" / "historic.md"
+            path.parent.mkdir()
+            for header in (
+                "---\nrepository: https://github.com/example/a\n",
+                "---\nharness_id: historic\n---\n",
+                "---\nrepository: example/a\nrepository: example/b\n---\n",
+            ):
+                with self.subTest(header=header):
+                    path.write_text(header, encoding="utf-8")
+                    with self.assertRaises(preflight.PreflightError):
+                        preflight.resolve_assessment_path(root, "Fresh name", "example/a")
 
     def test_sha256_frozen_ref_and_board(self):
         old = "b0b999d96781516ee05e6ba961d6f3ead900da96"
