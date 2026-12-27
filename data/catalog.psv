@@ -1600,3 +1600,4 @@ catalog_position|harness_id|project_name|repository|repository_created_at|source
 1599|agentic-rag-harness-dline666|Agentic RAG Harness (Dline666)|https://github.com/Dline666/agentic-rag-harness|2026-12-24T05:14:41Z|github-repository-search|f28a6de9c9f92dd68b2081ff8579fb8ccbb4102e|2026-12-26
 1600|agent-harness-yv|Agent Harness (yv)|https://github.com/yv/agent_harness|2026-12-25T12:02:02Z|github-repository-search|20c4a2750ef09e1da1d7606646fe5a5ab95a352e|2026-12-26
 1601|mini-harness-isostress|mini-harness (isostress)|https://github.com/isostress/mini-harness|2026-12-25T12:53:41Z|github-repository-search|1f8265afe4a8f97fe237f240a63e3040f41fdd87|2026-12-26
+1602|agent-harness-visshal|Agent Harness (visshal)|https://github.com/visshal/agent-harness|2026-12-26T22:24:19Z|github-repository-search|6eb90e5cc9f82b3725d855d05473ff532a0d69e2|2026-12-27
