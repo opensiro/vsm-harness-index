@@ -1,8 +1,13 @@
 import importlib.util
+import io
+import json
 import sys
 import tempfile
 import unittest
+from contextlib import redirect_stdout
+from functools import partial
 from pathlib import Path
+from unittest import mock
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -223,6 +228,208 @@ Impulse row 1 NEXT; all remaining rows WAITING. This is not a new snapshot.
             "latest Manual assessment board has no row marked NEXT",
         ):
             preflight.extract_next_row([COMMENTS[0]["body"], terminal])
+
+
+class RepositoryReviewTests(unittest.TestCase):
+    repository = "nearai/ironclaw"
+    revision = "b0b999d96781516ee05e6ba961d6f3ead900da96"
+    created = "2026-03-10T01:02:03Z"
+
+    def setUp(self):
+        temp = tempfile.TemporaryDirectory()
+        self.addCleanup(temp.cleanup)
+        self.root = Path(temp.name)
+        (self.root / "data").mkdir()
+        self.catalog = self.root / "data/catalog.psv"
+        self.catalog.write_text("repository|repository_created_at\n", encoding="utf-8")
+        self.contract = self.root / "data/active-contract.psv"
+        self.contract.write_text("profile_version|methodology_version\n0.2.4|0.3.10\n", encoding="utf-8")
+        self.api = mock.Mock(spec=preflight.GitHubAPI)
+        self.api.get.return_value = self.metadata(self.repository)
+
+    def metadata(self, name, number=42, **changes):
+        return dict({"id": number, "full_name": name, "created_at": self.created,
+                     "private": False, "fork": False}, **changes)
+
+    def record(self, name, repository, *, project="IronClaw", catalog=True):
+        path = self.root / "assessments" / name[:2] / (name + ".md")
+        path.parent.mkdir(parents=True, exist_ok=True)
+        path.write_text(f"---\nharness_id: {name}\nproject_name: {project}\n"
+                        f"repository: https://github.com/{repository}\n"
+                        f"review_ref: {self.revision}\n---\n", encoding="utf-8")
+        if catalog:
+            with self.catalog.open("a", encoding="utf-8") as handle:
+                handle.write(f"https://github.com/{repository}|{self.created}\n")
+
+    def build(self, issue=ISSUE, comments=COMMENTS):
+        return preflight.build_envelope(159, issue, comments, root=self.root,
+                                        contract_path=self.contract, api=self.api)
+
+    def test_same_id_and_subject_after_transfer_keep_the_existing_history(self):
+        self.record("iron-claw", "former/project")
+        task = self.build()
+        self.assertEqual(task.assessment_path, "assessments/ir/iron-claw.md")
+        self.assertEqual(task.assessment_path_state, "existing")
+        self.assertEqual((task.repository, task.review_ref), (self.repository, self.revision))
+        self.assertEqual(self.api.get.call_args_list,
+                         [mock.call("/repos/nearai/ironclaw"), mock.call("/repos/former/project")])
+
+    def test_redirect_of_frozen_name_cannot_repin_the_row(self):
+        self.record("iron-claw", self.repository)
+        self.api.get.return_value = self.metadata("new-owner/new-name")
+        task = self.build()
+        self.assertEqual(task.repository, self.repository)
+        self.assertEqual(task.review_ref, self.revision)
+        self.assertEqual(task.assessment_path_state, "existing")
+
+    def test_inconsistent_redirect_keeps_the_candidate_under_review(self):
+        self.record("iron-claw", self.repository)
+        self.api.get.side_effect = [self.metadata("org/current"), self.metadata("org/current", 76)]
+        result = self.build()
+        self.assertIsInstance(result, preflight.IdentityReview)
+        self.assertEqual(result.github_repository_id, 42)
+        self.assertNotIn("assessment_path", vars(result))
+
+    def test_an_unavailable_alias_does_not_discard_the_candidate_identity(self):
+        self.record("iron-claw", "former/project")
+        self.api.get.side_effect = [self.metadata(self.repository),
+                                    preflight.GitHubAPIError("missing", status_code=404)]
+        result = self.build()
+        self.assertEqual(result.github_repository_id, 42)
+        self.assertEqual(result.current_repository, self.repository)
+        self.assertEqual(result.related_records, ["iron-claw"])
+        self.assertIn("former/project", result.reason)
+
+    def test_fork_with_same_label_pin_and_creation_time_stays_separate(self):
+        self.record("ironclaw", "upstream/ironclaw")
+        self.api.get.side_effect = [
+            self.metadata(self.repository, 43, fork=True, parent={"id": 42}),
+            self.metadata("upstream/ironclaw", 42),
+        ]
+        task = self.build()
+        self.assertEqual(task.assessment_path_state, "new")
+        self.assertEqual(task.assessment_path, "assessments/ne/nearai-ironclaw.md")
+
+    def test_proposed_record_without_catalog_date_uses_id_not_shared_commit(self):
+        self.record("old", "former/repo", catalog=False)
+        self.assertEqual(self.build().assessment_path_state, "existing")
+        self.api.get.side_effect = [self.metadata(self.repository), self.metadata("former/repo", 73)]
+        self.assertEqual(self.build().assessment_path_state, "new")
+
+    def test_sibling_forks_get_separate_paths_before_either_is_written(self):
+        self.api.get.side_effect = [
+            self.metadata("red/ironclaw", 60, fork=True, parent={"id": 42}),
+            self.metadata("blue/ironclaw", 61, fork=True, parent={"id": 42}),
+        ]
+        for owner in ("red", "blue"):
+            issue = dict(ISSUE, body=ISSUE["body"].replace(self.repository, owner + "/ironclaw"))
+            task = self.build(issue)
+            self.assertEqual(task.assessment_path, f"assessments/{owner}-ironclaw.md")
+            self.assertEqual(task.assessment_path_state, "new")
+        self.assertFalse((self.root / "assessments").exists())
+
+    def test_reused_name_requires_review(self):
+        self.record("old", self.repository)
+        self.api.get.return_value = self.metadata(self.repository, created_at="2026-12-01T01:02:03Z")
+        result = self.build()
+        self.assertIsInstance(result, preflight.IdentityReview)
+        self.assertEqual(result.related_records, ["old"])
+
+    def test_reassigned_old_address_does_not_conceal_a_transfer(self):
+        self.record("old", "former/repo")
+        self.api.get.side_effect = [self.metadata(self.repository),
+                                    self.metadata("former/repo", 76, created_at="2026-11-02T03:04:05Z")]
+        self.assertIsInstance(self.build(), preflight.IdentityReview)
+
+    def test_changed_subject_at_same_address_is_not_an_automatic_match(self):
+        self.record("another", self.repository, project="Second harness")
+        result = self.build()
+        self.assertIsInstance(result, preflight.IdentityReview)
+        self.assertEqual(result.github_repository_id, 42)
+        self.assertEqual(result.related_records, ["another"])
+        self.assertNotIn("assessment_path", vars(result))
+
+    def test_multiple_records_for_one_id_produce_only_a_review(self):
+        self.record("first", "former/repo")
+        self.record("second", self.repository)
+        result = self.build()
+        self.assertEqual(result.task_type, "identity-review")
+        self.assertEqual(result.related_records, ["first", "second"])
+        self.assertEqual(result.current_repository, self.repository)
+        self.assertNotIn("assessment_path", vars(result))
+        self.assertNotIn("Final gates", preflight.render_text(result))
+
+    def test_ambiguous_catalog_address_is_scoped_to_its_subject(self):
+        self.record("one", self.repository)
+        self.record("two", self.repository)
+        result = self.build()
+        self.assertIsInstance(result, preflight.IdentityReview)
+        self.assertEqual(result.related_records, ["one", "two"])
+        self.api.get.return_value = self.metadata("unrelated/ironclaw", 71,
+                                                  created_at="2026-04-04T00:00:00Z")
+        other = dict(ISSUE, body=ISSUE["body"].replace(self.repository, "unrelated/ironclaw"))
+        self.assertEqual(self.build(other).assessment_path_state, "new")
+
+    def test_occupied_fork_path_never_falls_back_to_parent_or_overwrite(self):
+        self.record("nearai-ironclaw", "another/ironclaw")
+        self.api.get.side_effect = [
+            self.metadata(self.repository, 43, fork=True),
+            self.metadata("another/ironclaw", 42),
+        ]
+        result = self.build()
+        self.assertEqual(result.task_type, "identity-review")
+        self.assertEqual(result.related_records, ["nearai-ironclaw"])
+        self.assertNotIn("assessment_path", vars(result))
+
+    def test_unavailable_source_cannot_create_or_replace_an_assessment(self):
+        self.record("existing", self.repository)
+        self.api.get.side_effect = preflight.GitHubAPIError("missing", status_code=404)
+        result = self.build()
+        self.assertIsInstance(result, preflight.IdentityReview)
+        self.assertEqual((result.row, result.repository, result.review_ref),
+                         (1, self.repository, self.revision))
+        self.assertIn("404", result.reason)
+        self.assertEqual(result.related_records, ["existing"])
+        self.assertNotIn("assessment_path", vars(result))
+        self.api.get.side_effect = None
+        self.assertEqual(self.build().assessment_path_state, "existing")
+
+    def test_invalid_identity_does_not_offer_a_path(self):
+        for data in (None, {}, self.metadata(self.repository, True),
+                     self.metadata(self.repository, private=True),
+                     self.metadata(self.repository, created_at="unknown"),
+                     self.metadata(self.repository, fork="false")):
+            with self.subTest(data=data):
+                self.api.get.return_value = data
+                self.assertIsInstance(self.build(), preflight.IdentityReview)
+
+    def test_transient_api_failure_is_a_retry_not_a_review_or_assignment(self):
+        self.api.get.side_effect = preflight.GitHubAPIError("rate limited", status_code=429)
+        with self.assertRaisesRegex(preflight.PreflightError, "lookup failed"):
+            self.build()
+
+    def test_invalid_board_never_triggers_identity_lookup(self):
+        with self.assertRaisesRegex(preflight.PreflightError, "no row marked NEXT"):
+            self.build(comments=[{"body": "## Manual assessment board\nFinished."}])
+        self.api.get.assert_not_called()
+
+    def test_cli_review_is_distinct_from_a_task_and_does_not_advance_the_board(self):
+        before = json.dumps([ISSUE, COMMENTS])
+        output = io.StringIO()
+        failure = preflight.GitHubAPIError("unavailable", status_code=404)
+        local = partial(preflight.build_envelope, root=self.root, contract_path=self.contract)
+        with mock.patch.object(preflight, "build_envelope", local), \
+                mock.patch.object(preflight, "fetch_issue", return_value=(ISSUE, COMMENTS)), \
+                mock.patch.object(preflight.GitHubAPI, "get", side_effect=failure), \
+                redirect_stdout(output):
+            self.assertEqual(preflight.main(["159", "--json"]), 3)
+        report = json.loads(output.getvalue())
+        self.assertEqual(report["task_type"], "identity-review")
+        self.assertEqual((report["issue_number"], report["row"]), (159, 1))
+        self.assertEqual(report["review_ref"], self.revision)
+        self.assertNotIn("assessment_path", report)
+        self.assertEqual(json.dumps([ISSUE, COMMENTS]), before)
+        self.assertFalse((self.root / "assessments").exists())
 
 
 if __name__ == "__main__":
