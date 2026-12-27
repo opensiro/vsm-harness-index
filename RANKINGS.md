@@ -724,6 +724,7 @@ Harness names link to canonical Index assessments; **source** links open the ups
 | 5 | <a id="swarms"></a>[Swarms](assessments/sw/swarms.md) ([source](https://github.com/kyegomez/swarms)) | 2023-Q2 | 2/6 | 1/5 | 1 | 0 | 3 | `A C A ? ? ?` |
 | 5 | <a id="camel-workforce"></a>[CAMEL Workforce](assessments/ca/camel-workforce.md) ([source](https://github.com/camel-ai/camel)) | 2023-Q1 | 2/6 | 1/5 | 1 | 0 | 0 | `A C A — — —` |
 | 5 | <a id="go-micro"></a>[Go Micro](assessments/go/go-micro.md) ([source](https://github.com/micro/go-micro)) | 2015-Q1 | 2/6 | 1/5 | 1 | 1 | 0 | `A — — C A(P) —` |
+| 6 | <a id="gaia-harness"></a>[Gaia Harness](assessments/ga/gaia-harness.md) ([source](https://github.com/renonreis/gaia-harness)) | 2026-Q4 | 1/6 | 0/5 | 0 | 1 | 0 | `A — P — — —` |
 | 6 | <a id="underkill"></a>[Underkill](assessments/un/underkill.md) ([source](https://github.com/lanesket/underkill-agent)) | 2026-Q4 | 1/6 | 0/5 | 0 | 0 | 0 | `A — — — — —` |
 | 6 | <a id="titan-coding-agent"></a>[TITAN Coding Agent](assessments/ti/titan-coding-agent.md) ([source](https://github.com/shaurya-afk/TITAN-Coding-Agent-Harness)) | 2026-Q4 | 1/6 | 0/5 | 0 | 0 | 0 | `A — — — — —` |
 | 6 | <a id="mini-agent-thecnfor"></a>[mini-agent (Thecnfor)](assessments/mi/mini-agent-thecnfor.md) ([source](https://github.com/Thecnfor/mini-agent)) | 2026-Q4 | 1/6 | 0/5 | 0 | 1 | 0 | `A — P — — —` |

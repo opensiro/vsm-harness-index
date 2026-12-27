@@ -1503,3 +1503,4 @@ catalog_position|harness_id|signature
 1603|titan-coding-agent|A LangGraph coding loop returns tool results and completion checks to the same model for bounded retry, with SQLite recovery and operator approval for restricted calls.
 1604|mini-agent-thecnfor|A TypeScript tool loop combines per-session locking, causal execution and durable memory with an operator view of running sessions and an application-wide model/profile switch.
 1605|cairn-harness|Graph-scoped workers hand off before context exhaustion and can create blocking subtasks; an installed planner role or operator revises the active graph while separate command checks gate local integration.
+1606|gaia-harness|A single-task Rust harness records a model-written contract and returns clean-worktree check failures to its coder, while the operator controls paused decisions, cancellation and final merge.
