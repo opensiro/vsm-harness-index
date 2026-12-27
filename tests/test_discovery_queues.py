@@ -192,6 +192,39 @@ class DiscoveryQueueParsingTests(unittest.TestCase):
         body = "Source candidate batch: #918\nFrozen refs: copied unchanged from #918"
         self.assertEqual(module.source_candidate_batch(body), 918)
 
+    def test_explicit_intake_declaration_assigns_the_controller_to_its_source(self) -> None:
+        table = (
+            "| # | Project | Canonical repository | Frozen review ref |\n"
+            "| ---: | --- | --- | --- |\n"
+            f"| 1 | Alpha | `owner/alpha` | `{'a' * 40}` |\n"
+        )
+        intake = {"number": 41, "title": "[Candidate batch] Alpha", "body": table}
+        controller = {
+            "number": 42,
+            "title": "[Assessment batch] Alpha",
+            "body": "## Index S1 admission\n\nSource candidate intake: #41. **ADMIT**\n\n" + table,
+        }
+        api = mock.Mock()
+        api.open_issues.return_value = [intake, controller, dict(intake, number=43)]
+        entries, _, errors = module.active_queue_entries(api, "owner/index")
+        self.assertEqual(errors, [])
+        self.assertEqual(len(entries), 3)
+        self.assertTrue(entries[1].frozen)
+        self.assertEqual(module.logical_queue_numbers(entries[:2]), [41])
+        self.assertFalse(module.is_exact_snapshot_duplicate(entries[:2]))
+        self.assertEqual(module.logical_queue_numbers(entries), [41, 43])
+        self.assertTrue(module.is_exact_snapshot_duplicate(entries))
+
+    def test_incidental_intake_references_do_not_assign_ownership(self) -> None:
+        for line in (
+            "See also Source candidate intake: #41.",
+            "> Source candidate intake: #41.",
+            "Source candidate intake: #41alpha",
+            "Source candidate intake:\n#41",
+        ):
+            with self.subTest(line=line):
+                self.assertIsNone(module.source_candidate_batch(line))
+
     def test_immutable_discovery_owner_links_route_serial_controllers(self) -> None:
         for owner, body in (
             (2896, "Immutable discovery owner [#2896](https://github.com/opensiro/vsm-harness-index/issues/2896)."),
