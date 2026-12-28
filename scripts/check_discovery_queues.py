@@ -74,6 +74,7 @@ class QueueEntry:
     frozen: bool = False
     source_issue_number: int | None = None
     review_ref: str | None = None
+    recorded_ids: tuple[int, ...] = ()
 
     @property
     def logical_queue_number(self) -> int:
@@ -118,20 +119,21 @@ def declared_remaining_active_occupancy(body: str) -> int | None:
     return int(match.group(1)) if match else None
 
 
-def source_candidate_batch(body: str) -> int | None:
+def source_candidate_batches(body: str) -> tuple[int, ...]:
     # Recent serial controllers link their immutable intake under this explicit
     # heading instead of the older "Source candidate batch" marker.  Do not
     # infer an owner from arbitrary links to other batches in the issue body.
-    match = (
-        SOURCE_CANDIDATE_RE.search(body)
-        or IMMUTABLE_DISCOVERY_OWNER_RE.search(body)
-        or SOURCE_INTAKE_RE.search(body)
-    )
-    return int(match.group(1)) if match else None
+    markers = (SOURCE_CANDIDATE_RE, IMMUTABLE_DISCOVERY_OWNER_RE, SOURCE_INTAKE_RE)
+    return tuple(dict.fromkeys(int(n) for marker in markers for n in marker.findall(body)))
+
+
+def source_candidate_batch(body: str) -> int | None:
+    numbers = source_candidate_batches(body)
+    return numbers[0] if len(numbers) == 1 else None
 
 
 def is_frozen_control_queue(body: str) -> bool:
-    return is_frozen_queue(body) or source_candidate_batch(body) is not None
+    return is_frozen_queue(body) or bool(source_candidate_batches(body))
 
 
 def parse_frontmatter(path: Path) -> dict[str, str]:
@@ -171,9 +173,20 @@ def table_cells(line: str) -> list[str]:
     return [cell.strip() for cell in line.strip().strip("|").split("|")]
 
 
-def parse_candidate_rows(body: str) -> list[tuple[str, str | None]]:
+def recorded_ids(body: str, project: str) -> tuple[int, ...]:
+    """Some intakes list IDs for only part of the table. Match by label, never position."""
+    numbers = set()
+    for line in re.findall(r"Stable GitHub repository IDs?:[ \t]*([^\n]+)", body, re.I):
+        for field in line.split(";"):
+            match = re.match(r"\s*(.+?)\s+`([1-9][0-9]*)`", field)
+            if match and match.group(1).casefold() == project.casefold():
+                numbers.add(int(match.group(2)))
+    return tuple(sorted(numbers))
+
+
+def candidate_details(body: str) -> list[tuple[str, str, str | None]]:
     lines = body.splitlines()
-    rows: list[tuple[str, str | None]] = []
+    rows = []
     for index, line in enumerate(lines):
         if not line.lstrip().startswith("|"):
             continue
@@ -193,6 +206,7 @@ def parse_candidate_rows(body: str) -> list[tuple[str, str | None]]:
         ref_index = next((i for i, cell in enumerate(header) if "review ref" in cell), None)
         if repo_index is None or ref_index is None:
             continue
+        project_index = next(i for i, cell in enumerate(header) if cell in {"project", "candidate"})
         row_index = index + 2  # skip markdown separator
         while row_index < len(lines) and lines[row_index].lstrip().startswith("|"):
             cells = table_cells(lines[row_index])
@@ -205,10 +219,15 @@ def parse_candidate_rows(body: str) -> list[tuple[str, str | None]]:
                         ref_match = REVIEW_REF_RE.search(cells[ref_index])
                         if ref_match:
                             review_ref = ref_match.group(0).lower()
-                    rows.append((f"{repo_match.group(1)}/{repo_match.group(2)}", review_ref))
+                    project = cells[project_index] if project_index < len(cells) else ""
+                    rows.append((project, f"{repo_match.group(1)}/{repo_match.group(2)}", review_ref))
             row_index += 1
         break
     return rows
+
+
+def parse_candidate_rows(body: str) -> list[tuple[str, str | None]]:
+    return [(repo, ref) for _, repo, ref in candidate_details(body)]
 
 
 def parse_candidate_repositories(body: str) -> list[str]:
@@ -310,7 +329,7 @@ def active_queue_entries(
             continue
         number = int(issue["number"])
         body = str(issue.get("body") or "")
-        candidate_rows = parse_candidate_rows(body)
+        candidate_rows = candidate_details(body)
         if not candidate_rows:
             errors.append(f"#{number}: tracked queue has no parseable candidate table")
             continue
@@ -325,7 +344,7 @@ def active_queue_entries(
         # Assessment controllers can declare their immutable intake in the
         # title ("... — frozen #123") without repeating that phrase in the body.
         frozen = is_frozen_control_queue(f"{title}\n{body}")
-        for repository, review_ref in candidate_rows:
+        for project, repository, review_ref in candidate_rows:
             entries.append(
                 QueueEntry(
                     number,
@@ -334,6 +353,7 @@ def active_queue_entries(
                     frozen=frozen,
                     source_issue_number=source_issue_number,
                     review_ref=review_ref,
+                    recorded_ids=recorded_ids(body, project),
                 )
             )
     return entries, remaining_occupancies, errors
@@ -438,18 +458,19 @@ def main() -> int:
             else:
                 errors.append(f"{repository}: queued in multiple active candidate batches {queue_numbers}")
 
+    reviews = []
     if not args.no_github_id_resolution:
         canonical_names = set(included) | set(catalog_names)
         queued_ids: dict[int, list[QueueEntry]] = {}
         queue_identities = api.repository_identities([entry.repository for entry in active_entries])
         for entry, identity in zip(active_entries, queue_identities, strict=True):
+            context = f"#{entry.issue_number}: {entry.repository} @ {entry.review_ref or 'unknown revision'}"
             if identity is None:
-                warnings.append(
-                    f"#{entry.issue_number}: {entry.repository} returned HTTP 404 during GitHub identity "
-                    "resolution; retaining string-based dedupe only"
-                )
+                reviews.append(f"{context}: HTTP 404, only the address could be compared")
                 continue
             repo_id, full_name = identity
+            if entry.recorded_ids and entry.recorded_ids != (repo_id,):
+                reviews.append(f"{context}: recorded IDs {list(entry.recorded_ids)}, current ID {repo_id}")
             queued_ids.setdefault(repo_id, []).append(entry)
             resolved_key = full_name.lower()
             if resolved_key in canonical_names:
@@ -474,6 +495,10 @@ def main() -> int:
                         f"GitHub repository id {repo_id} ({names}) is queued in multiple active batches {queue_numbers}"
                     )
 
+    if reviews:
+        print("Separate identity review required before assessment:")
+        for review in sorted(set(reviews)):
+            print(f"  REVIEW: {review}")
     if warnings:
         print("Discovery queue warnings:")
         for warning in sorted(set(warnings)):
@@ -485,10 +510,13 @@ def main() -> int:
             print(f"  ERROR: {error}", file=sys.stderr)
         return 1
 
+    scope = "addresses only, GitHub ID checks disabled" if args.no_github_id_resolution else (
+        f"GitHub ID checks, {len(set(reviews))} requiring separate review"
+    )
     print(
         f"Validated {len(active_entries)} active candidate queue entr{'y' if len(active_entries) == 1 else 'ies'} "
         f"({len(entries) - len(active_entries)} completed frozen rows ignored) "
-        "against catalog, assessments, cross-queue identity, and GitHub repository IDs"
+        f"against catalog, assessments and other queues ({scope})"
     )
     return 0
 

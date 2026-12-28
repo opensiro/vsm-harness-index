@@ -29,6 +29,8 @@ For the sequential workflow:
 9. complete the separate canonical admission/exclusion transaction and verify the resulting `main` before advancing the row;
 10. advance the board only after the current row reaches a terminal state.
 
+If preflight reports [a separate identity review](INDEXING.md#separate-identity-review) (exit 3), retain the frozen row and its evidence. Use `--json` for the review record. Confirm the repository ID, subject and full pinned revision before creating or reusing an assessment. Other independent batches can proceed.
+
 ### PR review versus independent review and S3* audit
 
 The **assessment review PR** is the proposed assessment artifact in the Index lifecycle; its name is not a request to commission another reviewer. Normal PR integration means satisfying the repository's actual branch protection, checks, permissions, and any concrete issue-specific review findings. **A separate human/agent independent semantic review is not a default requirement for every row or batch.** A zero-required-approvals ruleset does not create an unwritten second-review gate; a structural validator or author review is not falsely described as independent approval.

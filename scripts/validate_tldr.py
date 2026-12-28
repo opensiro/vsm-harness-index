@@ -51,6 +51,8 @@ def load_assessments(directory: Path) -> dict[str, dict[str, str]]:
         harness_id = row.get("harness_id", "")
         if not harness_id or harness_id in rows:
             raise ValueError(f"{path}: missing or duplicate harness_id")
+        if path.stem != harness_id:
+            raise ValueError(f"{path}: filename must match harness_id {harness_id!r}")
         rows[harness_id] = row
     return rows
 
