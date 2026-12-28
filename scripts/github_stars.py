@@ -38,19 +38,25 @@ JSON_PATH = "data/github-stars.json"
 DOC_PATH = "analytics/github-stars.md"
 SVG_PATH = "analytics/github-stars.svg"
 REPO_PATTERN = re.compile(r"^https://github\.com/([A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+)/?$")
+SOURCE = "GitHub repository stargazerCount / REST stargazers_count"
+COHORT = "canonical included at source_commit; catalog order"
 
 
 def included_rows(root: Path) -> list[dict[str, str]]:
     """Only canonical included rows; proposed/excluded must never leak in."""
-    with (root / "data/catalog.psv").open(encoding="utf-8", newline="") as f:
-        catalog = list(csv.DictReader(f, delimiter="|"))
-    with (root / "data/signatures.psv").open(encoding="utf-8", newline="") as f:
-        signatures = list(csv.DictReader(f, delimiter="|"))
+    return included_cohort((root / "data/catalog.psv").read_text(encoding="utf-8"),
+                           (root / "data/signatures.psv").read_text(encoding="utf-8"))
+
+
+def included_cohort(catalog_text: str, signatures_text: str) -> list[dict[str, str]]:
+    """Use the same catalog-order join for a checkout and a pinned Git tree."""
+    catalog = csv.DictReader(io.StringIO(catalog_text), delimiter="|")
+    signatures = list(csv.DictReader(io.StringIO(signatures_text), delimiter="|"))
     ids = {row["harness_id"] for row in signatures}
     if len(ids) != len(signatures):
         raise ValueError("duplicate included harness_id in signatures.psv")
     rows = [row for row in catalog if row["harness_id"] in ids]
-    if len(rows) != len(ids):
+    if not ids or len(rows) != len(ids) or {row["harness_id"] for row in rows} != ids:
         raise ValueError("catalog/signatures cohort mismatch")
     return rows
 
@@ -107,8 +113,8 @@ def refresh(root: Path, workers: int) -> None:
     finished = datetime.now(timezone.utc).isoformat(timespec="seconds").replace("+00:00", "Z")
     snapshot = {
         "schema_version": 1,
-        "source": "GitHub repository stargazerCount / REST stargazers_count",
-        "cohort": "canonical included at source_commit; catalog order",
+        "source": SOURCE,
+        "cohort": COHORT,
         "source_commit": source_sha,
         "started_at_utc": started,
         "finished_at_utc": finished,
