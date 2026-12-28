@@ -1605,3 +1605,4 @@ catalog_position|harness_id|project_name|repository|repository_created_at|source
 1604|mini-agent-thecnfor|mini-agent (Thecnfor)|https://github.com/Thecnfor/mini-agent|2026-12-25T15:04:12Z|github-repository-search|6c8f9938e2d79170e1870dc11ed23e92bf072385|2026-12-27
 1605|cairn-harness|Cairn Harness|https://github.com/olegmarchan/cairn-harness|2026-12-26T16:02:08Z|github-repository-search|da1359626d966c97167570815cbadda4c37015a9|2026-12-27
 1606|gaia-harness|Gaia Harness|https://github.com/renonreis/gaia-harness|2026-12-26T20:17:13Z|github-repository-search|d7c47aa2c8de051ed8fcb7ea4e68303a7a42e977|2026-12-27
+1607|ops-agent-harness-arnozeng|Ops Agent Harness (Arnozeng)|https://github.com/arnozeng98/agent-harness|2026-12-25T04:53:01Z|github-repository-search|81cf9baff3bdb17ff6af5569f3b2cf786f15b2df|2026-12-28

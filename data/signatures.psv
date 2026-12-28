@@ -1504,3 +1504,4 @@ catalog_position|harness_id|signature
 1604|mini-agent-thecnfor|A TypeScript tool loop combines per-session locking, causal execution and durable memory with an operator view of running sessions and an application-wide model/profile switch.
 1605|cairn-harness|Graph-scoped workers hand off before context exhaustion and can create blocking subtasks; an installed planner role or operator revises the active graph while separate command checks gate local integration.
 1606|gaia-harness|A single-task Rust harness records a model-written contract and returns clean-worktree check failures to its coder, while the operator controls paused decisions, cancellation and final merge.
+1607|ops-agent-harness-arnozeng|Cloudflare Durable Object drives a D1-persisted model-selected operations loop with task-local service and knowledge tools and a human-gated incident write
