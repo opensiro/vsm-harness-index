@@ -142,6 +142,33 @@ Do not hand-author a second assessment format, a second publication-state defini
 
 `TLDR.md`, `RANKINGS.md`, `FULL_A.md`, metrics, and analytics are derived/materialized outputs. Do not edit them as the primary fix for an assessment problem.
 
+### Review a GitHub stars refresh after a failed PR step
+
+The [weekly job](.github/workflows/github-stars.yml) can push a branch before GitHub declines to open a PR.
+Check the run and existing PRs first. If collection failed, the branch may still belong to an earlier run.
+
+From the root of a trusted Index checkout with complete history, set `job_id` to the number after
+`/job/` in the failed job's GitHub URL. Fetch the two branches and read the job with GitHub CLI.
+
+```bash
+git fetch origin main automation/github-stars-weekly
+base=$(git rev-parse origin/main)
+candidate=$(git rev-parse origin/automation/github-stars-weekly)
+gh api "repos/opensiro/vsm-harness-index/actions/jobs/$job_id" | \
+  python scripts/check_stars_refresh.py --job - --base "$base" --candidate "$candidate"
+```
+
+The offline check requires successful collection and validation followed by a failed PR step.
+It expects one commit on the job's source, only the three analytics files and a newer observation
+window within that job's collection step. It compares all project identities in catalog order against the
+included cohort at collection time and reproduces both views. Unrelated later Index changes are allowed.
+A changed baseline snapshot, missing history or a different branch parent requires a fresh review.
+
+Compare the reported times and unavailable projects with the run. The check cannot attest to live star
+counts, the author's identity or the current remote tips. Recheck both tips and the absence of an existing
+PR before proposing the verified branch through normal review. If either tip moved, repeat the check.
+This procedure makes no remote writes and needs no change to Actions permissions.
+
 ## Provenance and freshness
 
 Generation provenance is immutable when recorded:
