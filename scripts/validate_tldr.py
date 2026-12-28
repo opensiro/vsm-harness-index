@@ -3,6 +3,8 @@
 from __future__ import annotations
 from datetime import date
 from pathlib import Path
+
+from assessment_paths import paths as assessment_paths
 import re
 
 SYSTEM_KEYS = ("s1", "s2", "s3", "s3_star", "s4", "s5")
@@ -44,7 +46,7 @@ def parse_assessment(path: Path) -> dict[str, str]:
 
 def load_assessments(directory: Path) -> dict[str, dict[str, str]]:
     rows: dict[str, dict[str, str]] = {}
-    for path in sorted(directory.glob("*.md")):
+    for path in assessment_paths(directory):
         row = parse_assessment(path)
         harness_id = row.get("harness_id", "")
         if not harness_id or harness_id in rows:
@@ -119,8 +121,8 @@ def validate_assessment(row: dict[str, str]) -> None:
         raise ValueError(
             f"{row['harness_id']}: invalid status {row['status']!r}; expected one of {sorted(ALLOWED_STATUSES)}"
         )
-    if len(row["review_ref"]) != 40:
-        raise ValueError(f"{row['harness_id']}: review_ref must be 40 characters")
+    if not re.fullmatch(r"(?:[0-9a-fA-F]{40}|[0-9a-fA-F]{64})", row["review_ref"]):
+        raise ValueError(f"{row['harness_id']}: review_ref must be a full 40- or 64-character hexadecimal commit SHA")
     require_iso_date(row, "reviewed_at")
 
     states = vector(row)
@@ -158,14 +160,16 @@ def validate_assessment(row: dict[str, str]) -> None:
 
         if row["status"] == "proposed":
             raise ValueError(f"{row['harness_id']}: proposed assessment cannot carry canonical reassessment freshness")
-        if len(row["last_checked_ref"]) != 40:
-            raise ValueError(f"{row['harness_id']}: last_checked_ref must be 40 characters")
+        if not re.fullmatch(r"(?:[0-9a-fA-F]{40}|[0-9a-fA-F]{64})", row["last_checked_ref"]):
+            raise ValueError(f"{row['harness_id']}: last_checked_ref must be a full 40- or 64-character hexadecimal commit SHA")
         require_iso_date(row, "last_checked_at")
         if not row["last_reassessment_round"].startswith("R") or not row["last_reassessment_round"][1:].isdigit():
             raise ValueError(f"{row['harness_id']}: last_reassessment_round must look like R1")
-        if row["assessment_changed_at"] > row["last_checked_at"]:
+        # A single-target new-ref review may advance the accepted boundary
+        # without changing the latest longitudinal-round metadata.
+        if row["assessment_changed_at"] > max(row["last_checked_at"], row["reviewed_at"]):
             raise ValueError(
-                f"{row['harness_id']}: assessment_changed_at cannot be later than last_checked_at"
+                f"{row['harness_id']}: assessment_changed_at cannot be later than both last_checked_at and reviewed_at"
             )
 
 

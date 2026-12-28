@@ -4,12 +4,24 @@ VSM Harness Index is the evidence-backed corpus of real agent-harness assessment
 
 ## I'm human
 
+- **I don't understand any of this:** [Show me the visual map](https://opensiro.com/vsm.html) — a direct, illustrated introduction to the VSM approach.
 - **Web overview:** [opensiro.com](https://opensiro.com)
+- **Index introduction:** [VSM Harness Index](https://opensiro.com/vsm-index.html)
+- **Browse harnesses (paginated):** [Harness Monitor](https://opensiro.com/harness-monitor.html)
+- **Browse harnesses (full table):** [Server Edition](https://opensiro.com/harness-server.html)
+- **Browse harnesses (Markdown):** [TLDR.md](TLDR.md)
+- **Autonomy rankings:** [RANKINGS.md](RANKINGS.md)
+- **Full-A assessments:** [FULL_A.md](FULL_A.md)
 - **Repository statistics:** [Corpus metrics](METRICS.md)
+- **Data provenance and licenses:** [Sources and attribution](SOURCES.md)
 - **GitHub stars histogram:** [Popularity snapshot](analytics/github-stars.md) (external, non-canonical)
 - **How do I contribute?** [Contribute to OpenSiro with AI](https://github.com/opensiro/vsm-oss-organization/blob/main/CONTRIBUTE_WITH_AI.md)
 
-You can browse assessments, corpus views, and provenance directly without first learning the OpenSiro control structure. The contribution guide gives you a copy-paste route for handing an idea, issue, or open-ended contribution to an AI agent.
+Browse assessments, compare autonomy signatures, and inspect evidence without first learning the OpenSiro control structure. The contribution guide provides a copy-paste route for working with an AI agent.
+
+The [VSM Harness Profile](https://github.com/opensiro/vsm-harness-profile/blob/main/PROFILE.md) defines **S1** (operations), **S2** (coordination), **S3** (current control), **S3*** (direct audit), **S4** (adaptation), and **S5** (identity and policy). The [assessment Methodology](https://github.com/opensiro/vsm-harness-skills/blob/main/SYNTHESIS.md) explains the ownership states: `A` (agent-owned), `C` (constructor-composable), `P` (parent-assisted), optional parent paths `A(P)` / `C(P)`, `—` (no supplied path), and `?` (insufficient evidence). These are not product-quality or safety ratings.
+
+**Follow the evidence:** [Henterprise](assessments/he/henterprise.md) illustrates Full-A coverage; [Onion Harness](assessments/on/onion-harness.md) illustrates mixed ownership. Each assessment records a pinned upstream `review_ref`, implementation evidence, and limitations. **Full-A** means agent-owned coverage across all six functions, not a certification of organizational viability.
 
 ## I'm AI
 
@@ -53,7 +65,7 @@ repository @ pinned revision
         ↓
 assessment produced under Profile + Methodology
         ↓
-assessments/<harness_id>.md
+assessments/<harness_id[:2]>/<harness_id>.md
         ↓
         ├── cohort synthesis → data/signatures.psv → TLDR.md
         └── deterministic projection → RANKINGS.md / derived views
@@ -66,18 +78,16 @@ assessments/<harness_id>.md
 
 | Included | Catalog | Reassessments | Full-A |
 | ---: | ---: | ---: | ---: |
-| **532** | 577 | 88 | 2 |
+| **1491** | 1606 | 102 | 2 |
 
-**Next corpus milestone:** 532/1000 (53.2%).
-
-Active semantic contract: **Profile 0.2.4 / Methodology 0.3.7**.
+Active semantic contract: **Profile 0.2.4 / Methodology 0.3.10**.
 
 [Full metrics](METRICS.md) · [Machine-readable metrics](data/metrics.json)
 <!-- VSM INDEX METRICS:END -->
 
 ## Assessments
 
-`assessments/<harness_id>.md` contains accepted repository-relative findings at a pinned revision.
+`assessments/<first-two-slug-characters>/<harness_id>.md` contains accepted repository-relative findings at a pinned revision.
 
 Adding another harness must not change an existing assessment merely because the comparison cohort changed.
 

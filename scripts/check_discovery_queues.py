@@ -34,6 +34,8 @@ import urllib.request
 from dataclasses import dataclass
 from pathlib import Path
 
+from assessment_paths import paths as assessment_paths
+
 
 QUEUE_TITLE_RE = re.compile(
     r"\[(?:(?:candidate|assessment)(?:-| )batch|evidence(?:-| )intake)\]",
@@ -44,10 +46,24 @@ REMAINING_OCCUPANCY_RE = re.compile(
     re.IGNORECASE,
 )
 BATCH_OCCUPANCY_RE = re.compile(r"Batch occupancy:\s*\*{0,2}(\d+)/10", re.IGNORECASE)
-FROZEN_QUEUE_RE = re.compile(r"\bbatch\b[^\n]{0,120}\bfrozen\b", re.IGNORECASE)
+FROZEN_QUEUE_RE = re.compile(
+    r"(?:\bbatch\b[^\n]{0,120}\bfrozen\b"
+    r"|\bfrozen\s+candidates?(?:\s+map)?\b"
+    r"|\bimmutable\s+(?:five[- ]candidate\s+)?(?:discovery\s+)?intake\b)",
+    re.IGNORECASE,
+)
 SOURCE_CANDIDATE_RE = re.compile(r"Source candidate batch:\s*#(\d+)", re.IGNORECASE)
+SOURCE_INTAKE_RE = re.compile(
+    r"^Source candidate intake:[ \t]*#([1-9]\d*)\b", re.IGNORECASE | re.MULTILINE
+)
+IMMUTABLE_DISCOVERY_OWNER_RE = re.compile(
+    # The source intake may be named with Markdown bold punctuation.
+    r"\bImmutable\s+(?:discovery owner|source-discovery owner|candidate intake)"
+    r"\*{0,2}:?\*{0,2}\s*\[?#(\d+)\]?",
+    re.IGNORECASE,
+)
 GITHUB_URL_RE = re.compile(r"(?:https://github\.com/)?([A-Za-z0-9_.-]+)/([A-Za-z0-9_.-]+)")
-REVIEW_REF_RE = re.compile(r"\b[0-9a-fA-F]{40}\b")
+REVIEW_REF_RE = re.compile(r"\b(?:[0-9a-fA-F]{64}|[0-9a-fA-F]{40})\b")
 
 
 @dataclass(frozen=True)
@@ -103,7 +119,14 @@ def declared_remaining_active_occupancy(body: str) -> int | None:
 
 
 def source_candidate_batch(body: str) -> int | None:
-    match = SOURCE_CANDIDATE_RE.search(body)
+    # Recent serial controllers link their immutable intake under this explicit
+    # heading instead of the older "Source candidate batch" marker.  Do not
+    # infer an owner from arbitrary links to other batches in the issue body.
+    match = (
+        SOURCE_CANDIDATE_RE.search(body)
+        or IMMUTABLE_DISCOVERY_OWNER_RE.search(body)
+        or SOURCE_INTAKE_RE.search(body)
+    )
     return int(match.group(1)) if match else None
 
 
@@ -129,7 +152,7 @@ def parse_frontmatter(path: Path) -> dict[str, str]:
 
 def load_assessments(repo_root: Path) -> dict[str, list[str]]:
     by_status: dict[str, list[str]] = {"included": [], "proposed": []}
-    for path in sorted((repo_root / "assessments").glob("*.md")):
+    for path in assessment_paths(repo_root / "assessments"):
         meta = parse_frontmatter(path)
         status = meta.get("status")
         repository = meta.get("repository")
@@ -154,11 +177,17 @@ def parse_candidate_rows(body: str) -> list[tuple[str, str | None]]:
     for index, line in enumerate(lines):
         if not line.lstrip().startswith("|"):
             continue
-        header = [cell.lower() for cell in table_cells(line)]
-        if "project" not in header or not any("review ref" in cell for cell in header):
+        header = [cell.lower().replace("_", " ") for cell in table_cells(line)]
+        if not ({"project", "candidate"} & set(header)) or not any(
+            "review ref" in cell for cell in header
+        ):
             continue
         repo_index = next(
-            (i for i, cell in enumerate(header) if cell in {"repository", "canonical repository"}),
+            (
+                i
+                for i, cell in enumerate(header)
+                if cell in {"repository", "canonical repository", "canonical repo", "canonical source", "original repository"}
+            ),
             None,
         )
         ref_index = next((i for i, cell in enumerate(header) if "review ref" in cell), None)
@@ -293,7 +322,9 @@ def active_queue_entries(
             occupancy = declared_active_occupancy(body)
             if occupancy is not None and occupancy != len(candidate_rows):
                 errors.append(f"#{number}: declared occupancy {occupancy}/10 != {len(candidate_rows)}/10 table rows")
-        frozen = is_frozen_control_queue(body)
+        # Assessment controllers can declare their immutable intake in the
+        # title ("... — frozen #123") without repeating that phrase in the body.
+        frozen = is_frozen_control_queue(f"{title}\n{body}")
         for repository, review_ref in candidate_rows:
             entries.append(
                 QueueEntry(
@@ -400,9 +431,9 @@ def main() -> int:
         queue_numbers = logical_queue_numbers(matches)
         if len(queue_numbers) > 1:
             if is_exact_snapshot_duplicate(matches):
-                warnings.append(
+                errors.append(
                     f"{repository}: same immutable snapshot {matches[0].review_ref} is duplicated across "
-                    f"active candidate batches {queue_numbers}; reconcile queue ownership before assessment"
+                    f"active candidate batches {queue_numbers}; resolve competing ownership before assessment"
                 )
             else:
                 errors.append(f"{repository}: queued in multiple active candidate batches {queue_numbers}")
@@ -433,10 +464,10 @@ def main() -> int:
             if len(queue_numbers) > 1:
                 names = sorted({entry.repository for entry in matches})
                 if is_exact_snapshot_duplicate(matches):
-                    warnings.append(
+                    errors.append(
                         f"GitHub repository id {repo_id} ({names}) is the same immutable snapshot "
                         f"{matches[0].review_ref} across active batches {queue_numbers}; "
-                        "reconcile queue ownership before assessment"
+                        "resolve competing ownership before assessment"
                     )
                 else:
                     errors.append(

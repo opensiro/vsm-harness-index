@@ -14,6 +14,8 @@ See [`INDEXING.md`](INDEXING.md) for the Index-local data/lifecycle contract.
 
 Assessment queues are normally tracked in issues titled `[Assessment batch] ...`.
 
+For a **new standard batch**, first freeze exactly **five distinct source-verified candidate repositories**, unless the maintainer explicitly requests another positive integer. Do not substitute a two- or three-row batch for tool/time convenience. If five eligible candidates are not available, report the evidence and stop before opening a partial intake/controller. Continue existing frozen batches at their original sizes. The authoritative prospective rule is [INDEXING.md — New assessment batch cardinality](INDEXING.md#new-assessment-batch-cardinality).
+
 For the sequential workflow:
 
 1. open a frozen assessment batch;
@@ -112,7 +114,7 @@ A blocked event records an attempted review but does not advance successful fres
 For a new canonical assessment:
 
 1. confirm the discovery/catalog record and frozen `review_ref`;
-2. use `assess-vsm-harness` from the active Skills Methodology to produce `assessments/<harness_id>.md`;
+2. use `assess-vsm-harness` from the active Skills Methodology to produce `assessments/<first-two-slug-characters>/<harness_id>.md`;
 3. validate the assessment using the version-pinned Skills structural checker;
 4. resolve Index admission lifecycle;
 5. apply the Skills synthesis procedure to accepted assessments and store the resulting signature;
@@ -159,7 +161,7 @@ assessment_procedure_version: ...
 After successful longitudinal checking, the Index may also carry:
 
 ```yaml
-last_checked_ref: <40-character commit>
+last_checked_ref: <full 40- or 64-character commit SHA>
 last_checked_at: YYYY-MM-DD
 assessment_changed_at: YYYY-MM-DD
 last_reassessment_round: R1

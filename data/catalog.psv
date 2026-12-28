@@ -56,7 +56,7 @@ catalog_position|harness_id|project_name|repository|repository_created_at|source
 55|codex|Codex|https://github.com/openai/codex|2025-04-13T05:37:54Z|adapted-source|b974893c90048d147207ae9004489c02f3116426|2026-09-17
 56|gemini-cli|Gemini CLI|https://github.com/google-gemini/gemini-cli|2025-04-17T17:04:31Z|adapted-source|6a466a7e2fe2b1255752c1e74f69b31f0216084d|2026-09-17
 57|microsoft-agent-framework|Microsoft Agent Framework|https://github.com/microsoft/agent-framework|2025-04-28T19:40:42Z|adapted-source|1cd06c5a2058a172eebadf5d9d7c3fa45c519520|2026-09-13
-58|opencode|OpenCode|https://github.com/anomalyco/opencode|2025-04-30T20:08:00Z|adapted-source|95daf90670b7c039c436c85537da5fbfe2205b41|2026-09-13
+58|opencode|OpenCode|https://github.com/anomalyco/opencode|2025-04-30T20:08:00Z|adapted-source|23ec23f87704439171b7532f7d783fca85ab9861|2026-12-08
 59|agentsilex|AgentSilex|https://github.com/howl-anderson/agentsilex|2025-05-01T19:25:56Z|adapted-source|cd529f2838151fd8a4f0d6b7054a45d829b3f78d|2026-09-13
 60|deerflow|DeerFlow|https://github.com/bytedance/deer-flow|2025-05-07T02:50:19Z|adapted-source|6f81daefff2035d76d41e45d021626f022885372|2026-09-13
 61|strands-agents|Strands Agents|https://github.com/strands-agents/harness-sdk|2025-05-14T19:59:51Z|adapted-source|08ed4cfd3eb42ae9f668595e675d5f196eee7e44|2026-09-13
@@ -89,7 +89,7 @@ catalog_position|harness_id|project_name|repository|repository_created_at|source
 88|looptroop|LoopTroop|https://github.com/looptroop-ai/LoopTroop|2026-03-03T13:33:49Z|adapted-source|b96f5448251cbe88cd845cd5f262adda02701413|2026-09-13
 89|nerve|Nerve|https://github.com/ClickHouse/nerve|2026-03-11T20:39:49Z|index-addition|079548115c5c4c1d826f0ab8034c1001cac9ef7f|2026-09-16
 90|talon|Talon|https://github.com/dylanneve1/talon|2026-03-14T19:58:33Z|adapted-source|1a4b8b60e142a6de3e0cdae9c7fa4a34c88b571e|2026-09-13
-91|orca-stablyai|Orca|https://github.com/stablyai/orca|2026-03-17T03:28:57Z|index-addition|c33a446190bdfa21286a373e097c50a2b3e0a4d4|2026-09-16
+91|orca-stablyai|Orca|https://github.com/stablyai/orca|2026-03-17T03:28:57Z|index-addition|4ea5e5a090f97563008d5ebb85ce3ccdf5561d71|2026-11-25
 92|herdr|Herdr|https://github.com/herdrdev/herdr|2026-03-27T17:54:33Z|index-addition|18061191fdc019498610aee81f0df93f6c2ebd31|2026-09-16
 93|openharness-hkuds|OpenHarness (HKUDS)|https://github.com/HKUDS/OpenHarness|2026-04-01T15:37:13Z|adapted-source|9b2efd795c6aa09f88b0c257d269a9e518da6ae7|2026-09-13
 94|claw-code-agent|claw-code-agent|https://github.com/HarnessLab/claw-code-agent|2026-04-01T19:41:37Z|adapted-source|167571da895b2a1a9e36ecfae2876984cef65e0d|2026-09-13
@@ -123,7 +123,7 @@ catalog_position|harness_id|project_name|repository|repository_created_at|source
 122|qm|QM|https://github.com/yc-software/qm|2026-07-29T20:03:08Z|adapted-source|9745e3425ec87df199dd82cbf5e72033f1012165|2026-09-18
 123|cocoplus|CocoPlus|https://github.com/Snowflake-Labs/cocoplus|2024-12-08T04:07:51Z|adapted-source|b252a8e7e09da6ca3178000d1fb5f48783dffc13|2026-09-18
 124|chief|Chief|https://github.com/SmileLikeYe/agent-chief|2026-07-04T15:28:56Z|adapted-source|d46072a804ff16aa7ce87751b82178f13fb973be|2026-09-18
-125|paperclip|Paperclip|https://github.com/paperclipai/paperclip|2026-03-02T15:01:51Z|adapted-source|352153b5edf02ff4262210c7bd5bfa94bcf37c7c|2026-09-18
+125|paperclip|Paperclip|https://github.com/paperclipai/paperclip|2026-03-02T15:01:51Z|adapted-source|7f9867895c4e7e9589b233a93aa9efceb0c992d0|2026-11-17
 126|lobehub|LobeHub|https://github.com/lobehub/lobehub|2023-05-21T07:19:12Z|adapted-source|3af256caae11796da471bec5f57d882853f30f19|2026-09-18
 127|parlant|Parlant|https://github.com/emcie-co/parlant|2024-02-15T20:16:15Z|adapted-source|ea737442b8ae65854a842542e544fbe7e6144bad|2026-09-18
 128|maestro|Maestro|https://github.com/RunMaestro/Maestro|2025-11-23T01:59:55Z|adapted-source|32ecbc14fe832138e9a7af4f263d1026a8aa8a5b|2026-09-18
@@ -183,7 +183,6 @@ catalog_position|harness_id|project_name|repository|repository_created_at|source
 182|gagans-agent-os|agent-os|https://github.com/gagans23/agent-os|2026-05-21T17:40:37Z|index-addition|d318787db1fce4163e470ac1c94f5a74d667303f|2026-09-21
 183|dexto|Dexto|https://github.com/truffle-ai/dexto|2025-03-24T22:49:13Z|index-addition|ac56fbfcd8e7a682fc0e96c690e5b6362980181d|2026-09-21
 184|cuga|CUGA|https://github.com/cuga-project/cuga-agent|2025-09-11T11:58:55Z|index-addition|b3bdcaee74aaf7a53d3fb621b781d305fb714f5d|2026-09-21
-
 185|utah|Utah|https://github.com/inngest/utah|2026-02-18T14:31:43Z|index-addition|b3aeb81c076f2a03d78fc291417c55439f796d61|2026-09-21
 186|yuxi|Yuxi|https://github.com/xerrors/Yuxi|2024-07-05T10:57:35Z|index-addition|86c67dc41249c3c9cad9e976fd8a006194d39a76|2026-09-21
 187|ante|Ante|https://github.com/AntigmaLabs/ante|2025-12-23T23:42:44Z|index-addition|74ce24554341fb0c6cc3521baa5da5b94cedf881|2026-09-21
@@ -194,31 +193,18 @@ catalog_position|harness_id|project_name|repository|repository_created_at|source
 192|super-agent|super-agent|https://github.com/FedericoCasarella/super-agent|2026-05-25T13:53:35Z|index-addition|afa4850f4cf698db8ce868525c6dad3215a13a6d|2026-09-22
 193|holt|Holt|https://github.com/holt-os/holt|2026-07-02T06:02:28Z|index-addition|3a88451f980678f5dd62d72d9b159c125c48ae05|2026-09-22
 194|qwenpaw|QwenPaw|https://github.com/agentscope-ai/QwenPaw|2026-02-24T03:42:56Z|index-addition|8af8b6e31a837a0e19ee6c9fffaf1c6b44b5f9ec|2026-09-22
-
 195|marveen|Marveen|https://github.com/Szotasz/marveen|2026-04-08T11:00:40Z|index-addition|b3f6574a76488b3367b26684f9065acca695a00f|2026-09-22
-
 196|harness-kit|Harness Kit|https://github.com/deepklarity/harness-kit|2026-03-01T16:53:11Z|index-addition|87305cd35cba8e75194a50d6dd301c6dd52a69c9|2026-09-22
-
 197|openharness|OpenHarness|https://github.com/autonomous-ai/openharness|2026-08-04T07:53:15Z|index-addition|ffbc4b0d7de0dfb8ccf43213e17e2495dce7fd85|2026-09-22
-
 198|masters-of-ai-harness|Masters of AI Harness|https://github.com/mastersof-ai/harness|2026-02-26T22:10:28Z|index-addition|3f5c4846a2f7ecdf48198d6d1116204132e967a5|2026-09-22
-
 199|pi-harness|Pi-Harness|https://github.com/wangmiaozero/pi-harness|2026-08-20T12:29:47Z|index-addition|efed4bd8d01505ae5fc8a52de243af7a3827ec39|2026-09-22
-
 200|bossconsole|BossConsole|https://github.com/risa-labs-inc/BossConsole|2026-07-21T01:01:05Z|index-addition|d4db04882425327915e0520a366eac2da8af01f3|2026-09-22
-
 201|preloop|Preloop|https://github.com/preloop/preloop|2026-01-09T19:41:47Z|index-addition|06d53f902d9a8712ea3345ae0bee9b0b8292f917|2026-09-22
-
 202|mission-control|Mission Control|https://github.com/CosmonautJones/mission-control|2026-08-22T22:09:44Z|index-addition|9337744f7ec940234ecdc2936fa426d70598d26d|2026-09-22
-
 203|reigen|Reigen / Conductor|https://github.com/zachary-wilde/reigen|2026-07-30T23:40:54Z|index-addition|6236f47a1b2f3081a0f22bcba47705bcd1680720|2026-09-22
-
 204|foreman|Foreman|https://github.com/marcelsud/claude-foreman|2026-07-20T01:23:03Z|index-addition|1863451a47f914a909f2b3857a73e87645ccd1fe|2026-09-22
-
 205|unreal-agent|Unreal Agent|https://github.com/unreallabsai/unreal-agent|2026-09-21T23:14:02Z|index-addition|b7c9bf1c5c2fa4127255c07727a7c8413e23944a|2026-09-22
-
 206|atlias|atlias|https://github.com/ridelink0/atlias|2026-09-22T11:01:53Z|index-addition|270eb980b32bc05278183aaf10af85ef35de2bc3|2026-09-23
-
 207|bitrouter|BitRouter|https://github.com/bitrouter/bitrouter|2026-03-06T20:04:01Z|index-addition|e2a8c644e8ece5a2f152d2516269497d23aeef5d|2026-09-23
 208|starnet|StarNet|https://github.com/androoAGI/starnet|2026-06-14T23:11:55Z|index-addition|519a36d9927723c3e66cfb6742905e34c1197ca3|2026-09-28
 209|temporal-agent-harness|Temporal Agent Harness|https://github.com/temporal-community/temporal-agent-harness|2026-06-18T22:43:11Z|index-addition|d54bef90153a5201aff680cfa36b921bea7cc2e4|2026-09-23
@@ -590,3 +576,1032 @@ catalog_position|harness_id|project_name|repository|repository_created_at|source
 575|bash-agent|bash-agent|https://github.com/lloydzhou/bash-agent|2026-04-10T14:07:53Z|index-addition|e0062d42f7016f40639a8e69070131d521194cc1|2026-09-28
 576|codeagent-harvil1|CodeAgent (Harvil1)|https://github.com/Harvil1/codeAgent|2026-10-02T05:15:41Z|index-addition|e48780be52949dfcf17338025f6beab48ca01428|2026-10-15
 577|nanocoder-haoyuzhang0214|NanoCoder (HaoyuZhang0214)|https://github.com/HaoyuZhang0214/NanoCoder|2026-10-09T15:05:35Z|index-addition|1ac25d166295ae9339fa4f96586d01a94b4f559e|2026-10-15
+578|openjiuwen-core|openJiuwen Core|https://github.com/openJiuwen-ai/agent-core|2026-02-26T08:50:35Z|index-addition|e23806c1073275780dced2b71ddd592ffb0a21fd|2026-09-21
+579|urbanbreach-harness|urbanbreach Harness|https://github.com/urbanbreach/agent-harness|2026-04-03T13:15:06Z|index-addition|5d2a15952ee86ea6cc3dfa8bc265b13f78c7d0a4|2026-10-16
+580|boldblackai-harness|boldblackai Harness|https://github.com/boldblackai/harness|2026-04-12T15:05:12Z|index-addition|868c5ba0ec3ff08e9526d04b93b0743e35709fc7|2026-10-16
+581|kite|Kite|https://github.com/KhanUzeb/kite|2026-08-29T11:49:47Z|index-addition|1a8b7feafb3661e688e48e5b1923c6390b443d78|2026-10-16
+582|motifcode|Motifcode|https://github.com/TaewoooPark/Motifcode|2026-08-19T17:33:38Z|index-addition|9fb0d50acf577f60d87592c38b3ae2b57bd9c523|2026-10-16
+583|superqode|SuperQode|https://github.com/SuperagenticAI/superqode|2026-01-19T10:51:41Z|index-addition|5284b049e5e39e3159ca1a178ac4c655a3305a26|2026-10-16
+584|zot|Zot|https://github.com/patriceckhart/zot|2026-04-17T16:21:00Z|index-addition|2a19df15ba8278dd6a92240ab6c2ae267c3cf6c3|2026-10-16
+585|atomic|Atomic|https://github.com/bastani-inc/atomic|2025-10-23T04:24:21Z|index-addition|d6bc44cf753bd2748ffac6dd994205a170216741|2026-10-16
+586|octomind|Octomind|https://github.com/Muvon/octomind|2025-06-01T11:09:23Z|index-addition|fceb8cbe970d2ad097e59d266ae915a3ebb43779|2026-10-16
+587|kit|Kit|https://github.com/speakeasy-api/kit|2026-08-24T16:55:28Z|index-addition|3fd1fd5fda269569ceba0c2dd884c988d31f53d0|2026-10-16
+588|ankaloop|AnkaLoop|https://github.com/tao12345666333/ankaloop|2025-12-15T09:49:03Z|index-addition|6a4aec4b258d4980dad4d8ea0e455ba5d6cd2216|2026-10-16
+589|rpi|rpi|https://github.com/bigfish1913/pi-rust|2026-08-15T07:44:11Z|index-addition|db4eacd64e8c24939345fb6bd4efc2ef4328ee13|2026-10-16
+590|atman|Atman|https://github.com/W-Mai/atman|2026-07-17T07:02:11Z|index-addition|56933fc40e38ccb5575cbfdda341d86a449643ac|2026-10-16
+591|gemba|Gemba|https://github.com/GembaCore/gemba-core|2026-04-18T22:13:37Z|index-addition|64c266f889c6d6a579904c5e336676fa1c49b216|2026-10-16
+592|team-agent|Team Agent|https://github.com/Florious95/team-agent|2026-05-17T11:16:52Z|index-addition|1107b2881b7c55bde14a270f472db034cfefcc9a|2026-10-16
+593|paseka|Paseka|https://github.com/russ-p/paseka|2026-07-07T20:43:06Z|index-addition|11bc0b91e1442e74ccadd9bbe591ebaa8afcc8ac|2026-10-16
+594|fleetq|FleetQ|https://github.com/escapeboy/agent-fleet-o|2026-02-08T19:27:13Z|index-addition|d949ff4510548171b8a8648c794a7efd9d9d8c8c|2026-10-16
+595|cafleet|CAFleet|https://github.com/himkt/cafleet|2026-03-28T05:56:46Z|index-addition|a991fe8f818a5e65770f32db3867f50b178c2e73|2026-10-16
+596|atlasagent|AtlasAgent|https://github.com/malevrigns/atlas-agent-control-plane|2026-08-01T12:59:24Z|index-addition|9e7dbe23409f82c8c111e8035843c1d69aae8b28|2026-10-16
+597|agent-fleet-chankov|Agent Fleet|https://github.com/chankov/agent-fleet|2026-07-16T14:51:22Z|index-addition|d260099e67911d38f7cfbe90bd30b2639c2fd4b6|2026-10-17
+598|herd|Herd|https://github.com/NickGuAI/Herd|2026-03-03T16:26:17Z|index-addition|fbda6618c7b53524faddbed070e4fbc14970e412|2026-10-17
+599|citadel|Citadel|https://github.com/SethGammon/Citadel|2026-03-20T05:42:54Z|index-addition|38f3a4e7fa13cd48cfbedde872778b847af6c842|2026-10-17
+600|centian|Centian|https://github.com/T4cceptor/centian|2025-09-13T17:41:52Z|index-addition|97ae63779dec8117c7bfe1eb007539e46651358b|2026-10-17
+601|fractale|fractale|https://github.com/converged-computing/fractale|2026-02-11T17:36:44Z|index-addition|b62ff1bce01e191828b90c5fa468f81197629e32|2026-09-20
+602|ursa|URSA|https://github.com/lanl/ursa|2025-08-15T01:46:33Z|index-addition|470b841d83e88457d5677fc824aea32e2d5a5e22|2026-09-20
+603|threatclaw|ThreatClaw|https://github.com/threatclaw/threatclaw|2026-04-14T20:24:39Z|index-addition|71540e5da1fc4dd5ff62c37842de25efab67a3f1|2026-09-20
+604|turix-cua|TuriX-CUA|https://github.com/TurixAI/TuriX-CUA|2025-08-04T08:59:43Z|index-addition|88c777bddfec9796667445873886a3563aa27246|2026-09-20
+605|fara|Fara|https://github.com/microsoft/fara|2025-10-29T16:23:22Z|index-addition|a675d6d61c41c47ae87bacefeab22caad18e3e84|2026-09-20
+606|evidence-bench|Evidence Bench|https://github.com/kstawiski/evidence-gated-scientific-agent|2026-07-13T17:50:09Z|index-addition|85b396a824dfad6ec0880cbe07d86d3e24920ae8|2026-09-20
+607|sciencebuddy-simple-scibuddy|ScienceBuddy / Simple-SciBuddy|https://github.com/Gen-Verse/ScienceBuddy|2026-09-14T07:21:46Z|index-addition|53177995fd549068cbe25282273bed771e843f50|2026-09-20
+608|aipoch-open-science|AIPOCH Open-Science|https://github.com/aipoch/open-science|2026-07-03T02:50:10Z|index-addition|b89d0e134ad65e197c2cefddda69921a5458a552|2026-09-20
+609|lyrie|Lyrie|https://github.com/OTT-Cybersecurity-LLC/lyrie-ai|2026-04-07T09:13:14Z|index-addition|96048f6727c01760850e5ef5e1526c8cb9061db8|2026-09-20
+610|airecon|AIRecon|https://github.com/pikpikcu/airecon|2026-03-05T20:02:08Z|index-addition|6bd19df88506df754a3abc95f14de5488d02c4e4|2026-09-20
+611|infiagent|infiAgent|https://github.com/polyuiislab/infiAgent|2025-12-24T09:22:22Z|index-addition|cf6e04e60a3ed3b3107aebe5f4ed0af52893ed19|2026-09-20
+612|botsharp|BotSharp|https://github.com/SciSharp/BotSharp|2017-12-17T13:51:22Z|index-addition|dbc3103afc5cc6e03892ab9da066b9955f45c1aa|2026-09-20
+613|reachai-enterpriseagentframework|ReachAI / EnterpriseAgentFramework|https://github.com/w8123/EnterpriseAgentFramework|2026-04-02T03:24:58Z|index-addition|44bc68d3670709b4b6ab490af8a699f8934aab38|2026-09-20
+614|connectonion|ConnectOnion|https://github.com/openonion/connectonion|2025-07-28T04:21:41Z|index-addition|7011faa911e2563e485f865db5be60f6e595f1bd|2026-09-20
+615|besser-agentic-framework|BESSER Agentic Framework|https://github.com/BESSER-PEARL/BESSER-Agentic-Framework|2023-07-04T15:14:32Z|index-addition|da46d4e2f0ae477704f7cc1108f1f6ec5209530e|2026-09-20
+616|blades|Blades|https://github.com/go-kratos/blades|2025-09-15T16:43:22Z|index-addition|b78fec59029d11e02c135ea10da8986ed006521f|2026-09-20
+617|microsoft-agent-framework-for-go|Microsoft Agent Framework for Go|https://github.com/microsoft/agent-framework-go|2025-10-24T19:01:18Z|index-addition|f66340335e973986cbb8e9a1ae95e23596e4dc3d|2026-09-20
+618|project-oagents|Project OAgents|https://github.com/microsoft/project-oagents|2023-08-08T16:36:24Z|index-addition|e4d262386860fbc586fe9af5fb13c0e293bf7b33|2026-09-20
+619|agentuniverse|agentUniverse|https://github.com/agentuniverse-ai/agentUniverse|2024-04-23T11:28:18Z|index-addition|254ecd280f54c2d2de654bbe5373e9f947d2dedf|2026-09-20
+620|revka|Revka|https://github.com/KumihoIO/Revka|2026-04-23T12:00:44Z|index-addition|a1acd826502e12a6c2f3d147e488a7d2982c480b|2026-09-20
+621|harness2|Harness²|https://github.com/google-research/harness2|2026-10-06T21:48:11Z|index-addition|1cfe254e8d25b15f37048c3730134686abe60335|2026-10-17
+622|soket-loop|Soket Loop|https://github.com/soketlabs/loop|2026-08-02T15:22:20Z|index-addition|cb4a0c1de4a495236958d2da5845f3b976e522e8|2026-10-18
+623|harnessx|HarnessX|https://github.com/Darwin-Agent/HarnessX|2026-04-30T13:17:28Z|index-addition|915520584c92cc35ed24aef1af17eec1d60c0b01|2026-10-18
+624|harness-r1|Harness-R1|https://github.com/DeepExperience/Harness-R1|2026-07-31T10:30:10Z|index-addition|2b3f125710ed14ea8a863e6b39a2eb9951cc7181|2026-10-18
+625|rust-harness|Rust Harness|https://github.com/majiayu000/harness|2026-03-02T10:34:21Z|index-addition|7f75dee2cb2eaf7195c9b8938ac76db691f1d157|2026-10-18
+626|git-meta-harness|git-meta-harness|https://github.com/brenonaraujo/git-meta-harness|2026-07-18T20:37:12Z|index-addition|167b13c66993fa0a5216e4be2fc9bf911cd02cf8|2026-10-18
+627|react-agent-harness|react-agent-harness|https://github.com/ramannanda9/agent-harness|2026-05-11T19:47:42Z|index-addition|6b399e57daeef6475f2dc37c11a1e8fc097ca7e4|2026-10-18
+628|henrik-agent-harness|Henrik Agent Harness|https://github.com/henrik-me/agent-harness|2026-05-03T05:08:11Z|index-addition|9168fa451b69c5d53b961ab5c805b3067597ade4|2026-10-18
+629|phoenix-agent-harness|Phoenix Agent Harness|https://github.com/Phoenixrr2113/agent-harness|2026-04-08T10:55:31Z|index-addition|0f67103affd30a3c778874b890dbd5801cdbd94f|2026-10-18
+630|balrog|BALROG|https://github.com/balrog-ai/BALROG|2024-11-20T22:08:12Z|index-addition|b7afe79e3e4265811cfa985ed7c95c4d1a11e3f5|2026-10-19
+631|babyai|BabyAI|https://github.com/mila-iqia/babyai|2018-10-02T17:58:24Z|index-addition|65fb0cb6f816532a65014bf034a758244e2d5ae7|2026-10-19
+632|wedow-harness|wedow Harness|https://github.com/wedow/harness|2026-03-24T15:15:44Z|index-addition|5f5d968a86b9762f4c69a6e4d0fe3bf1c5cb5c44|2026-10-19
+633|ui-harness|UI Harness|https://github.com/awizemann/harness|2026-05-03T22:10:19Z|index-addition|3f58c077ded131cca71d75efb05c5d325f0ed18f|2026-10-19
+634|yielded-agent|Yielded Agent|https://github.com/yielded-dev/agent|2026-07-29T22:08:15Z|index-addition|1866af9f9ec153f7db0ba56d76082e9a34a2e660|2026-10-19
+635|revfactory-harness|Revfactory Harness|https://github.com/revfactory/harness|2026-03-26T21:22:07Z|index-addition|92d9f1b29e7af81acebf51a9fcd1832e739a1414|2026-10-19
+636|pyflue|PyFlue|https://github.com/SuperagenticAI/pyflue|2026-05-03T06:29:13Z|index-addition|657c2d1a1b024a0bc137ff3bb252339fa0d5f692|2026-10-19
+637|agentdescent|AgentDescent|https://github.com/Birfy/agentdescent|2026-07-24T13:48:05Z|index-addition|d1cfa8f6eb570d927826278c70aa23b86d3c5264|2026-10-19
+638|harness-rs|Harness RS|https://github.com/liliang-cn/harness-rs|2026-05-16T06:20:43Z|index-addition|eb26e73fa4ca3e581e8e61be7a6c9bb91bd5f329|2026-10-19
+639|fennec-agent-runtime|Fennec Agent Runtime|https://github.com/Fennec-AI/agent-runtime|2026-05-25T20:02:17Z|index-addition|3441fbde350df50cc070851856c343680babefb4|2026-10-19
+640|agentflow|AgentFlow|https://github.com/agentenv/agentflow|2026-03-08T01:35:11Z|index-addition|eb51a2e7a5c7d65da5718c4a41843098b60c80e0|2026-10-19
+641|recuris|Recuris|https://github.com/Gen-Verse/Recuris|2026-08-25T05:33:44Z|index-addition|7d3745ab787b1206ccd981cb1511100476097266|2026-10-19
+642|active-graph|Active Graph|https://github.com/yoheinakajima/activegraph|2026-05-16T05:39:44Z|index-addition|50d8405923b79e4e823a73a3045bb969436a872c|2026-10-19
+643|tinyagents|TinyAgents|https://github.com/tinyhumansai/tinyagents|2026-06-29T04:42:44Z|index-addition|39e5835ddd2cf77830e68438135b251eb904438f|2026-10-19
+644|agent-loop|agent-loop|https://github.com/Onipounds/agent-loop|2026-05-31T22:18:19Z|index-addition|49525dc12a9861f71c99050de3b4a4b8b897e9fa|2026-10-20
+645|reins|Reins|https://github.com/shamspias/reins|2023-04-09T14:12:26Z|index-addition|69d5ae7e3f2336366e7567b7a476e7c71608f226|2026-10-20
+646|cubeloop|CubeLoop|https://github.com/cubeplexai/cubeloop|2026-05-09T07:42:05Z|index-addition|eb798f9a20c1f516d6a59a991a63a9d4c630f4bf|2026-10-20
+647|reef|Reef|https://github.com/Coral-Bricks-AI/reef|2026-03-05T15:08:43Z|index-addition|33aefaa12d78891bf5ba70a0d96b070d471ecc78|2026-10-20
+648|agent-context-lab|Agent Context Lab|https://github.com/Qin-sor/agent-context-lab|2026-07-22T17:07:47Z|index-addition|372ecc514d48d8e1e5f92d672a9c2b16f4826b5d|2026-10-20
+649|dsh-harness-one|Workflow One|https://github.com/chumingjun/dsh-harness-one|2026-08-20T10:41:49Z|index-addition|08aef04761e8c6586efaa4077b49d349d4f0f920|2026-10-20
+650|matterloop|MatterLoop|https://github.com/huleidada/matterloop|2026-07-16T04:51:51Z|index-addition|a98e384fb02814de3e6ba3902cfee2c041e2d40f|2026-10-20
+651|spartan|Spartan|https://github.com/CorticalComputer/Spartan|2026-07-08T21:03:46Z|index-addition|8f7b36a2326c0157a82040f8e04b474f4899c3da|2026-10-20
+652|agent0|agent0|https://github.com/xudafeng/agent0|2026-09-18T18:58:38Z|index-addition|3eb4d8b31fa1c0b3ba785c0c773e33bc13f30f65|2026-10-20
+653|evidenceloom|Evidence Loom|https://github.com/simonguo/evidenceloom|2026-07-22T08:01:46Z|index-addition|de30bd4262fe0198dcc349e318fb0c1f1f9fc410|2026-10-20
+654|cyber-ai-team|Cyber AI Team|https://github.com/Hyper-AI-Lab/cyber-ai-team|2026-07-08T07:48:37Z|index-addition|525401e40f34863cc7f4d3b053d437ce7709912f|2026-10-20
+655|forgedock|ForgeDock|https://github.com/RapierCraftStudios/ForgeDock|2026-06-04T14:57:20Z|index-addition|f5bfeeedf6baadd94aea1e6769f69abd45080016|2026-10-20
+656|openorbit|OpenOrbit|https://github.com/maneja81/OpenOrbit|2026-07-29T23:20:15Z|index-addition|2c30242310c3f2e8453b1116d657e65634e6973e|2026-10-20
+657|orch|orch|https://github.com/fbrubacher/orch|2026-08-24T14:53:46Z|index-addition|16960b40ed6293e27e4536bbd99d62989264a87e|2026-10-20
+658|sifra|SIFRA|https://github.com/atharva1407-sys/SIFRA-Agent-Orchestration-Multi-Agent-Runtime|2026-08-12T17:09:10Z|index-addition|6856b054ba67e4dc4ef499a46732eeed80b5ac68|2026-10-20
+659|multi-agent-orchestrator-rs|multi-agent-orchestrator-rs|https://github.com/formiat/multi-agent-orchestrator-rs|2026-05-09T17:43:59Z|index-addition|ea6c114a40c005256d125984b3d77cc758bdc8fe|2026-10-20
+660|pi-loop-studio-orchestra|pi-loop-studio-orchestra|https://github.com/LEO001020/pi-loop-studio-orchestra|2026-09-11T09:47:30Z|index-addition|0a6b65c63a0eb11f2e928e773de1774b2c7d5bd7|2026-10-20
+661|agentmesh-kamalesh404|AgentMesh|https://github.com/kamalesh404/AgentMesh|2026-08-24T15:56:29Z|index-addition|ed2b4764f95fcd23a2e7fa3a5a1dc5e69b5a04e5|2026-10-20
+662|oniroute-swarmagents|OniRoute SwarmAgents|https://github.com/AniruddhaDas1/OniRoute_SwarmAgents|2026-08-03T16:14:10Z|index-addition|c47d553ad2e1aa547cce000c095a9feda5434ee2|2026-10-20
+663|autonomous-cloud-workforce|Autonomous Cloud Workforce|https://github.com/Idkwhattonametsbro/autonomous-cloud-workforce|2026-08-15T12:12:07Z|index-addition|83d06d6dafef9f6d08e92c596d139515e987ae87|2026-10-20
+664|universal-agentic-os|Universal Agentic Engineering OS|https://github.com/3mar-baha/universal-agentic-os|2026-08-23T13:31:09Z|index-addition|04ee2b7cea82c87679b404771961f3cddafb4ef0|2026-10-20
+665|discoveryrsi|DiscoveryRSI|https://github.com/Gen-Verse/DiscoveryRSI|2026-10-15T04:31:33Z|index-addition|7389e0b58ae50486ab35aa3dcbfa2fa15fea1a91|2026-10-20
+666|orgrebase-oac|OrgRebase / OAC|https://github.com/bingjiezhu/OrgRebase|2026-08-16T16:26:07Z|index-addition|ef0785041b68bef13b4f5e0227c0e6d5f969046f|2026-10-21
+667|ateles|Ateles|https://github.com/markmhendrickson/ateles|2026-05-22T12:11:06Z|index-addition|516edbf0bf6a96654f69b8a797fd2998aa4983cb|2026-10-21
+668|politik|Politik|https://github.com/cordfuse/politik|2026-04-10T01:06:56Z|index-addition|c1fa7312c75599d72b187bf20088f51f5dda2247|2026-10-21
+669|maref|MAREF (Multi-Agent Recursive Evolution Framework)|https://github.com/maref-org/maref|2026-06-01T13:28:36Z|index-addition|35b1d8108887bf162711c2212b7a67d6e21d9342|2026-10-21
+670|crdd|CRDD (Context Repository-Driven Development)|https://github.com/qual-lab/CRDD|2026-07-15T11:03:48Z|index-addition|e9947d4f733c3c46b90ee9f78c70898d1920bae9|2026-10-21
+671|agentcharter|AgentCharter|https://github.com/moerasermax/AgentCharter|2026-04-27T02:40:16Z|index-addition|7eeaf65367ff8ce945ab485fe9b1e41b17f7f607|2026-10-21
+672|ai-native-developer-experience-join-the-team|AI-Native Developer Experience / join-the-team|https://github.com/jpantsjoha/ai-native-developer-experience|2026-02-03T17:10:51Z|index-addition|e93069b92735ba096abf662f2b9d95a0ebfd36f9|2026-10-21
+673|bough|Bough|https://github.com/andreylukin/bough|2026-06-18T13:42:59Z|index-addition|18d07fe115e6ca872273d40d7cedc0881af4561e|2026-10-21
+674|apogee|Apogee|https://github.com/airiclenz/apogee|2026-06-22T15:13:31Z|index-addition|9fafafb10853dff9eb8d88425d3cf846b7606fb4|2026-10-21
+675|rune|Rune|https://github.com/khang859/rune|2026-04-29T12:43:26Z|index-addition|afefbad9f8f4a7818a6defc4165f4a0c6aeacdad|2026-10-21
+676|kori|Kori|https://github.com/FacileStudio/kori|2026-08-23T22:35:49Z|index-addition|960e7cb242a64f271afefbe194cf10926db00eca|2026-10-21
+677|phi|Phi|https://github.com/pulseaiclub/phi|2026-08-03T03:16:48Z|index-addition|463c21cccffd4c8b2ee392f7567b094b8fd7b456|2026-10-21
+678|xin-code|Xin Code|https://github.com/xincode-ai/xin-code|2026-04-03T10:10:59Z|index-addition|c5a7969309f7286d1f513caf0821256d4036f4d7|2026-10-22
+679|quikagent|QuikAgent|https://github.com/shaneburrell/quikagent|2026-08-28T01:46:12Z|index-addition|d5851f84de2354f42b555367efaa339feaa46765|2026-10-22
+680|gopi|Gopi|https://github.com/cgund98/gopi|2026-09-25T05:35:39Z|index-addition|c5aaae8acc169c9c0a0d6c7a1a872074515cb485|2026-10-22
+681|zaino|Zaino|https://github.com/zenodea/zaino|2026-08-14T13:59:47Z|index-addition|f842bd0589471972bf680aaa35a8a6159eb8c8df|2026-10-22
+682|freebuff|Freebuff|https://github.com/CodebuffAI/freebuff|2024-07-09T21:21:56Z|index-addition|8ed5d3e5e58b6a7ea1351efcbaa967b2dc015073|2026-10-22
+683|tau|Tau|https://github.com/huggingface/tau|2026-06-11T16:33:44Z|index-addition|9fe6a719ac0bda3696e9fc8413643cfe9786c73c|2026-10-22
+684|rust-code|rust-code|https://github.com/fortunto2/rust-code|2026-03-05T01:11:30Z|index-addition|fcc91a93deb69fab3de2c96a32129cbd69beea72|2026-10-22
+685|g-rump|G-Rump|https://github.com/Aphrodine-wq/G-Rump|2026-02-22T00:03:03Z|index-addition|876766327171eed40df89ef1d58c8c9a475c8def|2026-10-22
+686|vtcode|VTCode|https://github.com/vinhnx/VTCode|2025-08-29T09:01:48Z|index-addition|dc32271158bec3c37b81ad7bf57157a801307517|2026-10-22
+687|zaly|zaly|https://github.com/folke/zaly|2026-04-17T15:40:26Z|index-addition|a568c033de6418e5a24193f41ae8335ce0ddb2b2|2026-10-22
+688|caveman-code|Caveman Code|https://github.com/JuliusBrussee/caveman-code|2026-04-08T13:20:38Z|index-addition|3a21be115c32aa27288c8ed6d860d9aa1b65d2c5|2026-10-22
+689|iteron|Iteron|https://github.com/Plantcore-AI/Iteron|2026-07-15T08:40:47Z|index-addition|c146d7128a827c517732381a2a9722196677b0bd|2026-10-22
+690|rook|Rook|https://github.com/martian56/rook|2026-07-03T09:37:36Z|index-addition|82d7b94231fbcd9ff280e223b2d14ddcaf72c6e0|2026-10-22
+691|chord|Chord|https://github.com/keakon/chord|2026-04-28T14:47:24Z|index-addition|2319ec34a2963f57e2f041ff82b1a6272435ee70|2026-10-22
+692|autocoderover|AutoCodeRover|https://github.com/AutoCodeRoverSG/auto-code-rover|2024-04-08T05:34:14Z|index-addition|585d3e639aeda58ef0b6a151dd1cc2721a94d267|2026-10-22
+693|coder|CodeR|https://github.com/NL2Code/CodeR|2024-06-01T03:21:27Z|index-addition|d63468344bc215bbabb8f0c1ba4af24897a946df|2026-10-22
+694|devon|Devon|https://github.com/entropy-research/Devon|2024-03-15T04:52:31Z|index-addition|8f68f1d7467161562d64138aefee7d26c7e68130|2026-10-22
+695|moatless-tools|Moatless Tools|https://github.com/aorwall/moatless-tools|2023-08-20T15:55:05Z|index-addition|011ead57a5c81664e9c45e07e1f50b17e695cc63|2026-10-22
+696|no-human|no_human|https://github.com/no-human-ai/no_human|2026-08-05T14:51:58Z|index-addition|5f99b7af3142bf9fc562bd35d127b852a99bc113|2026-10-22
+697|codeaf|CodeAF|https://github.com/Agent-Field/CodeAF|2026-08-05T16:00:07Z|index-addition|9258f70523791330bf5128fd5aed6c70a70f138f|2026-10-23
+698|gentle-shell|gentle-shell|https://github.com/Gentleman-Programming/gentle-shell|2026-05-10T10:11:33Z|index-addition|407404372516ac0e27fc63e22ed08344f3f64c90|2026-10-23
+699|cluxmate|CluxMate|https://github.com/r1c7/CluxMate|2026-08-25T09:22:53Z|index-addition|c3d5d84bbb6149ebdd2bd0ec7a8fa7817a984192|2026-10-23
+700|aadixc0de-rune|Rune|https://github.com/AadiXC0DE/Rune|2026-09-22T15:14:37Z|index-addition|538f8bdb96c926880628c102fdc2cd8c2d473fb1|2026-10-23
+701|termagent|TermAgent|https://github.com/whoops-1/termagent|2026-09-26T14:33:25Z|index-addition|33aa966551fcc2c050c0a213642d9966c3dd4a21|2026-10-23
+702|cast|cast|https://github.com/aa-blinov/cast|2026-07-01T15:14:12Z|index-addition|8eb5142ed05b2d835c4da64487b12aff4712c6c7|2026-10-23
+703|glm-code|GLM Code|https://github.com/MikuBlog/glm-code|2026-09-12T13:43:12Z|index-addition|77049c2e3c3b76b293445fbac6b536bf330bbcd9|2026-10-23
+704|ranapriyansh-agent-loop|agent-loop|https://github.com/RanaPriyansh/agent-loop|2026-08-29T17:19:00Z|index-addition|c4c5dcd35bf89a36b6b477f4d9cb66c4b838a4eb|2026-10-23
+705|scout|Scout|https://github.com/dairycow/scout|2026-08-22T04:15:04Z|index-addition|1c7b51f4b03f719bedaf6a81dcdf896f6f39f806|2026-10-23
+706|ada|Ada|https://github.com/black141312/ada|2026-06-28T16:39:38Z|index-addition|20c3dd8813ce82fc82c2b243094ea239502e029f|2026-10-23
+707|woopcode|Woopcode|https://github.com/mangit955/woop-code|2026-07-12T13:45:03Z|index-addition|e50bb87facdd8aa4e134da0cadfc361ac6d69ec3|2026-10-23
+708|nanocoder|Nanocoder|https://github.com/Nano-Collective/nanocoder|2025-07-30T12:54:15Z|index-addition|258a916ee5bff51564635100a71625b63fb99673|2026-10-23
+709|yottacode|yottacode|https://github.com/yottadynamics/yottacode|2026-05-10T17:56:45Z|index-addition|11ffd5884a2827636d54b14c0d60d53c9c93c5d8|2026-10-23
+710|keen-code|Keen Code|https://github.com/mochow13/keen-code|2026-02-16T00:49:00Z|index-addition|8a3d495975ba5d90a6a86a9635b4478a346436bc|2026-10-23
+711|stemcode|StemCode|https://github.com/rizwan3d/StemCode|2026-04-18T21:26:42Z|index-addition|8e52bb02310b91337bf6eb88e163fc65acb059f8|2026-10-23
+712|orca-code|Orca Code|https://github.com/Nethyric/orca-code|2026-09-16T12:53:19Z|index-addition|953c73b6d14cf50b2229302acb64df59561c235f|2026-10-23
+713|arkex|arkex|https://github.com/attrition-tech/arkex|2026-09-24T18:10:34Z|index-addition|0c4f2b17cc9d8593e5f378bdf6d32263bc72a9d8|2026-10-23
+714|alisio|Alisio|https://github.com/GustavoGutierrez/alisio|2026-09-26T03:15:16Z|index-addition|4a3c9c21b9e005f7bf8ebcd256bee5de60dc2e48|2026-10-23
+715|karmx|karmX|https://github.com/KarmSakha/karmx-agent|2026-09-16T06:36:57Z|index-addition|34a1f940e185db7dbfedba87be8206705e79b89d|2026-10-23
+716|likecc|LikeCC|https://github.com/KNIGHT15235/likecc|2026-09-22T08:20:00Z|index-addition|4a9b77d281646385bf48fd85b8a03c4d28bbee23|2026-10-23
+717|k-cli|K-CLI|https://github.com/krishivjoshi219-collab/K-Cli|2026-08-14T12:38:39Z|index-addition|2f375d94ba445cdf51d3fb2bbfcc49f12f36ff89|2026-10-23
+718|cortexterm|CortexTerm|https://github.com/Toge-1/CortexTerm|2026-09-05T11:13:00Z|index-addition|6105b9ea5ac3241fd29fed8ae4033faa910a5aea|2026-10-23
+719|polycode|polycode|https://github.com/gasantiago16/polycode|2026-06-16T15:31:39Z|index-addition|ed4b4be63921261534ac932817e863399274a888|2026-10-23
+720|sangxia-ai|Sangxia.ai|https://github.com/EthanYin-0701/sangxia-ai|2026-09-22T09:38:38Z|index-addition|f38f484d8c7f15f6937d5da553d9c25ef1953daf|2026-10-23
+721|yagent|Yagent|https://github.com/Mechres/Yagent|2026-08-11T07:51:57Z|index-addition|14d2999bf2abb280645fcafe2f15552ad9e49922|2026-10-23
+722|sanook-cli|Sanook CLI|https://github.com/Sir-chawakorn/sanook-cli|2026-06-13T16:59:37Z|index-addition|c7bbede1823b68f4c48959dc34d864a5404762c8|2026-10-23
+723|tesseractcli-agent|TesseractCLI-Agent|https://github.com/tesseractai-lab/TesseractCLI-Agent|2026-06-10T14:01:40Z|index-addition|2ad0d2f5874034fa74797bb95737091748e01372|2026-10-23
+724|mini-code-agent|Mini-Code-Agent|https://github.com/ccxxxyy/mini-code-agent|2026-07-23T07:33:22Z|index-addition|ee8c4339b0dd04088377f0c27e04abc1bf9904b9|2026-10-23
+725|neil-agent|Neil-Agent|https://github.com/zyohhh/Neil-Agent|2026-07-13T13:31:46Z|index-addition|ae4919fe88b9da9f072697221f09cf081bb42d3f|2026-10-23
+726|picode|picode|https://github.com/n3sRan/picode|2026-09-01T13:06:40Z|index-addition|b66917691341dcca05f571ed7220afd601aeeee5|2026-10-23
+727|whipcode|WhipCode|https://github.com/context-labs/whip|2026-08-20T22:57:11Z|index-addition|801b3a4f9412356cf36934701bce67a1fe30f6bb|2026-10-23
+728|microcodex|MicroCodex|https://github.com/paoloanzn/microcodex|2026-07-30T21:01:29Z|index-addition|8bd0f40d523f53b572a80c6540007b46a365f038|2026-10-23
+729|strike|Strike|https://github.com/jonathanung/strike|2026-07-23T21:58:27Z|index-addition|0191bb896b5a1969c5b7b784597ed891b814234a|2026-10-23
+730|codej|CodeJ|https://github.com/liumaishenjian/codej|2026-07-27T15:05:03Z|index-addition|e51e6b5062fbab46881137342a2bff84bfc05645|2026-10-23
+731|xeyo|XEYO|https://github.com/Gurp-S/XEYO|2026-09-07T13:38:34Z|index-addition|5a41ffb430549e6871e09f81be26f41299b423d8|2026-10-23
+732|aura-code|Aura Code|https://github.com/DusanCar-sudo/aura-code|2026-07-13T15:38:40Z|index-addition|6fa7733b34ead5458fbf865efe7e2769c57377c3|2026-10-23
+733|ti|ti|https://github.com/tmjwjx/ti|2026-08-02T10:36:11Z|index-addition|68cd5bceff33aef1dd95fddc8ad955557481a162|2026-10-24
+734|mocode|MoCode|https://github.com/wanxunyang/mocode|2026-06-26T10:27:13Z|index-addition|b6cb603a541e10862005c046fcdaea45a5e70f47|2026-10-24
+735|coding|CODING|https://github.com/Guo-Yixin/coding-agent|2026-09-19T12:20:32Z|index-addition|1af81bc01090ed7c9ff59c59974ae5537cb640fa|2026-10-24
+736|codewhip|CodeWhip|https://github.com/hasitpbhatt/codewhip|2026-09-11T09:31:49Z|index-addition|be51da68db85096e9fa0455777e3ed89985df756|2026-10-24
+737|earshot|earshot|https://github.com/rishabhguptajs/earshot|2026-09-03T11:36:55Z|index-addition|5c7f2569631a21961e637e1d57165a9e02db9f4d|2026-10-24
+738|drinky|Drinky|https://github.com/clebert/drinky|2026-08-21T21:29:11Z|index-addition|868f50c2604a5619238c6235cd63820d9c724c38|2026-10-24
+739|ucode|ucode|https://github.com/sppideey/ucode-agent|2026-09-10T14:59:00Z|index-addition|be41840d1219ea45490ac8c61ba84fa48d3119a6|2026-10-24
+740|hand|Hand|https://github.com/sausheong/hand|2026-09-07T01:11:13Z|index-addition|201bda7bf531e8622d9f2a06f82237619371dbc0|2026-10-24
+741|cox|cox|https://github.com/listepo/cox|2026-09-02T09:20:30Z|index-addition|d4eb49f1f283f95d233785c452e3be8ea28cb5eb|2026-10-24
+742|ambient-cli|Ambient CLI|https://github.com/AmbientCrypto/ambient-cli|2026-09-26T05:28:32Z|index-addition|46dfd8aada3eb73f4446b6b2e3c34c6b3c7a68b9|2026-10-24
+743|rohanasudani-termagent|TermAgent|https://github.com/Rohanasudani/terminal-coding-agent|2026-09-03T20:03:26Z|index-addition|707fa15455d34e87fb30d929669f3b1b9a9f22e0|2026-10-24
+744|swarms-code|Swarms Code|https://github.com/The-Swarm-Corporation/swarms-code|2026-10-13T13:59:35Z|index-addition|eb00b2a5a84d0a07461e0d264d9727b6367555b0|2026-10-24
+745|davecode|DaveCode|https://github.com/DMRLZZ/DaveCode|2026-10-06T18:03:08Z|index-addition|271910253a005845174c2410dc15675877a9883e|2026-10-24
+746|open-agent-harness|open-agent-harness|https://github.com/KenSuh/open-agent-harness|2026-10-22T22:55:57Z|index-addition|a74fae79eee54fe5b095224d7c451e762e3b6554|2026-10-24
+747|durable-harness|durable-harness|https://github.com/vercel-labs/durable-harness|2026-10-16T04:54:47Z|index-addition|ea8aa4060cf4fb8cd39737ce8ab21c4e0f40c741|2026-10-24
+748|workbench|Workbench|https://github.com/proactive-agent/workbench|2026-10-05T12:32:42Z|index-addition|4dbda41ac47809ce74ebc39408183c428ec55436|2026-10-24
+749|harness-cli|Harness² CLI|https://github.com/3ae3ae/harness2-cli|2026-10-19T10:37:43Z|index-addition|0c811344a4edfe34960b2fc8f286369d7e81fb27|2026-10-24
+750|autoresearchlab|AutoResearchLab|https://github.com/TaewiKim/autoresearchlab|2026-10-19T01:29:50Z|index-addition|bd70a67aafa172a4e7c5a3f4477d6e438cfeb0d8|2026-10-24
+751|knowwork|KnowWork|https://github.com/knowflow-ai/KnowWork|2026-10-21T10:02:26Z|index-addition|83c763e4fe2d63cd59e0344268afa94321d35585|2026-10-24
+752|openbots|OpenBots|https://github.com/abcampbel/open-bots|2026-10-20T21:35:14Z|index-addition|030b9e58b9df6d8b72588312a702b39ccce78723|2026-10-24
+753|agenticseek|AgenticSeek|https://github.com/Fosowl/agenticSeek|2025-02-19T18:03:06Z|index-addition|4f5f924c1eb326b4163d3bf942954dcc7dd7875b|2026-10-24
+754|phone-harness|Phone Harness|https://github.com/ShawnPana/phone-harness|2026-08-07T22:28:53Z|index-addition|a80f8845e125269545bbf462967fe7b620691422|2026-10-24
+755|routa|Routa|https://github.com/phodal/routa|2026-02-16T01:38:48Z|index-addition|9dc7b7be8fa92b760f6ebf0ac7f8b44db1b4dc34|2026-10-24
+756|edict|Edict|https://github.com/cft0808/edict|2026-02-23T14:35:04Z|index-addition|14a207557719c046af0f993a7bff1cc5a5015b33|2026-10-24
+757|ownpilot|OwnPilot|https://github.com/ownpilot/OwnPilot|2026-01-28T11:04:14Z|index-addition|eb4c27f29d4d12778621a83e49cd673cd8b62239|2026-10-24
+758|repository-harness|Repository Harness|https://github.com/hoangnb24/repository-harness|2026-05-05T10:02:30Z|index-addition|485fd4062be1c71b27c1c9e5585ac4cd2faa7e06|2026-10-24
+759|pi-multi-agent|Pi-Multi-Agent|https://github.com/jwangkun/Pi-Multi-Agent|2026-05-30T05:59:11Z|index-addition|d2fef0f30a762ec04eff9d8dde6cd406648955bc|2026-10-25
+760|live-swe-agent|Live-SWE-agent|https://github.com/OpenAutoCoder/live-swe-agent|2025-11-13T23:31:03Z|index-addition|8d7dd8634580d1e09320b4c27d70380bc9ae74a8|2026-10-25
+761|kode-sdk|KODE SDK|https://github.com/shareAI-lab/kode-agent-sdk|2025-10-05T08:50:37Z|index-addition|2596118805d8968c7e33cc437e440721833e9689|2026-10-25
+762|langroid|Langroid|https://github.com/langroid/langroid|2023-04-16T20:47:28Z|index-addition|1e0f5ab7d9d589d79928c39ed147ca8a2bd6a590|2026-10-25
+763|bub|Bub|https://github.com/bubbuild/bub|2025-07-13T06:16:21Z|index-addition|71d7dbf82f9e7145aabf53ab562c1d376bb3e0e2|2026-10-25
+764|boop|Boop|https://github.com/raroque/boop-agent|2026-04-14T20:58:38Z|index-addition|31979130b1371acd9defbea115279a06c63c1fb4|2026-10-25
+765|argue|argue|https://github.com/onevcat/argue|2026-04-06T16:05:28Z|index-addition|7939e67c8479aa3b9f5d070f5e7feff8b90f876d|2026-10-25
+766|codemachine-cli|CodeMachine CLI|https://github.com/moazbuilds/CodeMachine-CLI|2025-09-28T15:28:47Z|index-addition|572def63eb808e95b18ccf6c69a13d7a13fe06fd|2026-10-25
+767|ai-coding-agents-orchestrator|AI Coding Agents Orchestrator|https://github.com/Open-Makers/ai-coding-agents-orchestrator|2026-02-09T10:47:16Z|index-addition|1c1185c6f323bf3475c3847e38245276852ebc5e|2026-10-25
+768|kimchi|Kimchi|https://github.com/getkimchi/kimchi|2026-04-07T16:44:41Z|index-addition|65dfefb12a177e60942dc8fde87eeabe02d006af|2026-10-25
+769|opencode-agent-orchestration-kit|OpenCode Agent Orchestration Kit|https://github.com/jcarlosrodicio/opencode-agent-orchestration-kit|2026-04-30T09:01:47Z|index-addition|a0b1b7869368576803c58b834707c907d62d273a|2026-10-26
+770|karimo|KARIMO|https://github.com/opensesh/KARIMO|2026-02-15T21:07:33Z|index-addition|305abbe8d7a86d01023913cd12072cd83e937f52|2026-10-26
+771|veritas-kanban|Veritas Kanban|https://github.com/BradGroux/veritas-kanban|2026-01-26T08:35:20Z|index-addition|1d2d45e770690046f934ec0cb038bf117a37d233|2026-10-26
+772|agetor|Agetor|https://github.com/alamops/agetor|2026-05-16T06:16:02Z|index-addition|c5cf1a2d431f2891506a26010695289a1b6c46ae|2026-10-26
+773|harness-for-codex|Harness for Codex|https://github.com/revfactory/codex-harness|2026-09-07T03:32:55Z|index-addition|80f8217b5b6d3f220a31f05f9c0adaf09dac40f4|2026-10-26
+774|rustcode|RustCode|https://github.com/LHagfoss/rustcode|2026-07-06T08:53:35Z|index-addition|5906f5c870c979a3d710dde5b7d2748aaff5d442|2026-10-26
+775|agent-harness-ar27111994|Agent Harness (ar27111994)|https://github.com/ar27111994/agent-harness|2026-04-10T20:10:49Z|index-addition|79e4db95dcf54e7c74a41b070f08843b760ac10a|2026-10-26
+776|learn-claude-code-rs|learn-claude-code-rs|https://github.com/wulawulu/learn-claude-code-rs|2026-04-08T12:45:05Z|index-addition|2981fc1b6ec3c45843d89412292b6b15505665e3|2026-10-26
+777|onecli|OneCLI|https://github.com/onecli/onecli|2026-03-08T10:38:52Z|index-addition|6eaf8780f6310587ae86906eb9573ab531e92c12|2026-10-26
+778|learnharness|LearnHarness|https://github.com/amosblomqvist/learnharness|2026-10-16T19:35:33Z|index-addition|3dc88472eea41eed0d5e5f29c2f16f8d063c415b|2026-10-26
+779|bridle|Bridle|https://github.com/neiii/bridle|2025-12-27T19:02:08Z|index-addition|b46d66828b7c5fdb45698283baecbd7d6dcc13d3|2026-10-26
+780|apodex-agentharness|Apodex AgentHarness|https://github.com/ApodexAI/AgentHarness|2026-06-07T13:39:42Z|index-addition|7cc9e3bfca12ec44930073f20ee3f0732a7950da|2026-10-26
+781|harness-zero|Harness-Zero|https://github.com/metaevo-ai/harness-zero|2026-09-20T15:56:50Z|index-addition|8697d54462e45caaa239b0a999acacd36399435b|2026-10-26
+782|macos-harness|macOS Harness|https://github.com/browser-use/macos-harness|2026-08-17T00:22:20Z|index-addition|43d9edf8286153482348b15f7d8c22d9e38f6c6b|2026-10-26
+783|codely-agent-harness|Codely Agent Harness|https://github.com/CodelyTV/agent-harness|2026-04-07T12:59:16Z|index-addition|57090a7301d15722b8885570e239bdd3e719a835|2026-10-26
+784|crewctl|CrewCtl|https://github.com/omergocmen/CrewCtl|2026-07-09T14:57:08Z|index-addition|834c399cf28a9e83e7e47f81544ed52dfbeb92cc|2026-10-26
+785|deepresearch-agent-harness|DeepResearch Agent Harness|https://github.com/SichengLong26/deepresearch_agent_harness|2026-08-15T17:01:20Z|index-addition|4c98d6e144fde5bc28c821e6ee2c3b980eecc9a0|2026-10-26
+786|savant-code|Savant-Code|https://github.com/savant0x/savant-code|2026-07-17T18:28:38Z|index-addition|dbe8b40559e7a455db21b904e512f96b454bdab3|2026-10-26
+787|hrn|hrn|https://github.com/cristiangirlea/harness|2026-09-18T22:32:16Z|index-addition|16d27aea0d7276d411fa1e93d2208b66f4fa39e0|2026-10-26
+788|dtadpole-heddle|Heddle|https://github.com/dtadpole/heddle|2026-10-11T09:03:56Z|index-addition|6ae7e8dd80931c69946b3f1d75d523c77a99252d|2026-10-26
+789|independum|Independum|https://github.com/radenadam/independum|2026-10-24T07:55:41Z|index-addition|e556a8d48900609d1203d9374375ea6503177d9f|2026-10-26
+790|sci-harness|Sci-Harness|https://github.com/Nag681/sci-harness|2026-10-26T14:55:49Z|index-addition|e241a6e930788498d87e7cc3172fe63cf6dd486c|2026-10-26
+791|setup-ai-core|setup-ai-core|https://github.com/kartalbas/setup-ai-core|2026-09-19T00:12:40Z|index-addition|9c78c081d8d49745ef0566f850e6cc3f83677574|2026-10-26
+792|agentflow-venkatapgummadi|AgentFlow (venkatapgummadi)|https://github.com/venkatapgummadi/agentflow|2026-04-11T16:28:29Z|index-addition|81c07248082130f6528e335b24be0f1d85c8a1f6|2026-10-26
+793|masfactory|MASFactory|https://github.com/BUPT-GAMMA/MASFactory|2026-02-14T14:39:04Z|index-addition|7e5beb2e5a2093963ee9a5babfffc2cc22784f45|2026-10-26
+794|teaql-agent-kit|TeaQL Agent Kit|https://github.com/teaql/teaql-agent-kit|2018-12-17T18:07:12Z|index-addition|270baae75b4482ed51c45d44b5777930451cda03|2026-10-26
+795|trellis|Trellis|https://github.com/mindfold-ai/Trellis|2026-01-26T11:49:10Z|index-addition|f089cb3286071199e84118dee86b6d76aab032f1|2026-10-26
+796|pi-desktop|PI-Desktop|https://github.com/vastsa/PI-Desktop|2023-03-22T14:23:39Z|index-addition|5aa253883c4e34fd65d31c434256d424c352bf0b|2026-10-26
+797|manyhands|Manyhands|https://github.com/mjoneill/manyhands|2026-07-26T13:32:36Z|manual-discovery|94010f1227d03152f6d745f7da2fd89ef06d0a96|2026-10-27
+798|ylva|Ylva|https://github.com/manuel-koch/ylva|2026-08-07T10:37:36Z|manual-discovery|f1275d3dbb4e055798b53033f483e59d34c978d8|2026-10-27
+799|pi-rust|pi-rust|https://github.com/yannelli/pi-rust|2026-10-12T19:05:01Z|manual-discovery|965fdef64353849da37ad7b9e419cdb5fe8bfacd|2026-10-27
+800|ferrule|Ferrule|https://github.com/maximarhipkin/ferrule|2026-09-23T14:51:17Z|manual-discovery|24023deffa325405db3f260a5a03d736976fa1b0|2026-10-27
+801|braid|Braid|https://github.com/Epsirom/braid|2026-09-14T05:51:06Z|manual-discovery|993b3a61941401695698eff8ccc64d4da61c350a|2026-10-27
+802|kandev|Kandev|https://github.com/kdlbs/kandev|2026-01-09T23:26:53Z|manual-discovery|a2e13dcf5584e3462ea995791e245177249a9845|2026-10-27
+803|meldwork|Meldwork|https://github.com/Ryder-Sun/Meldwork|2026-07-29T13:58:20Z|manual-discovery|4c522c0997035af8b931e5420f48b3edc3177a05|2026-10-27
+804|agenticx|AgenticX|https://github.com/DemonDamon/AgenticX|2024-03-15T06:11:32Z|manual-discovery|582c9d00bfb23efe6f7e588c3a5edfce570729bf|2026-10-27
+805|clutch|Clutch|https://github.com/fancy1108/Clutch|2026-06-21T16:52:30Z|manual-discovery|d4d23af46e871a663886743535956d5c331313db|2026-10-27
+806|cleo|CLEO|https://github.com/kryptobaseddev/cleo|2025-12-06T18:15:36Z|manual-discovery|84af0f9becd7b0f1279587cf3c85c793b76a5686|2026-10-27
+807|bise|bise|https://github.com/gvergnaud/bise|2026-09-25T15:07:25Z|manual-discovery|2a0cf0caf75cb17e9b6ce40e90bab517e963e425|2026-10-27
+808|macher-agent|macher-agent|https://github.com/elij/macher-agent|2026-05-04T10:20:33Z|manual-discovery|f60786359a175d6c7f0c56ec3faeb74ae2bda22d|2026-10-27
+809|meerkat|Meerkat|https://github.com/lukacf/meerkat|2026-01-22T12:38:43Z|manual-discovery|ae0517cc7721377c2cf0a58972bdd29cb7f4fbdc|2026-10-27
+810|kuafu|Kuafu|https://github.com/DoSomeForFun/kuafu|2026-02-17T08:54:18Z|manual-discovery|0628a879bb2ca24be9142ef32c49ab7aab8520bf|2026-10-27
+811|anima-sdk|anima_sdk|https://github.com/Rai220/anima_sdk|2026-04-29T15:25:54Z|manual-discovery|b6451ef44d2f97959fe7bfaab32c27907c9ddd77|2026-10-27
+812|cc-mini|cc-mini|https://github.com/e10nMa2k/cc-mini|2026-03-31T10:52:39Z|manual-discovery|73c5bc563093b650ea8754bf9101a7507d8328a8|2026-10-27
+813|mini-ai-harness|mini-ai-harness|https://github.com/TejasQ/basically-ai-harness|2026-04-09T10:14:41Z|manual-discovery|ea40e4dec975e6a0c56412bf8217581a1761329c|2026-10-27
+814|q-agent-harness|q-agent-harness|https://github.com/kju4q/q-agent-harness|2026-05-29T18:20:29Z|manual-discovery|37903fc742420f56e9568c6b45c9b89035a49139|2026-10-27
+815|oh-my-hermes|Oh My Hermes|https://github.com/witt3rd/oh-my-hermes|2026-04-07T15:33:04Z|manual-discovery|3b06e33ae67b202b342989b484f08143e65e250d|2026-10-27
+816|agent-starter-kit|Agent Starter Kit|https://github.com/ntorga/agent-starter-kit|2026-03-04T15:05:37Z|manual-discovery|851e942ad94f98819cfe550da99c033444c10397|2026-10-27
+817|autono|Autono|https://github.com/vortezwohl/Autono|2024-10-25T04:18:55Z|manual-discovery|ebc66d3d9cd5c2a802af8b531af67a1b70c56a63|2026-10-27
+818|mi|mi|https://github.com/pegov/mi|2026-09-15T20:19:48Z|manual-discovery|858f24223a194f6a1709e821a63eb72a3e716f32|2026-10-27
+819|agent-rokartur|agent (rokartur)|https://github.com/rokartur/agent|2026-10-14T16:57:22Z|manual-discovery|f02a473edd8a08368876e45a641f8ed8c2a4c85d|2026-10-27
+820|snow|Snow|https://github.com/elmissouri16/snow-core|2026-08-09T21:50:04Z|manual-discovery|631586d013897a85c0c1f79830204af7822e60b0|2026-10-27
+821|fiber|Fiber|https://github.com/aakshintala/fiber|2026-09-20T23:30:14Z|manual-discovery|61af2a84f70a2ece2b6cf8f73a8fa70116360da7|2026-10-27
+822|taurus-ai-shell|Taurus AI Shell|https://github.com/Lukeus/taurus|2026-08-10T18:58:15Z|manual-discovery|b643754200a241299bb6c3bac7e9dd8237e1da8d|2026-10-27
+823|swarms-rust|Swarms Rust|https://github.com/The-Swarm-Corporation/swarms-rs|2024-08-29T03:05:39Z|manual-discovery|ee1e74cb6e2c94775db88dddb311f2235e3fe9e3|2026-10-27
+824|agent-of-empires|Agent of Empires|https://github.com/agent-of-empires/agent-of-empires|2026-01-09T17:23:31Z|manual-discovery|81d4672a846798d0a9b02183d9dce83ea6bf6917|2026-10-27
+825|coderrr|Coderrr|https://github.com/Akash-nath29/Coderrr|2025-10-29T20:34:32Z|manual-discovery|933dd35a6f35fbb54f3e8a80a75356af9c0ff7f1|2026-10-27
+826|linear-coding-agent-harness|Linear Coding Agent Harness|https://github.com/coleam00/Linear-Coding-Agent-Harness|2025-12-07T16:58:04Z|manual-discovery|c37dc096993011cb0cc48a0afab176cd9c8f2375|2026-10-27
+827|agent-harness-kit|Agent Harness Kit|https://github.com/enmanuelmag/agent-harness-kit|2026-05-04T20:26:43Z|manual-discovery|25edd77efd4e046bfc8fd232c406759f2b48caef|2026-10-27
+828|kimi-code-cli|Kimi Code CLI|https://github.com/MoonshotAI/kimi-code|2026-05-22T08:02:03Z|manual-discovery|68a283894163204e93b072cef20db164015a5cad|2026-10-27
+829|agent-cli|Agent CLI|https://github.com/basnijholt/agent-cli|2025-06-25T16:35:10Z|manual-discovery|554344e6ed5266bcc2a7b1461d4c84744ff5e0af|2026-10-27
+830|pan-agent|Pan Agent|https://github.com/pym96/Pan-agent|2026-08-11T11:26:58Z|manual-discovery|6040fcadde20e2628ba18550848f3bb2c725e68e|2026-10-27
+831|show-harness|Show-Harness|https://github.com/showlab/Show-Harness|2026-09-07T08:58:08Z|manual-discovery|6ad77dbc6180e973dff8148ffcca6c085580cea2|2026-10-28
+832|agnes-harness|Agnes Harness|https://github.com/AgnesAI-Labs/agnes-harness|2026-09-22T17:18:54Z|manual-discovery|98bc11572ba162bcdf6ce2b29612a44508faf951|2026-10-28
+833|codemowers-agent|Codemowers Agent|https://github.com/codemowers/agent|2026-10-12T15:00:42Z|manual-discovery|d056e1414b3e2e6f0f2c387bdab2c540bd26730d|2026-10-28
+834|agentaps|Agentaps|https://github.com/cachix/agentaps|2026-09-24T17:55:34Z|manual-discovery|1dbaeeea88f446a2fdaf633dc00e7a344351d05a|2026-10-28
+835|deepseek-bot|deepseek-bot|https://github.com/rlaope/deepseek-bot|2026-10-06T08:44:20Z|manual-discovery|d247b0c9e8c4c7c07a7e8b113077fdc0353e5247|2026-10-28
+836|oswald|OSWALD|https://github.com/Oswald-Agent/Oswald|2026-10-07T11:31:23Z|manual-discovery|5a2d6103c4c48735a909fd5ee78b0362fcbee993|2026-10-28
+837|agentforeman|AgentForeman|https://github.com/kumizeod/AgentForeman|2026-10-19T13:39:42Z|manual-discovery|634f9c0906f133fc577d6291c29b8f8cfd6af02a|2026-10-28
+838|octop-harness|Octop Harness|https://github.com/TencentCloud/octop-harness|2026-09-24T03:56:58Z|manual-discovery|68b5423bb80ecef7fca57ba5a37d9a2bdcbf12d2|2026-10-28
+839|openorc|OpenOrc|https://github.com/davejj1530/openorc|2026-09-28T04:09:07Z|manual-discovery|85bf1c5e4c81000911d8a5a90e23dbb7cf869283|2026-10-28
+840|bruw-conductor|Conductor|https://github.com/bruw/workflow-conductor|2026-10-12T12:24:27Z|manual-discovery|16076f7517bf13b3c5b7e492c3f6c5df800be871|2026-10-28
+841|pi-herdsman|Pi Herdsman|https://github.com/boadij/pi-herdsman|2026-09-07T10:28:10Z|manual-discovery|2b78e1b7b4a62240f7be881ab066be4cefbee612|2026-10-28
+842|pragmatic-orchestration|Pragmatic Orchestration|https://github.com/CodeAlive-AI/pragmatic-orchestration|2026-09-17T12:44:49Z|manual-discovery|cc829d908822978fe7fce4670967525ea3a9a267|2026-10-28
+843|coding-orchestrator|Coding Orchestrator|https://github.com/davesheffer/coding-orchestrator|2026-09-22T02:56:09Z|manual-discovery|dca682d7a1bc99c6b83508ad03186b2015085e8a|2026-10-28
+844|metamorph|Metamorph|https://github.com/yohanvillarp/metamorph|2026-09-04T20:55:22Z|manual-discovery|8871b937a4e6d0f6f5f9f08b4ca1e801fd98196c|2026-10-28
+845|steepy-apex|Steepy Apex|https://github.com/steepy-it/steepy-apex|2026-09-17T07:39:36Z|manual-discovery|7283b7940e6ec97ec739a28b6de1525d2891bdb4|2026-10-28
+846|raw-cli|Raw CLI|https://github.com/lploc94/raw-cli|2026-09-25T16:18:09Z|manual-discovery|378610653e2ab369f78c4de24d4828de795bfae8|2026-10-28
+847|agent-foundation|Agent Foundation|https://github.com/converge-ai-labs/agent-foundation|2026-08-18T12:44:56Z|manual-discovery|19bef266e239bf42adf258159b6f52195daa4d01|2026-10-28
+848|jevagentharness|JevAgentHarness|https://github.com/JevAgentHarness/JevAgentHarness|2026-10-15T06:46:31Z|manual-discovery|f2932199e1ef1d9f089b51d39430c87be0f560b5|2026-10-28
+849|dsh-flow|dsh-flow|https://github.com/rootkiller6788/dsh-flow|2026-09-12T15:08:16Z|manual-discovery|d11ad4f04400fda9c58cf2b9b5a11fa971818eed|2026-10-28
+850|agent-harness-csharp|Agent Harness CSharp|https://github.com/jackhuclan/harness_demo|2026-10-29T00:45:28Z|manual-discovery|a56e1f8230ed8415d079306602962bb90a79fa03|2026-10-29
+851|pwshharness|PwshHarness|https://github.com/josh-j/pwsh-harness|2026-10-09T13:53:50Z|manual-discovery|e56e989bbd68d1e6a1138c3755d6c76266700a78|2026-10-29
+852|tantra|tantra|https://github.com/malayh/tantra|2026-08-08T06:12:48Z|manual-discovery|779bf82b073bc5121bb70f45b36dab1ae1c05fd8|2026-10-29
+853|ralph-orchestrator|Ralph Orchestrator|https://github.com/mikeyobrien/ralph-orchestrator|2025-09-07T18:17:13Z|manual-discovery|b5789dfbb25bd4aa65ce565c756d95acc8c42f76|2026-10-29
+854|evot|Evot|https://github.com/evotai/evot|2026-03-09T02:44:24Z|manual-discovery|011af29261930f1589c1ded6f8ca5793e271b83a|2026-10-29
+855|kata-symphony|Kata Symphony|https://github.com/gannonh/kata-symphony|2026-02-26T13:41:23Z|manual-discovery|e7c160f5e4d485fdfb6d79296f56d36c8872b2a9|2026-10-29
+856|histh|Histh|https://github.com/ayandexyz/Honey-I-Shrunk-the-Harness|2026-09-17T06:06:32Z|manual-discovery|f2aff641e55c2e6bb8c55a8fb82b67bdf2addd1a|2026-10-29
+857|20x|20x|https://github.com/peakflo/20x|2026-02-07T08:48:56Z|manual-discovery|168693be23965f2e5cc8f15c32093544234c6d01|2026-10-29
+858|opencode-orchestrator|OpenCode Orchestrator|https://github.com/agnusdei1207/opencode-orchestrator|2026-01-13T01:25:07Z|manual-discovery|fdba1b1eea1e78d27aa733a421beaa61ad0bb8a2|2026-10-29
+859|ai-maestro|AI Maestro|https://github.com/23blocks-OS/ai-maestro|2025-10-10T00:17:03Z|manual-discovery|6c8a5927d66637855c2a31d1b54f92abc9b9e165|2026-10-29
+860|ax-ecosystem|AX ecosystem|https://github.com/3-lines-studio/ax|2026-08-19T22:23:21Z|manual-discovery|166905e4953f011a2c930abb18ca420d6340e4d1|2026-10-29
+861|qujck-agent-harness|agent-harness|https://github.com/qujck/harness|2026-05-29T09:17:08Z|manual-discovery|9a2fc16d1cc26070114ae6e908107cf211e0c99e|2026-10-29
+862|cire-harness|cire-harness|https://github.com/fathdemr/cire-harness|2026-10-22T14:18:51Z|manual-discovery|e9fa8adc673ea32783e84ad84769f57bac6ff3fa|2026-10-29
+863|carry|Carry|https://github.com/wiggzz/carry|2026-08-14T04:02:15Z|manual-discovery|fd293547416818edd90a9667c31bd05498889569|2026-10-29
+864|super-pi-beam|Super-Pi-BEAM|https://github.com/oleksandr/super-pi-beam|2026-10-29T08:37:24Z|manual-discovery|03c6afd6d8250eaeb4ebca039290f95a9ab73227|2026-10-29
+865|twaldin-harness|twaldin/harness|https://github.com/twaldin/harness|2026-04-18T08:23:16Z|manual-discovery|f75dee4fd8f64d9357fb2862741f87ddb313250d|2026-10-29
+866|techjarves-mobile-harness|techjarves/Mobile-Harness|https://github.com/techjarves/Mobile-Harness|2026-08-20T11:55:29Z|manual-discovery|96b1da08d03af4f2d63970a3794c7fda068948c4|2026-10-29
+867|thinharness|ThinHarness|https://github.com/ryanbbrown/thinharness|2026-05-01T15:32:17Z|manual-discovery|b1d82f05567097e335f88dd974f207189c06db57|2026-10-29
+868|pi-agent-core-python|pi-agent-core (Python)|https://github.com/Huvinesh-Rajendran-12/pi-agent-core|2026-02-15T11:22:10Z|manual-discovery|f541b859d4a8e6d1f7415a671024bd4e22b1025d|2026-10-29
+869|agent-harness-from-scratch|agent-harness-from-scratch|https://github.com/sudhanshu-shivam-dev/agent-harness-from-scratch|2026-06-16T08:13:11Z|manual-discovery|2b5e810d1605fe416118bca88d9fcc006813a7a6|2026-10-29
+870|harnessclaw-harnessclaw|harnessclaw/harnessclaw|https://github.com/harnessclaw/harnessclaw|2026-04-12T13:52:01Z|manual-discovery|44d01c1fa2193d1d4f479327cc15cf1bec09851c|2026-10-29
+871|hamroh|Hamroh|https://github.com/Rustam-Z/hamroh|2026-04-11T18:22:10Z|manual-discovery|0970d3a3dc8ff50970998515afe4ef79510f397e|2026-10-29
+872|s1n6h-pentest-harness|S1N6H/pentest-harness|https://github.com/S1N6H/pentest-harness|2026-08-26T04:57:19Z|manual-discovery|4638f38082bdf37cea03ad151905c4bb8662f6e9|2026-10-29
+873|victrola|Victrola|https://github.com/haileyok/victrola|2026-02-08T05:51:58Z|manual-discovery|2bc6262cc7d12a61b6d8de68f3a16ceaec3ba5d7|2026-10-29
+874|chainreactors-cyber-harness|chainreactors/cyber-harness|https://github.com/chainreactors/cyber-harness|2026-05-07T13:46:47Z|manual-discovery|89f8af5ea2f478bf96eedc8f1b6ba8401ce28853|2026-10-29
+875|telos|Telos|https://github.com/nevinshine/telos-runtime|2026-01-29T18:48:06Z|manual-discovery|d430d61c9005f2ab5523ba2d41bdab574fcc314e|2026-10-29
+876|tardigrade|Tardigrade|https://github.com/clavia-labs/tardigrade|2026-08-13T16:52:14Z|manual-discovery|9ba13979e251f338a0f6c7baaf29f4f2d67a34d5|2026-10-29
+877|psai|PSAI|https://github.com/dfinke/PSAI|2024-04-14T12:16:09Z|manual-discovery|018a3304dc7d09ac90e78525f5181bee17edb5a1|2026-10-29
+878|ironcurtain|IronCurtain|https://github.com/provos/ironcurtain|2026-02-21T23:34:31Z|manual-discovery|d51a3467cbda6a2e94cf04e885e8ae1abdd0f6be|2026-10-29
+879|debroid|Debroid|https://github.com/PatilShreyas/debroid|2026-08-02T15:58:29Z|manual-discovery|b87f489bd02dcfb5c8c37fa2a4340847c9e48adb|2026-10-29
+880|optio|Optio|https://github.com/jonwiggins/optio|2026-03-19T19:50:11Z|manual-discovery|3163761c3a0974bbb290afea8d09ddc1a8e8ac7c|2026-10-29
+881|ever-works|Ever Works|https://github.com/ever-works/ever-works|2025-01-06T16:50:16Z|manual-discovery|e159e7c6ff34fdacbd8967ad92ae42e3311b444b|2026-10-29
+882|synapscli|SynapsCLI|https://github.com/HaseebKhalid1507/SynapsCLI|2026-04-10T05:11:13Z|manual-discovery|62853b06777fcc16db4b142d535a99e23da4b207|2026-10-29
+883|ori-runtime|Ori Runtime|https://github.com/ori-platform/ori-runtime|2026-03-27T17:05:07Z|manual-discovery|64d95bad6c5d173e249f31ed4b0d6c8e9df83c99|2026-10-29
+884|agentlane|AgentLane|https://github.com/yasik/agentlane|2026-03-05T20:04:59Z|manual-discovery|66ff002432a41cd2b952d8963e1a4fbe6650d183|2026-10-29
+885|raqim|Raqim|https://github.com/raqim-ai/raqim|2026-02-28T10:38:53Z|manual-discovery|b795d9630d298408868429ae4bd2dd6c8ec1f541|2026-10-29
+886|kube-agents|kube-agents|https://github.com/gke-labs/kube-agents|2026-05-07T15:51:52Z|manual-discovery|c20297fccc667bec06b5d78f89ee4e368fd29f3d|2026-10-29
+887|openstinger|OpenStinger|https://github.com/srikanthbellary/openstinger|2026-02-24T06:04:07Z|manual-discovery|73ea429d4eec4e900cb364e6ffc1982ef3f75b47|2026-10-29
+888|gruai|gruAI|https://github.com/andrew-yangy/gru-ai|2026-02-22T12:22:12Z|manual-discovery|8fba47928a0fe3fdfda7a31d22b73625c78cbfc4|2026-10-29
+889|epic-harness|Epic Harness|https://github.com/epicsagas/epic-harness|2026-04-09T10:54:42Z|manual-discovery|1f3823af536b1f56b3cb8af90cc8ea77ef71c4bd|2026-10-29
+890|senweavercoding|SenWeaverCoding|https://github.com/senweaver/SenWeaverCoding|2026-04-07T04:35:08Z|manual-discovery|8ba81d595ba154f300428dd554d2065b9a268432|2026-10-29
+891|swarmx|SwarmX|https://github.com/tcztzy/swarmx|2024-10-15T12:22:48Z|manual-discovery|a171e0da84c7a4d667d2c314cfbed66847f3040b|2026-10-29
+892|kheish|Kheish|https://github.com/graniet/kheish|2024-12-11T07:30:19Z|manual-discovery|df50433f8d577f832c6812b9e67be8ddb766059d|2026-10-29
+893|ralphify|Ralphify|https://github.com/computerlovetech/ralphify|2026-03-08T14:35:13Z|manual-discovery|3734146c6bb8e97b97e6e26c473d44eabd2b67f7|2026-10-29
+894|wanman|wanman|https://github.com/chekusu/wanman|2026-04-22T14:17:57Z|manual-discovery|d3a8138de6c21981a4f1449a7b3f201e724c55c9|2026-10-29
+895|feather|Feather|https://github.com/paper-instruments/feather-train|2026-09-29T20:49:28Z|manual-discovery|cdb5f34bad11c0c75ca4124b25a3e5da86bb62e2|2026-10-27
+896|s1code|S1Code|https://github.com/mertcicekci0/S1Code|2026-09-18T22:35:13Z|manual-discovery|3aeb8baa16f556e15bf550ba8debdcbfcfc366bd|2026-09-29
+897|zleap-agent|Zleap-Agent|https://github.com/Zleap-AI/Zleap-Agent|2026-05-31T09:47:27Z|manual-discovery|8aa5f07a20c535687ee39c6dccade7869ae27fad|2026-10-27
+898|djcode|DJcode|https://github.com/darshjme/djcode|2026-04-06T17:12:03Z|manual-discovery|d915b89db1b04cca88c2a495de355e4917a34b1a|2026-09-29
+899|agent-from-scratch|Agent From Scratch|https://github.com/liiiiiiiiil/coding-agent-from-scratch|2026-08-26T13:23:32Z|manual-discovery|cd7ec0ee2031d1723e1d38593d43385778fd5d30|2026-09-29
+900|novacode|NovaCode|https://github.com/gczhuang-cmd/NovaCode|2026-08-15T10:16:29Z|continuous-discovery|34a2d555a530120fd6241f7065d49390e52f3573|2026-10-30
+901|codeforge|CodeForge|https://github.com/Asem-Saber/CodeForge|2026-06-19T06:59:04Z|continuous-discovery|30027de1de2831ffceac830129df5ccb9d664881|2026-10-30
+902|codinggirl|CodingGirl|https://github.com/WEP-56/Coding_agent-Implementation-from-Scratch|2026-03-08T02:58:07Z|continuous-discovery|4b4d32706b56697007e362ed9f257c0610a99e8b|2026-10-30
+903|forestcode|ForestCode|https://github.com/hsghcop/ForestCode|2026-08-05T08:59:51Z|continuous-discovery|406c792be7d365878113a70d2f1feff7aef94e1e|2026-10-30
+904|beecork|beecork|https://github.com/beecork/beecork|2026-06-26T13:40:37Z|continuous-discovery|fabecb4e8690f2fa347cc750dd0d2dc71ee493dc|2026-10-30
+905|limina|Limina|https://github.com/theam/limina|2026-03-08T17:13:31Z|manual-discovery|56a4e2f3c9c613c7bc61f6a260ade379b21cd782|2026-10-27
+906|symphlo|Symphlo|https://github.com/huisezhiyin/symphlo|2026-07-22T04:09:24Z|manual-discovery|47c4975f1689c18334ad99252a0eb575e05c7958|2026-10-27
+907|hermes-loops|Hermes Loops|https://github.com/AtlasOmnia/hermes-loops|2026-08-13T17:39:13Z|manual-discovery|dc4a16fb3614b9f5dc2d3b42c9f28bd24191bc5c|2026-10-27
+908|tale|Tale|https://github.com/tale-project/tale|2025-11-30T10:41:32Z|manual-discovery|b2560c2d7d3294993e66129c891be4a059f3d6c4|2026-10-30
+909|openshift-agent-control-plane|OpenShift Agent Control Plane|https://github.com/openshift-online/agent-control-plane|2026-06-10T19:01:23Z|manual-discovery|9d7246cb467b3e4d4060bff760b6256f6a368a50|2026-10-30
+910|agentarea|AgentArea|https://github.com/agentarea/agentarea|2025-02-09T08:17:42Z|manual-discovery|6e610c4ffffdf6b6ba8e45cba27b3ba577e8476c|2026-10-30
+911|multi-agents-control-plane|Multi-Agents Control Plane|https://github.com/QiQi14/multi-agents-control-plane|2026-07-30T19:12:03Z|manual-discovery|4483c54037ed04c8b5f7f2ac65aca7604d6c58e8|2026-10-30
+912|wee-orchestrator|Wee-Orchestrator|https://github.com/leprachuan/Wee-Orchestrator|2025-12-14T21:06:20Z|manual-discovery|4f34d5737910098c79f2ee42d0f3f383cfca830f|2026-10-27
+913|restgpt|RestGPT|https://github.com/Yifan-Song793/RestGPT|2023-08-26T09:46:40Z|manual-discovery|d99012860cb45323975bf5780152d7aa44f390f5|2026-10-30
+914|anytool|AnyTool|https://github.com/dyabel/AnyTool|2024-02-05T03:46:55Z|manual-discovery|6202212ce45329282cf812ae48427f8765cf164c|2026-10-30
+915|agentharness-ruby|AgentHarness (Ruby)|https://github.com/viamin/agent-harness|2026-01-24T20:12:22Z|manual-discovery|cda07ca157db1e51b6e7687820a96601432f8fb1|2026-10-30
+916|agentik|Agentik|https://github.com/jaredpalmer/agentik|2026-02-03T21:16:19Z|manual-discovery|5a57da25d2c58ff9b783e51fce8879563f26f7aa|2026-10-30
+917|gear|Gear|https://github.com/rsi-gear/gear|2026-08-18T05:35:54Z|manual-discovery|74b8ff873a831930611dd0f0dfd680d91d5212a9|2026-10-30
+918|ace|ACE|https://github.com/ace-agent/ace|2025-11-16T12:21:11Z|manual-discovery|82709de050e1db6e6ef2f07bcb0393560b94992a|2026-10-30
+919|weco|Weco|https://github.com/WecoAI/weco-cli|2025-04-03T11:32:04Z|manual-discovery|edd8859cb3d15831e119ad6daef1aaa6baeca58a|2026-10-30
+920|codeact|CodeAct|https://github.com/xingyaoww/code-act|2024-01-13T08:06:04Z|manual-discovery|d607f56c9cfe9e8632ebaf65dcaf2b4b7fe1c6f8|2026-10-30
+921|agent-harness-now-model-citizen|Agent Harness (now Model Citizen)|https://github.com/JakeSelby/model-citizen|2026-09-16T17:43:54Z|manual-discovery|af9693b97480c7b801c57c43863b116f4116808c|2026-10-30
+922|opensquilla|OpenSquilla|https://github.com/TokenRhythm/opensquilla|2026-05-06T17:43:05Z|manual-discovery|71888b1fab67010770684ced0beffc4e91677cde|2026-10-30
+923|agentscope-java-2-0|AgentScope Java 2.0|https://github.com/agentscope-ai/agentscope-java|2025-09-23T04:37:43Z|manual-discovery|3d1b998d7c1c0aa6d9697a85b59c205a4c7c2a0f|2026-10-30
+924|eve|Eve|https://github.com/vercel/eve|2026-06-16T10:51:20Z|manual-discovery|d004e6d47e9d25d0380c24b5a47b65a18f8b2784|2026-10-30
+925|meta-agent|Meta-Agent|https://github.com/canvas-org/meta-agent|2026-04-06T17:42:45Z|manual-discovery|28e18519eba79e0e97217989390704167c43a5c8|2026-10-30
+926|webvoyager|WebVoyager|https://github.com/MinorJerry/WebVoyager|2024-01-24T04:16:42Z|manual-discovery|5a7896738c10bfb8b9edccce6bb0e0411f8ae569|2026-10-30
+927|khanuzeb-axiom|AXIOM|https://github.com/KhanUzeb/AXIOM|2026-07-16T12:53:42Z|manual-discovery|ba3a9bddce05990593035eab635eee9f45c46ff5|2026-10-30
+928|mcp-agent|mcp-agent|https://github.com/lastmile-ai/mcp-agent|2024-12-18T01:55:10Z|manual-discovery|f62d849350816588b1c6294e7914bbe4d8b84072|2026-10-30
+929|loopplane|LoopPlane|https://github.com/LJC-FVNR/LoopPlane|2026-06-19T06:56:41Z|manual-discovery|0798233a1d1e3d9058c491aaeffb32575966004d|2026-09-20
+930|codex-mate|Codex Mate|https://github.com/SakuraByteCore/codexmate|2026-01-08T13:44:49Z|manual-discovery|2374786924999d1c0d9f823971b4d88606d2142c|2026-09-20
+931|agenthub|AgentHub|https://github.com/hawkingrei/agenthub|2026-02-04T15:18:29Z|manual-discovery|7f1f0450ebb58b3cb77b75c9669b4ad1ab8309f7|2026-09-20
+932|voly|VOLY|https://github.com/voly-codes/voly|2026-07-03T21:09:16Z|manual-discovery|d21dab640647ca5a0a096e12b01a9a3a4f7432af|2026-09-20
+933|autocontext|autocontext|https://github.com/greyhaven-ai/autocontext|2026-02-11T22:23:23Z|manual-discovery|7ccca4681fa113e495c07b0b5b44d28d1181033c|2026-10-31
+934|aiworkhub|AIWorkHub|https://github.com/shrec/AIWorkHub|2026-07-20T13:09:58Z|manual-discovery|77bd873460b36df3312090948079d7158ad65081|2026-09-20
+935|retro-harness-rho|retro-harness / RHO|https://github.com/wbopan/retro-harness|2026-06-07T03:22:10Z|manual-discovery|e5f2d1a8a06ab3523ab42e0042d2fa13d9acb701|2026-10-31
+936|sift|SIFT|https://github.com/KhanUzeb/SIFT|2026-07-04T12:59:21Z|manual-discovery|c0ec1ec04a44cffc43c8d843b073b33f6a7b784d|2026-10-31
+937|loom|Loom|https://github.com/nickthelegend/loom|2026-07-14T21:42:46Z|manual-discovery|01682c8736a130f52e600ef8d351da46a66175a5|2026-10-31
+938|gitterm|GitTerm|https://github.com/OpeOginni/gitterm|2025-11-27T18:26:30Z|manual-discovery|1465ca1b3683a24966ce0815129742460b16c13e|2026-10-31
+939|smallcode|SmallCode|https://github.com/Doorman11991/smallcode|2026-05-18T06:19:44Z|manual-discovery|624970cce81657fd2751ee7f11ba85f35f2bb5c3|2026-10-31
+940|azure-agents-control-plane|Azure Agents Control Plane|https://github.com/microsoft/azure-agents-control-plane|2026-02-02T16:37:18Z|manual-discovery|91e8ef1e4711e87395dd1d0733c8204e6058265b|2026-10-31
+941|controlkeel|ControlKeel|https://github.com/aryaminus/controlkeel|2026-03-18T22:56:30Z|manual-discovery|1815d3ca7fd9bfdf944f30150aa8179b6f8eef6d|2026-10-31
+942|alexi5000-clawkeeper|ClawKeeper|https://github.com/Alexi5000/ClawKeeper|2026-02-02T22:25:21Z|manual-discovery|7b3ccd64550ac69a99a59603a11ffd6753bb81e0|2026-10-31
+943|govruntime|GovRuntime|https://github.com/obmakesomething/govruntime|2026-05-24T05:54:32Z|manual-discovery|96bd0e1d34822c9e599734d37d00d8c307c058df|2026-10-31
+944|agf|AGF|https://github.com/dcnl1980/agf|2026-08-20T10:19:35Z|manual-discovery|56088db39b66954e8d81e138c16d1e098d6470b6|2026-10-31
+945|sd0x-dev-flow|sd0x-dev-flow|https://github.com/sd0xdev/sd0x-harness|2026-01-30T16:19:10Z|manual-discovery|04e8a5e3f5d9c482937c2ad2170fab5fbd02b630|2026-10-31
+946|aperant|Aperant|https://github.com/AndyMik90/Aperant|2025-12-04T22:10:37Z|manual-discovery|20250db069a849ab001ac6ab9e3e9779886ab9e2|2026-10-31
+947|your-claude-engineer|Your Claude Engineer|https://github.com/coleam00/your-claude-engineer|2026-01-28T20:04:45Z|manual-discovery|e7c064ac915cfeb29496c558795efa125a121863|2026-10-31
+948|dao-code|Dao Code|https://github.com/tigicion/dao-code|2026-06-08T08:10:42Z|manual-discovery|2b50e82c3de751c071e1610b39b3c95956853498|2026-10-31
+949|confucius-code-agent|Confucius Code Agent|https://github.com/facebookresearch/cca-swebench|2025-12-22T02:12:09Z|manual-discovery|bdeb74b3d828bfbb2c61030c6201fa9da44e69d0|2026-10-31
+950|jiuwenswarm|JiuwenSwarm|https://github.com/openJiuwen-ai/jiuwenswarm|2026-03-05T06:28:11Z|manual-discovery|02b37f47fbefe80a58e4ed88606120818ca44ac3|2026-10-31
+951|agent-swarm|Agent Swarm|https://github.com/desplega-ai/agent-swarm|2025-12-19T18:59:13Z|manual-discovery|65e0ab6bb1f50f796b9c226e2bb34b5041cbaa66|2026-10-31
+952|agentworks|AgentWorks|https://github.com/manishiitg/agentworks|2025-10-14T06:38:32Z|manual-discovery|5d53bfbb1541567fe3cb40b6a1a54197f2676fdc|2026-10-31
+953|orka|Orka|https://github.com/orka-agents/orka|2026-02-05T02:13:27Z|manual-discovery|7cffe130efa74f505d66dce561ade6c18901ba6e|2026-10-31
+954|mola-harness|mola-harness|https://github.com/Mola-maker/mola-harness|2026-10-31T18:14:56Z|manual-discovery|3329d2fb4e878e5058263d345c7f7aa4880a73e0|2026-10-31
+955|reinloop|reinloop|https://github.com/aantenore/reinloop|2026-09-28T14:18:45Z|manual-discovery|358b8f677fc279155808c9e4bb8fe3cf443c00ab|2026-10-31
+956|openjiuwen-agent-runtime|openJiuwen Agent Runtime|https://github.com/openJiuwen-ai/agent-runtime|2026-06-29T10:14:58Z|manual-discovery|34ed6e86b99fab9b3f07d9f063efc1692ab365d2|2026-10-31
+957|pydromon|pydromon|https://github.com/sgeos/pydromon|2026-10-25T01:31:23Z|manual-discovery|65671672b812b1d4c88f8e7633fdd3a1e50bb5f0|2026-10-31
+958|codewhale|Codewhale|https://github.com/codewhale-hq/Codewhale|2026-01-19T18:21:01Z|manual-discovery|327c15df976601ca3114ea40ac3dc88cea9f152a|2026-10-31
+959|zeroshot|zeroshot|https://github.com/the-open-engine/zeroshot|2025-12-25T17:12:45Z|manual-discovery|4c2ed7d5cf3dce968ef7634a2bb49f4382226637|2026-10-31
+960|pipaya|pipaya|https://github.com/dohwi/pipaya|2026-10-15T11:42:19Z|manual-discovery|dd5cdfd560c1499301a1f2fe4c07f9173a12d53a|2026-10-31
+961|suga|Suga|https://github.com/inhere/suga|2026-10-06T10:58:30Z|manual-discovery|88916d5d23e974f7c02c9dd37f6d02f05b681a31|2026-10-31
+962|minecraft-agent-harness|minecraft-agent-harness|https://github.com/yc-software/minecraft-agent-harness|2026-10-29T05:21:45Z|manual-discovery|775d558689f5e4eaa0f1d0d7a320035190b1fce6|2026-10-31
+963|rsi-flow|RSI-Flow|https://github.com/quqxui/RSI-Flow|2026-10-19T16:57:29Z|manual-discovery|0f87c2b198f22e5697853cfc6d0bf2d002e48ca7|2026-10-31
+964|pi-forge|pi-Forge|https://github.com/djtoon/pi-forge|2026-10-04T08:26:21Z|manual-discovery|3af0d73a0f45701a4b1324d3b3bb272bc312ef2e|2026-10-31
+965|psgoagent|PSGoAgent|https://github.com/nakasyou/power-agent|2026-10-08T01:36:04Z|manual-discovery|a258539983e3ffbcb04f7762d73f98b67940e5b8|2026-10-31
+966|harneloop|Harneloop|https://github.com/OpenRootdev/Harneloop|2026-06-24T21:37:19Z|manual-discovery|d46e1d5d4aa0bbb77d1bcf355c9848cb89455c31|2026-10-31
+967|pi-native|pi-native|https://github.com/nurmdrafi/pi-native|2026-08-28T18:01:27Z|manual-discovery|b4e99cf3d2f60a1fd5e810bdfcbcbf47b3692e8f|2026-11-01
+968|grapes|grapes|https://github.com/im6ix/grapes|2026-07-14T16:55:10Z|manual-discovery|ce0c56414827fb10d395a2f2d4176e8da2a29b49|2026-11-01
+969|certo|Certo|https://github.com/alessioricco/Certo|2026-09-14T19:03:23Z|manual-discovery|d4b58e5113809a82f2fe6a42dbc76306663b4241|2026-11-01
+970|bread-companion|Bread Companion|https://github.com/ZJUZhiyuCai/bread-companion|2026-10-31T04:54:53Z|manual-discovery|058ad153e27bd6470a7e5ef4cab778a93d659a6d|2026-11-01
+971|runapps-agent|RunApps Agent|https://github.com/runapps/agent|2026-10-30T05:44:13Z|manual-discovery|ccbe5ba7b7ea7d8f3957e4785b47341decbd1192|2026-11-01
+972|moissanite-labs-exo|exo|https://github.com/Moissanite-Labs/exo|2026-10-11T22:26:20Z|manual-discovery|e9ad895d2c59e998f0358b982a9b8a4ac0ad2aea|2026-11-01
+973|peristyle-harness|Peristyle Harness|https://github.com/peristyle-ai/harness|2026-11-01T00:13:54Z|manual-discovery|cfa54f2c808058d2372521c53019f6f3e4b5a52c|2026-11-01
+974|neopanic-harness|Harness³|https://github.com/NeoPanic/harness3|2026-10-21T09:49:35Z|manual-discovery|cb6c8e57eb0adac3f2ec1f4da1a98e52e2967063|2026-11-01
+975|tripolskypetr-agent-runtime|Agent Runtime|https://github.com/tripolskypetr/agent-runtime|2026-10-29T16:21:31Z|github-topic-agent-harness|b7150aacb08333a75c7a53510007dc11df2e2446|2026-11-01
+976|asktravel-agent-harness|AskTravel Agent Harness|https://github.com/stoicdataguy/asktravel-agent-harness|2026-10-28T03:32:43Z|github-topic-agent-harness|9204095f29720ba70cdd90c9ccd6d214cda36c72|2026-11-01
+977|android-agent-runtime|Android Agent Runtime|https://github.com/NoHarry/android-agent-runtime|2026-10-22T08:26:28Z|github-topic-agent-harness|57267123cf43ed832f50f65de89023adf84578db|2026-11-01
+978|sora-harness|Sora Harness|https://github.com/S0ra233/Sora-Harness|2026-10-23T08:53:43Z|github-topic-agent-harness|cbfddafca44ff18f80181943ce17ba1d271ed7a6|2026-11-01
+979|stiracore|StiraCore|https://github.com/Resolver-TNG/StiraCore|2026-10-26T15:06:05Z|github-topic-agent-harness|2dee27f3c99c4f63b1ef2a7e377482d40c527996|2026-11-01
+980|leadkit|Leadkit|https://github.com/MattGrundy/leadkit|2026-10-27T16:37:49Z|manual-discovery|3efcde576a5f687b0013fad902fe9cff8be11766|2026-11-01
+981|opengeniemaster|OpenGenieMaster|https://github.com/eust-w/opengeniemaster|2026-10-27T11:27:29Z|manual-discovery|8f6dab22a54a318bf8afa221269a6f9c00fa860c|2026-11-01
+982|judgment-pack-agent|Judgment Pack Agent|https://github.com/Judgment-Pack/judgment-pack-agent|2026-10-19T00:41:27Z|github-topic-agent-harness|f16686d7956ce4f80434da537e8ef53ccaa4c514|2026-11-02
+983|inkpi|InkPi|https://github.com/MeiSiristhebest/inkpi|2026-08-31T17:28:35Z|github-topic-agent-harness|4d231366a1c7b08d1d5ade7fd7c105d4a49557c4|2026-11-02
+984|opentandem|OpenTandem|https://github.com/opentandem/opentandem|2026-10-27T03:30:52Z|github-repository-discovery|01335e7c313861bf7134d33f363eb2c079009788|2026-11-02
+985|bubblepaw-core|BubblePaw Core|https://github.com/BubbleBuffer/BubblePaw-Core|2026-10-21T13:23:55Z|github-topic-agent-harness|2f98827beda9f2c988368c99ee9fa69120899dff|2026-11-02
+986|paddock|Paddock|https://github.com/vakovalskii/paddock|2026-10-29T05:22:00Z|github-repository-discovery|96e9b43cd194012599b0608faeb9cd2befa9fee1|2026-11-02
+987|aeven|Aeven|https://github.com/Aeven-AI/Aeven|2026-09-17T08:00:47Z|github-topic-agent-harness|50e27b33594b7f0400fc666668fc1026c3fe7ca1|2026-11-02
+988|gogo-agent|gogo-agent|https://github.com/DAgogo04/gogo-agent|2026-10-27T09:15:25Z|github-repository-discovery|c6600ddcf824fda075b5f799a0a80976cbc5023e|2026-11-02
+989|halo-harness|Halo Harness|https://github.com/roloVibes/Halo-Harness|2026-10-01T10:15:04Z|github-topic-agent-harness|710dde651035be3f204598aee90a1e4b85e3d6e8|2026-11-02
+990|auriga|Auriga|https://github.com/lose4578/Auriga|2026-10-31T10:09:09Z|github-repository-discovery|3e1be75e186e49f8c268fd5fc6c08427f99254ce|2026-11-02
+991|recurse|Recurse|https://github.com/ebetica/recurse|2026-10-27T05:51:53Z|github-repository-discovery|6e4d231e299a14f19fe6eee9d9f7f43781780c2a|2026-11-02
+992|looplet|Looplet|https://github.com/hsaghir/looplet|2026-04-18T08:13:15Z|github-repository-discovery|7a7e1a296cb5d1d61a3cd4fcfc9eafbecab9a4d2|2026-11-02
+993|phax|phax|https://github.com/lbdremy/phax|2026-05-11T09:19:07Z|github-repository-discovery|3a9457a63ad8e2b6e6cd6ba63ce38366450c1499|2026-11-02
+994|uncut|UNCUT|https://github.com/Balanov/uncut|2026-11-01T17:19:30Z|github-repository-discovery|e1512a702de846eb701e0383d9ae031bad528c0f|2026-11-02
+995|zenith|Zenith|https://github.com/Intelligent-Internet/zenith|2026-05-08T10:28:50Z|github-repository-discovery|a8d9b5786f81e70e73cce7bb164f5f83da84a4b5|2026-11-02
+996|lacp|LACP|https://github.com/0xNyk/lacp|2026-02-20T07:42:31Z|github-repository-discovery|e31f134b689afd6a71d94b0420682d1f528d6fa1|2026-11-02
+997|cc10x|cc10x|https://github.com/romiluz13/cc10x|2025-10-22T11:54:14Z|github-repository-discovery|36c7b06a7c846d18cfbf33969ee0a7a2483985af|2026-11-02
+998|devbox|DevBox|https://github.com/rudderlabs/devbox|2026-10-27T06:17:39Z|github-repository-discovery|fc2b4270eb803404281e352bb79394a54d28c723|2026-11-02
+999|init-agent|INIT-Agent|https://github.com/nagisanzenin/INIT-Agent|2026-10-23T18:55:45Z|github-topic-agent-harness|1b8b407d2716739a4cfaff6a1751c2f968425edb|2026-11-02
+1000|pengy|Pengy|https://github.com/patw/Pengy|2026-05-16T01:19:52Z|github-topic-agent-harness|99b22849176c98ba8f5414edd8817b87cb2fea78|2026-11-02
+1001|rigging|rigging|https://github.com/glaborie/rigging|2026-10-29T13:34:52Z|github-topic-agent-harness|7b04ad9064a655d74a2c0566ac25c9bd7444df12|2026-11-02
+1002|velloc-runtime|Velloc Runtime|https://github.com/VellocLabs/velloc-runtime|2026-10-15T20:44:46Z|github-topic-agent-harness|28bccb9a03b696efc1890c4b12cb1366646d975c|2026-11-02
+1003|operant|Operant|https://github.com/ishan-parihar/operant|2026-05-11T04:45:39Z|github-topic-agent-harness|fb1777e9b5510448e5680011f8992281af422ff2|2026-11-02
+1004|agent-harness-happiness-cheng|Agent Harness (happiness-cheng)|https://github.com/happiness-cheng/agent-harness|2026-10-21T02:11:04Z|github-repository-discovery|50b27bfab099e7e4b3f085a9468d0b8bc6b44c4b|2026-11-02
+1005|nodecode|Nodecode|https://github.com/nodecode-ai/nodecode|2025-08-21T19:24:33Z|github-repository-discovery|314476ddee650954f32695500be308276243f28b|2026-11-02
+1006|kinu|Kinu|https://github.com/AshishKumar4/kinu|2026-04-14T15:01:22Z|github-repository-discovery|64e48f2bcb08d8a9a7a26b27552f79dcd361d16b|2026-11-02
+1007|harnessos|HarnessOS|https://github.com/JankinLee/harness-os|2026-10-31T10:07:02Z|github-topic-agent-harness|7f576f5614a066e0bd5797553b0923665aaaefc1|2026-11-03
+1008|opengent|OpenGent|https://github.com/samkerrcode/opengent|2026-11-02T00:32:54Z|github-topic-agent-harness|f981d42614d49bda064c474587095a49a0c2bb28|2026-11-03
+1009|mini-agent|Mini-Agent|https://github.com/lizaixi01/Mini-Agent|2026-10-31T16:14:05Z|github-topic-agent-harness|221827fd2524d3574bdfb7dcbb888464d75ad95d|2026-11-03
+1010|sentra|Sentra|https://github.com/dewhush/sentra|2026-10-27T15:16:28Z|github-topic-agent-harness|d3736e0eb87aa7747ae18201f41c9abc6c584526|2026-11-03
+1011|astra-harness|Astra Harness|https://github.com/ytinyx/astra-harness|2026-11-01T03:10:52Z|github-topic-agent-harness|0c24783eaef9d3b00f7176eb86b75410f42231a2|2026-11-03
+1012|darkdvr-synapse|Synapse|https://github.com/DarkDvr/Synapse|2026-10-29T10:54:35Z|github-topic-agent-harness|b91345750a7d8ec1fca1557cdf33613762794223|2026-11-03
+1013|jorgitobg-agent-harness|agent-harness|https://github.com/jorgitobg/agent-harness|2026-11-01T18:48:16Z|github-topic-agent-harness|cc06ca7d9684d7d720b0e40062538a033010c5b7|2026-11-03
+1014|multi-agent-harness|Multi-Agent Harness²|https://github.com/WeiminWu2000/Multi-Agent-Harness-2|2026-11-03T00:46:03Z|github-topic-agent-harness|1ac2ad1c2793805c72623a6086bb80c91063c532|2026-11-03
+1015|oasis|OASIS|https://github.com/FAHTHIZ/oasis|2026-10-27T02:36:19Z|github-topic-agent-harness|b03a4207c6969a71d570cedf4db2651245b4a822|2026-11-03
+1016|binny|BINNY|https://github.com/openbin-ai/binny|2026-10-10T05:03:07Z|github-repository-search|d0c2ae4c61d222421d1505986ac6e63b7ed799fa|2026-11-03
+1017|swarmos|SwarmOS|https://github.com/supernovae/SwarmOS|2026-10-20T16:20:14Z|github-repository-search|c85010787b001981beb84e60502c1eaca3c6f812|2026-11-03
+1018|cyber-frost-harness|Cyber-Frost Harness|https://github.com/Blackfrost-AI/Cyber-Frost-Harness|2026-10-05T13:53:31Z|github-repository-search|54a7e28baac28f740601dd576e21674a513cd844|2026-11-03
+1019|friday|Friday|https://github.com/splashxmoon/friday|2026-10-26T04:31:26Z|github-repository-search|7db025c6513eae1c05a93f6e7ba58fd5ffad2a2a|2026-11-03
+1020|dynaflow|DynaFlow|https://github.com/amiya-special/Dynaflow|2026-10-22T15:37:33Z|github-repository-search|7451639d197ef844b4157cf40eadac68e9eba8ca|2026-11-03
+1021|dori-superagent|Dori Superagent|https://github.com/sisyphuslabs/dori-superagent|2026-10-07T03:32:07Z|github-repository-search|06c4600b77f6e81ed9bd5b706d736bec07cf27b1|2026-11-03
+1022|onethread|onethread|https://github.com/RogyMD/onethread|2026-10-22T22:32:27Z|github-repository-search|27779473556ec490a03f07aaccca9ca3c1834316|2026-11-03
+1023|herdr-core|herdr-core|https://github.com/herdrdev/herdr-core|2026-10-16T20:36:32Z|github-repository-search|b63ecbd1e6b6a7d63fb7bcf40f268930417723ba|2026-11-03
+1024|luma-harness|Luma Harness|https://github.com/Gavriel-lab/luma-harness|2026-10-20T13:26:28Z|github-repository-search|24dbf80a75a4bce048739bd2f149c5d447569b77|2026-11-03
+1025|nonaut|Nonaut|https://github.com/nolabs-ai/nonaut|2026-10-18T02:58:33Z|github-repository-search|72811854a6e33e3b316ec0013d1534f85e3fd858|2026-11-03
+1026|aliquot|Aliquot|https://github.com/oneirum/aliquot|2026-10-28T14:54:13Z|github-repository-search|7ddf55990998cd33a76d181c24fd5727d4788bec|2026-11-03
+1027|miniharness|miniharness|https://github.com/ZeleMate/miniharness|2026-10-28T17:32:55Z|github-repository-search|2eb01d8eda873bcf9087d329540e808298587cf0|2026-11-03
+1028|colony|colony|https://github.com/yusa-imit/colony|2026-10-28T07:02:34Z|github-repository-search|b1a7679ac299bf4be2e278cfb25616fac52b3365|2026-11-03
+1029|pi-house|pi-house|https://github.com/Jero110/pi-house|2026-10-26T18:01:19Z|github-repository-search|5c456584931025f421eb45c7232683737a628371|2026-11-03
+1030|pico|pico|https://github.com/Picom-code/pico|2026-10-26T16:59:14Z|github-repository-search|aae16319e117cd04a2b5c17ce87a3b5ad314cb71|2026-11-03
+1031|faden|faden|https://github.com/nogo/faden|2026-11-01T22:12:30Z|github-repository-search|e59833d32c775b86c7b35b2ca1b3cd1b042b5886|2026-11-03
+1032|doclify|Doclify|https://github.com/shreyas-dhakal/doclify-harness|2026-11-02T13:08:42Z|github-repository-search|67714ce9c24adf726f3d30ea35ce7afe9c249b4f|2026-11-03
+1033|agentfleet|AgentFleet|https://github.com/narkco-kang/agent-fleet|2026-11-01T13:33:48Z|github-repository-search|f2fd46afbebdc1df520dec7f5862edd1e0047e23|2026-11-03
+1034|gray|gray|https://github.com/vstaln/gray|2026-08-24T06:05:16Z|manual-discovery|06aced40a388051a2b42ce23303adfe98ad7d14e|2026-11-04
+1035|nexo|nexo|https://github.com/Locotir/nexo|2026-11-03T23:17:36Z|github-repository-search|a9643683250aeff6050d0b77adfed0fe9392e53c|2026-11-04
+1036|hip-agent|hip-agent|https://github.com/changjonathanc/hip-agent|2026-09-06T19:12:11Z|manual-discovery|0c022719ebcf4894f932c1ab5d2c309e06528c2f|2026-11-04
+1037|local-model-agent-harness|local-model-agent-harness|https://github.com/eli-herman/local-model-agent-harness|2026-06-17T19:42:20Z|manual-discovery|9dd27c717695337faab70d13ad50f090b7c1d1d7|2026-11-04
+1038|wish|Wish|https://github.com/WindustH/wish-core|2026-09-23T07:13:04Z|manual-discovery|28e6a07b2ac36684a3280c6ecf9b963c28bca831|2026-11-04
+1039|orchestragent-orch|orch|https://github.com/Orchestragent/orchestragent|2026-11-02T01:05:32Z|github-repository-search|533d06b440654e0f9c9654c80945a751796747e5|2026-11-04
+1040|opal|OPAL|https://github.com/xingjian-bai/opal|2026-10-21T14:17:50Z|manual-discovery|e999c21ee1a05891ea09d7d29bf2cd6597ca686b|2026-11-04
+1041|coworkos|CoworkOS|https://github.com/RUC-NLPIR/CoworkOS|2026-11-03T00:47:02Z|github-repository-search|baf03c30db56160690f9d03bfa7dee925bad6cfd|2026-11-04
+1042|hyperflow-infinity|HyperFlow-Infinity|https://github.com/Video-Rebirth/hyperflow-infinity|2026-10-23T09:07:05Z|github-repository-discovery|6c3291f319de9a81f63538af9b48da7cbc0b6a3f|2026-11-04
+1043|mark2|mark2|https://github.com/dream-x/mark2|2026-11-02T21:43:22Z|github-repository-discovery|535ffc4710e4583b5657dea94bc970d9d2c05bc3|2026-11-04
+1044|agent-harness-talktorana|Agent Harness (talktorana)|https://github.com/talktorana/agent-harness|2026-10-28T02:28:44Z|github-repository-discovery|4d5e11d16e4e9755c4282634778f112c44e21d12|2026-11-04
+1045|baldric|Baldric|https://github.com/Ember452/baldric|2026-11-03T12:04:56Z|github-repository-search|fa92656923649291a52de1e05d77d5c72a4976e6|2026-11-04
+1046|tkcode|TKCode|https://github.com/AtomUICommunity/TKCode|2026-10-16T11:33:42Z|github-repository-discovery|620235e49fa0d7a1c7d80136a00414d9a398a102|2026-11-04
+1047|northcua|NorthCUA|https://github.com/beipo-ai/NorthCUA|2026-11-02T14:34:20Z|github-repository-search|fb5f9e2725c7cfe268fa0c2dc40f44cc132c12f4|2026-11-04
+1048|lightspeed|Lightspeed|https://github.com/smartcomputer-ai/lightspeed|2026-02-09T09:09:53Z|github-repository-discovery|2873e77dca4325aac116b81db2b520502c037ac4|2026-11-04
+1049|localharness|LocalHarness|https://github.com/ahwurm/localharness|2026-05-24T02:30:59Z|github-repository-discovery|d0859f71d1bb4b99cae78e72ddf459d105c47f93|2026-11-04
+1050|ork|Ork|https://github.com/mimshins/ork|2026-10-30T10:12:01Z|github-repository-discovery|e97d75c554095ff41d79ef91fafbbdc8bcfc8b64|2026-11-04
+1051|agentorg|AgentOrg|https://github.com/uniac-ai/AgentOrg|2026-10-26T21:47:05Z|github-repository-discovery|25e116cb719989ce568b272016b1936668efbf5f|2026-11-04
+1052|pi-foreman|pi-foreman|https://github.com/Shredi/pi-foreman|2026-10-03T11:39:26Z|github-repository-discovery|8f8c473cc2332602373d03850d4826eea2f79f51|2026-11-04
+1053|theater|Theater|https://github.com/mana-byte/theater|2026-08-20T18:14:43Z|github-repository-discovery|405d8b914e588e91befba6f8a82eb56ff563fd6e|2026-11-04
+1054|better-harness|Better Harness|https://github.com/QoderAI/better-harness|2026-07-21T12:30:35Z|github-repository-search|b605532fcf1014bcb48d3e6940a5bc64e80cddd5|2026-11-04
+1055|orca-trace-delange|Orca (Trace DeLange)|https://github.com/tracedelange/orca|2026-10-05T23:02:52Z|github-repository-discovery|bfdff98bdcc5e3bee5eecd790f00eb8f1104776f|2026-11-04
+1056|corum-harness|Corum Harness|https://github.com/kukucaiCndy/Corum-Harness|2026-08-18T14:51:14Z|github-repository-discovery|1c40d29f933786660fd18b0bc0bf9b55f46ee6cf|2026-11-04
+1057|agentdock-mcp-harness|AgentDock MCP Harness|https://github.com/gabyic/agentdock-mcp-harness|2026-09-21T14:03:00Z|github-repository-discovery|d5f06ba7c712be032ff7788175cb04d322bead7b|2026-11-04
+1058|metaorcha|Metaorcha|https://github.com/solvent-labs-org/metaorcha|2026-07-25T16:52:26Z|github-repository-discovery|8dd8bb23b95339bb32bb2c12d23d03fb94ad1c6d|2026-11-04
+1059|chassis|Chassis|https://github.com/theo-kirby/chassis|2026-03-14T22:45:54Z|github-repository-discovery|b9350031580d58328849184974e1368d082f4892|2026-11-04
+1060|aris-agent|aris-agent|https://github.com/tauhb/aris-agent|2026-10-27T02:36:56Z|github-repository-search|067695907ffa776afdf42595b08a7587e0c00424|2026-11-04
+1061|agent-harness-cmabery|agent-harness (CMABERY)|https://github.com/CMABERY/agent-harness|2026-10-26T07:50:30Z|github-repository-discovery|170d4c69a0c4b92c7de76ef8b362c5c4025a1786|2026-11-04
+1062|mariomagdy-foreman|foreman|https://github.com/MarioMagdy/foreman|2026-10-28T17:52:58Z|github-repository-search|219bf0961fa4c67caaa4e371fae63e497092d9b2|2026-11-04
+1063|deepseek-super-agent|DeepSeek Super Agent|https://github.com/LofiSu/deepseek-super-agent|2026-10-31T15:22:14Z|github-repository-discovery|a1985c06b2c1520f14b54817e22f73542f9e2d7d|2026-11-04
+1064|maxwell|Maxwell|https://github.com/AshyIsMe/maxwell|2026-10-18T08:00:25Z|github-repository-discovery|9d8a04976d24b0c706fb1c8f8c8b290e5a4e9acc|2026-11-04
+1065|argusai|ArgusAI|https://github.com/HG-ha/Argusai|2026-10-29T06:53:19Z|github-repository-search|5f7aa0844ae0341f3563da2a4d171e3fb797d3ac|2026-11-04
+1066|kehai|Kehai|https://github.com/sh1ny/kehai|2026-10-28T15:02:00Z|github-repository-discovery|170d97ae4f89ccda16e513abc4d9a531f8558c38|2026-11-04
+1067|must-company-ax-booster-open-agent-harness|Open Agent Harness|https://github.com/MUST-Company-AX-Booster/Open-Agent-Harness|2026-10-22T03:08:19Z|github-repository-search|2b17fda4b5f0fe55dd577913aad8bd5febd4ba92|2026-11-04
+1068|7ar-harness|7ar harness|https://github.com/7ar-chat/harness|2026-10-28T16:57:27Z|github-repository-search|89edbffde74f4aa2c7675dc07615f26ab76cae91|2026-11-04
+1069|plumb|Plumb|https://github.com/Inception3D/Plumb|2026-10-21T03:13:28Z|github-repository-search|02ea0be7f4a17cd04e8569dbc9749c3ebf18faf4|2026-11-04
+1070|opencode-jarvis|OpenCode Jarvis|https://github.com/yizhi0107-bot/opencode-jarvis|2026-10-26T13:43:02Z|github-repository-discovery|fb8e47dc6525ec4ff4b4ef333ae7a8d8420c49d7|2026-11-04
+1071|inhuman|inhuman|https://github.com/here-build/inhuman-harness|2026-10-29T15:15:31Z|github-repository-search|01a9ceafbb17eb98ef16c0ea863d97cdf2b58f67|2026-11-04
+1072|gsh|gsh|https://github.com/kuangxing6367/gsh|2026-11-03T08:09:48Z|github-repository-search|d5d1c6160b24430b80d78f7e135bc28040faa287|2026-11-04
+1073|sceneevolve-code|SceneEvolve Code|https://github.com/haoyu-agent/SceneEvolve_Code|2026-10-27T13:51:55Z|github-repository-search|e6727f248eae77af31902b9c7e6a3fc46449f79f|2026-11-04
+1074|orco|Orco|https://github.com/CJVigil/Orco|2026-10-26T20:55:58Z|github-repository-discovery|148f21d5a4dcf4f833e87d9fa38d3a1bfbe9df59|2026-11-04
+1075|rexmod|rexmod|https://github.com/alpcanaydin/rexmod|2026-10-31T22:04:07Z|github-repository-search|fd0580e6a8648f7b62b4da81cb16be6b32835d52|2026-11-04
+1076|dougong|Dougong|https://github.com/zhanghaojie513/Dougong|2026-10-23T01:27:08Z|github-repository-search|5d7ff991baa0da919c580f418ed5415b50ba3a94|2026-11-04
+1077|contemplative-agent|Contemplative Agent|https://github.com/shimo4228/contemplative-agent|2026-03-08T07:57:12Z|github-repository-discovery|46ab9fc09ce62ce1a73364e055f82fc7b13043c7|2026-11-04
+1078|hildi|Hildi|https://github.com/one-king-studio/hildi|2026-10-24T18:15:23Z|github-repository-search|d5fb376ab918e02facdbdcc0fbf00dabb3f6a806|2026-11-04
+1079|posse|posse|https://github.com/ranger360ai/posse|2026-08-23T12:21:30Z|github-repository-discovery|bdd3954bb86adc2d0fac14175abe9443ba439794|2026-11-04
+1080|agentic-factory|Agentic Factory|https://github.com/bussard76/agentic-factory|2026-10-31T12:07:02Z|github-repository-discovery|7059e8bf028584045ce1274672eca7d50d185e9f|2026-11-04
+1081|kushagrathisside-bridle|Bridle|https://github.com/kushagrathisside/bridle|2026-10-22T18:34:53Z|github-repository-search|9b9b9f868c18958a921b6967fcd7d64acde877fc|2026-11-04
+1082|turri|turri|https://github.com/turri-oss/turri|2026-09-22T13:41:35Z|github-repository-search|47b578cafcab669a0ed3c02b9d0f1d5e17fcd8fa|2026-11-04
+1083|tirith|Tirith|https://github.com/andreseloysv/Tirith|2026-10-28T18:34:16Z|github-repository-search|be358146324a8a9c98e6649938205328160c79cf|2026-11-04
+1084|herdsman|herdsman|https://github.com/jirathip-dev/herdsman|2026-10-30T11:43:07Z|github-repository-search|efd970e817c2021439c5415739e695f4af119b1d|2026-11-04
+1085|gifford|Gifford|https://github.com/smellak/gifford|2026-10-28T11:34:44Z|github-repository-search|b618cff69f3f83a4513304c55ef34fd13bfd50f5|2026-11-05
+1086|tram|Tram|https://github.com/taewooyo/tram|2026-11-01T07:54:17Z|github-repository-search|cf676742728b4d85020b210c8f0e6aa922f51fd0|2026-11-05
+1087|mantel|Mantel|https://github.com/RealNarcissus/mantel|2026-10-24T15:50:00Z|github-repository-search|0b8d577e9401f3fcdf1349b7c72288de82eff792|2026-11-05
+1088|uni-robot-agent|Uni Robot Agent|https://github.com/Open-RUA/uni-robot-agent|2026-11-02T17:50:44Z|github-repository-search|2590ab48b7c24a72123597f2d5b04c9524e4329c|2026-11-05
+1089|beyon-control-plane|Beyon Control Plane|https://github.com/Beyon-Digital/control-plane|2026-10-29T11:32:10Z|github-repository-search|9dbe4012bdf8b2d2ee333402912b408aadd35e6d|2026-11-05
+1090|conductor-sdlc|Conductor SDLC|https://github.com/xpressabhi/agentic-sdlc-control-plane|2026-10-30T10:15:03Z|github-repository-search|60da52f1806dc5b2fe3297493224fe243d653d7f|2026-11-05
+1091|agent-harness-lab|Agent Harness Lab|https://github.com/mihazs/agent-harness-lab|2026-10-31T06:39:47Z|github-repository-search|1b165594818bab9f92605fb4bd5ec0c6f943c2fc|2026-11-05
+1092|safeagents|SafeAgents|https://github.com/huggingface/safeagents|2026-10-28T13:52:42Z|github-repository-search|0de8e22d2345b2379779161abbbffa72738a78a2|2026-11-05
+1093|harnessmm|HarnessMM|https://github.com/YuhuaJiang2002/HarnessMM|2026-10-26T07:04:06Z|github-repository-search|8c4ff0f98332fab2dca5916dee63970d87c554e6|2026-11-05
+1094|namidsh|NamiDSH|https://github.com/aa1143/NamiDSH|2026-11-05T06:10:10Z|github-repository-search|629e9efcb121b2805a2f3c48565144b732c0ff7f|2026-11-05
+1095|shim|Shim|https://github.com/Balanov/shim|2026-11-02T17:54:29Z|github-repository-search|22b485fe5ac516f8d1ae44de2edeb77e907cfe9e|2026-11-05
+1096|atoll|Atoll|https://github.com/Teraverse-AI/atoll|2026-11-03T02:45:12Z|github-repository-search|741adc0cb28c89458815588d4418afe9336adcbf|2026-11-05
+1097|enterprise-agent-harness-template|Enterprise Agent Harness Template|https://github.com/ashishpatel26/Enterprise-Agent-Harness-Project-Template|2026-10-23T05:21:57Z|github-repository-search|02d40b3cd712af07d5e5ccab12edee9980b988fe|2026-11-05
+1098|phuryn-mini-harness|Mini Harness|https://github.com/phuryn/mini-harness|2026-11-02T17:25:16Z|github-repository-search|7ae9fca8221c55bd3c38697a61075357e1a94c26|2026-11-05
+1099|halay|halay|https://github.com/halayhq/halay|2026-11-02T08:34:15Z|github-repository-search|49bccfcb75e805b7ab55bb40c92a109dcdc62c24|2026-11-05
+1100|jido-harness|Jido.Harness|https://github.com/agentjido/jido_harness|2026-02-14T18:07:21Z|github-repository-search|20fe00f7e954b8634b5ca73fc8cb7ee55230de24|2026-11-05
+1101|mint|mint|https://github.com/ketiyohannes/mint|2026-11-04T19:30:37Z|github-repository-search|0f98e1b4a17f9b73aabc6f8789e604d5902d648d|2026-11-05
+1102|mta|MTA (Minimal Terminal Agent)|https://github.com/Eric2i/minimal-terminal-agent|2026-11-03T22:45:23Z|github-repository-search|14147f6bbad6365a78b8112889958d109276c38b|2026-11-05
+1103|dark-factory|Dark factory|https://github.com/ruslantrachuk/dark-factory|2026-10-22T14:02:19Z|github-repository-search|a56142f7e79efdfa9aa8acee7596974b4efea174|2026-11-05
+1104|agentheim|Agentheim|https://github.com/heimeshoff/Agentheim|2026-04-24T16:13:56Z|github-repository-search|6af21c1cb11ee51d6cbe2305fc537f927b37a2d4|2026-11-05
+1105|blank|Blank|https://github.com/purplemacaron/blank|2026-11-03T13:41:35Z|github-repository-search|e7a48c0445599217f8fa2b7320dee6b446735345|2026-11-05
+1106|nipus-harness|nipus-harness|https://github.com/cUDGk/nipus-harness|2026-11-05T15:44:03Z|github-repository-search|0c0349ee7f37d9bc0334c1d5ea7802c49f8e950b|2026-11-05
+1107|durable-agent-harness|Durable Agent Harness|https://github.com/Eldergenix/Durable-agent-harness|2026-07-01T23:46:43Z|github-repository-search|c4af97c1636127ae577491f8c2b6935207076062|2026-11-05
+1108|incidentops-ai|IncidentOps AI|https://github.com/Maherimtiyaz/triage-agent|2026-10-21T11:59:42Z|github-repository-search|e4c32e06756a546bb2c61cca22e8d184dbf56c17|2026-11-05
+1109|ditto-harness|Ditto Harness|https://github.com/ditto-assistant/ditto-harness|2026-06-05T11:25:35Z|github-repository-search|8785d38b4aa64f7167860132204ec60c9cfece1b|2026-11-05
+1110|rubin-johnson-maestro|Maestro|https://github.com/rubin-johnson/maestro|2026-11-05T01:02:29Z|github-repository-search|0589ff3b2b0d25baabff196a1dd64c2147048b8e|2026-11-05
+1111|meka|meka|https://github.com/k4yt3x/meka|2026-03-04T14:29:20Z|github-repository-search|b7c188a831f888e8accecc1bbe7bd95a7a0112c8|2026-11-05
+1112|yoke|Yoke|https://github.com/sinabs/spring-agent-scope|2026-10-29T12:38:26Z|github-repository-search|9af73c2683773c5b4c08eca0ef79044f3aef2f3c|2026-11-05
+1113|proagent-os|ProAgent OS|https://github.com/jahonn/ProAgent-OS|2026-10-28T06:12:47Z|github-repository-search|543433e933e115a825d77a553067c1d22d9cec45|2026-11-05
+1114|quickmaths|QuickMaths|https://github.com/genproof/QuickMaths|2026-11-02T17:19:42Z|github-repository-search|c2dbb59e13b3cce451b86e600345361b34e8c5ba|2026-11-05
+1115|local-agent-broker|Local Agent Broker|https://github.com/BlackJaxDev/local-agent-broker|2026-11-02T23:35:06Z|github-repository-search|86b09380e3393126d6c540787a7576a61d21565b|2026-11-05
+1116|pandita-agent-harness|Pandita Agent Harness|https://github.com/bhandiwad/agent-harness|2026-11-05T16:14:24Z|github-repository-search|0827a48d5131537216e74cabd2acf78f0138686b|2026-11-05
+1117|crewdeck|CrewDeck|https://github.com/mnbresearch/crewdeck|2026-11-05T07:32:00Z|github-repository-search|7925ffb4c5e922f0081cce9ca59f62190b6e7864|2026-11-05
+1118|agent-harness-ticket-team|Agent Harness (ticket team)|https://github.com/bondie/agent-harness|2026-11-05T16:49:27Z|github-repository-search|6c011629ecf3f0cb2cfd72084502e58a31ad3206|2026-11-05
+1119|agentic-harness|Agentic Harness|https://github.com/skrvidz/agentic-harness|2026-11-05T02:43:41Z|github-repository-search|c67b6cec088d8f0054d9626adad6a22ea87fdbd6|2026-11-05
+1120|agent-control-tower|agent-control-tower|https://github.com/evolution301/agent-control-tower|2026-11-04T06:48:39Z|github-repository-search|14c6c98aa3ab741a5fe42afe10021d3b16deeb4d|2026-11-05
+1121|loopsmith|LoopSmith|https://github.com/Mohamed-jarboui/agent-runtime-harness|2026-11-05T01:25:57Z|github-repository-search|0c6c7b170bc553be38909800ceb5132e52299e52|2026-11-05
+1122|jarvis-ai-council|JARVIS AI Council|https://github.com/berkesecicii/free-multi-agent-ai-council|2026-11-05T01:34:37Z|github-repository-search|20a93de357da82c39255932da71dfb12aeea2f49|2026-11-05
+1123|agentwork|agentwork|https://github.com/Sinkear/agentwork|2026-11-04T01:38:00Z|github-repository-search|3aecbef55ac694d64cb77403092aa850279b60a8|2026-11-05
+1124|ai-chassis|ai-chassis|https://github.com/sergeiwallace/ai-chassis|2026-11-03T20:39:10Z|github-repository-search|ea39de12db1308c2a46ac7ffab38ead14ce39aaf|2026-11-05
+1125|durable-agent-runtime-faleovad|Durable Agent Runtime|https://github.com/Faleovad/durable-agent-runtime|2026-11-04T00:22:50Z|github-repository-search|fd75463b6c33f9b32aa1de4c3d8d0b75297bf589|2026-11-05
+1126|runloop|runloop|https://github.com/murilo-bassan/durable-agent-runtime|2026-10-28T18:09:12Z|github-repository-search|1d68208d017d27d1b21805753b51a3872c888a52|2026-11-05
+1127|orinos|Orinos|https://github.com/batin-sahin/orinos|2026-10-28T15:48:03Z|github-repository-search|fc0cf654ae8e53a41a6072cf410a9e6c1a8cb066|2026-11-03
+1128|darrenbuckner-agent-runtime|agent-runtime (darrenbuckner)|https://github.com/darrenbuckner/agent-runtime|2026-10-27T22:40:52Z|github-repository-search|cf9e59b2175c4f6a57cc3368bf61568d00d43d16|2026-11-05
+1129|harniqo|Harniqo|https://github.com/StateKnot/Harniqo|2026-10-29T07:09:45Z|github-repository-search|456f0f92786bd5753b08ec8a3c2db08c69e284dd|2026-11-03
+1130|minicode-agent|MiniCode Agent|https://github.com/BlairCode/minicode-agent|2026-08-29T02:36:29Z|manual-discovery|0c8bf466f2c1163403906253f2dc8be862fb828c|2026-09-29
+1131|patchpilot|PatchPilot|https://github.com/jx-grxf/PatchPilot|2026-04-22T17:12:58Z|manual-discovery|79eed49aa6c8daf7dd939047031c942424782abc|2026-09-29
+1132|suncode|SunCode|https://github.com/costanzo/suncode|2026-08-04T12:15:56Z|manual-discovery|623eb4c2d8b98546148e5b7294d1a0423ffea7b5|2026-09-29
+1133|quickcode|QuickCode|https://github.com/devincii-io/QuickCode|2026-07-26T20:43:52Z|manual-discovery|ac776f76b0243e248ff389c4b2dbdfc70475cce2|2026-09-29
+1134|vibe-coder|vibe-coder|https://github.com/jonathanhecl/vibe-coder|2026-04-19T05:49:28Z|manual-discovery|49f6598b756b3ec9440c80f16bdd556624a152f1|2026-09-29
+1135|agent01|Agent01|https://github.com/Babe153/Agent01-from-Scratch|2026-09-12T11:27:58Z|manual-discovery|7e4f5f82a1008d6276dfe1d6a97e68484665ecdd|2026-09-29
+1136|codeleveler|CodeLeveler|https://github.com/dengmengmian/CodeLeveler|2026-09-17T10:04:50Z|manual-discovery|b08f9013e1bd62801ef0eca60169f566f7fb6b5d|2026-09-29
+1137|cloi|Cloi|https://github.com/gabrielchasukjin/cloi|2025-05-01T21:58:43Z|manual-discovery|1da62db7aa3aed8b1e65f1e3fb69a89cf00707b9|2026-09-29
+1138|clouds-coder|Clouds Coder|https://github.com/FonaTech/Clouds-Coder|2026-03-05T15:58:51Z|manual-discovery|83a0d25aa59ef1bc8e295ec45104a9c7f0819c83|2026-09-29
+1139|clarvis|Clarvis|https://github.com/getclarvis/clarvis|2026-08-25T13:57:29Z|manual-discovery|17a550a7fff59752a1917c3c88dbe9a2aef09bdf|2026-09-29
+1140|oxi|Oxi|https://github.com/maziluiosif/oxi|2026-04-11T19:41:07Z|manual-discovery|da693ad021667ce2a2360182f572bb73b6812add|2026-09-29
+1141|picocode|PicoCode|https://github.com/shijizhi/picocode|2026-05-15T02:29:13Z|manual-discovery|c016d4ff9a84c6584f4c09706b05a364b2a5b5dd|2026-09-29
+1142|minidsh|MiniDSH|https://github.com/earthwalker17/MiniDSH|2026-08-21T12:04:05Z|manual-discovery|827c87e9f9785c4283f8b992126bd0413320152e|2026-09-29
+1143|paddles|Paddles|https://github.com/spoke-sh/paddles|2026-03-16T03:35:55Z|manual-discovery|eb7a03bfe0ba33123debd8cd8c0c97d073f55e33|2026-09-29
+1144|onion-harness|Onion Harness|https://github.com/chenofchina/onion-harness|2026-11-07T13:28:18Z|github-repository-search|dc2be116eddad9c45018d0d8590fa6cc96387bfe|2026-11-08
+1145|orchestrator-harness|Orchestrator Harness|https://github.com/dhoelzer/AgentOrchestrator|2026-11-07T11:43:45Z|github-repository-search|33fce2cc0d0b3dd4dcd0e7267391b45a2d4edded|2026-11-08
+1146|markov-harness|markov-harness|https://github.com/vokramd/markov-harness|2026-11-06T18:07:18Z|github-repository-search|6ffac34f74e6ee9c1e93cdff145c8d7656a0d769|2026-11-08
+1147|openprogram|OpenProgram|https://github.com/FuzzyKuji/OpenProgram|2026-11-06T08:14:58Z|github-repository-search|447264865e871e30e7f638b42cccfe25d826f8d0|2026-11-08
+1148|go-sre-harness|go-sre-harness|https://github.com/rainyZhou2/SreAgentHarness|2026-11-06T00:47:25Z|github-repository-search|218c2ce880cbbda33df6464b78aef96d201be913|2026-11-08
+1149|agentling|Agentling|https://github.com/lunarstack-co/agentling|2026-07-04T06:41:41Z|github-repository-search|6673e5833d7d9ba69ec33653b7cfed4e8ae9096a|2026-11-10
+1150|open-agent-sdk-python|Open Agent SDK Python|https://github.com/codeany-ai/open-agent-sdk-python|2026-04-01T17:27:39Z|github-repository-search|ab068156bf7db79cd23a883e8264a12803e23966|2026-11-10
+1151|yoagent|yoagent|https://github.com/yologdev/yoagent|2026-02-16T02:06:51Z|github-repository-search|f1495e7f5746445a269ec6a9d14fa8ac346b359d|2026-11-10
+1152|srchd|srchd|https://github.com/dust-tt/srchd|2025-07-28T20:04:44Z|github-repository-search|4b5ffb44bdc6bb1d2181d746ec951dd30f89ed08|2026-11-10
+1153|homerail|HomeRail|https://github.com/xiaotianfotos/homerail|2026-07-07T12:11:18Z|github-repository-search|7b734a06c712b454aad17b36ae385f120cfeb7bb|2026-11-10
+1154|frognano|FrogNano|https://github.com/microsoft/FrogNano|2026-08-25T15:56:06Z|github-repository-search|880dc674c075d7425908757b334eaca7c9e3185f|2026-11-10
+1155|androidharness|AndroidHarness|https://github.com/Sanuu7/AndroidHarness|2026-08-23T23:49:01Z|github-repository-search|341bc6252364d298b18bd9f1ab6592e3a67fe514|2026-11-10
+1156|cloudroom|Cloudroom|https://github.com/davidondrej/cloudroom|2026-09-17T18:56:56Z|github-repository-search|112f097c8a38c771d233270047f541761a81530a|2026-11-10
+1157|hexashell|HexaShell|https://github.com/HexaFuture/HexaShell|2026-10-09T12:33:05Z|github-repository-search|e0190ddb757955131578e9f9071f4ee8e7113f7a|2026-11-10
+1158|taskquay|TaskQuay|https://github.com/wrfgup/taskquay|2026-09-06T10:51:26Z|github-repository-search|d1e2850b5a35968be88ae6db22e5742cffd27679|2026-11-10
+1159|claw-empire|Claw-Empire|https://github.com/GreenSheep01201/claw-empire|2026-02-18T13:42:25Z|github-repository-search|66a24ea7df2435ef897c48c147deb7ec572c01c2|2026-11-10
+1160|axisagentic|AxisAgentic|https://github.com/XYZ-AI-Lab/AxisAgentic|2026-07-23T04:03:31Z|github-repository-search|0aa54b14307942edc4401831110d8e7f726ec738|2026-11-10
+1161|agentdock|AgentDock|https://github.com/uvwt/agentdock|2026-05-25T13:05:50Z|github-repository-search|43b80c72fbd6b3952e7b46b311aa4eeaededdbde|2026-11-10
+1162|nonstop-agent|Nonstop Agent|https://github.com/seolcoding/nonstop-agent|2025-12-30T13:33:59Z|github-repository-search|bc950dcc36cb3fbe92388bd3616e0da53a3ed265|2026-11-10
+1163|salazar|Salazar|https://github.com/shawnpetros/salazar|2026-03-27T15:20:42Z|github-repository-search|e16841146e2ef2d71aa99117334939037e9804ff|2026-11-10
+1164|ruhui-agent|RuHui Agent|https://github.com/Andy1890/ruhui-agent|2026-11-08T11:31:18Z|github-repository-search|4bbff9f3094f5024edb7e25ba36b4c31d55df7d6|2026-11-11
+1165|codeden|CodeDen|https://github.com/leonvanzyl/codeden|2026-11-07T08:24:26Z|github-repository-search|8a05e5c2117b8ee5794f75538953a92e8f51b1ae|2026-11-11
+1166|borg|Borg|https://github.com/joydle/borg|2026-11-07T17:34:02Z|github-repository-search|be9d9cf613a16ef13772c3fc4ddcfae27321579d|2026-11-11
+1167|axi|Axi|https://github.com/devsohm/axi|2026-11-09T09:31:32Z|github-repository-search|b1d0fe007535f1c59d08c1f06e014c4558a4862d|2026-11-11
+1168|lumak|LumaK|https://github.com/kuLm1Fs/lumak-ts|2026-11-08T05:48:35Z|github-repository-search|ef1d2ddb16630e537c205fadb11031ba7bae6131|2026-11-11
+1169|openrecoding|OpenRecoding|https://github.com/jiaxz/open-recoding|2026-11-07T11:37:41Z|github-repository-search|4d726930706bd24ff1f99803cf8e1678cae8c61b|2026-11-11
+1170|slack-agent-runtime|Slack Agent Runtime|https://github.com/sakomws/slack-agent-runtime|2026-11-06T09:10:36Z|github-repository-search|16bb262715b7bacb64c7466cf106063c2fdf6c93|2026-11-11
+1171|orchi|Orchi|https://github.com/adamentwistle/orchi-build|2026-11-04T13:04:06Z|github-repository-search|db5a720ad7cccfd579e26b7ced7a1bbdcf586306|2026-11-11
+1172|milletcode|MilletCode|https://github.com/milletcode/milletcode|2026-11-11T03:08:04Z|github-repository-search|2278a648381e3279bb1f29ed54cf48ad19c44d66|2026-11-11
+1173|personal-agent-runtime|Personal Agent Runtime|https://github.com/Sweetienite/personal-agent-runtime|2026-11-03T05:30:15Z|github-repository-search|41940107f285b6be0679962abe37be0e8d6441fe|2026-11-11
+1174|go-agent-harness|Go Agent Harness|https://github.com/shalyhinpavel/go-agent-harness|2026-11-11T07:17:55Z|github-repository-search|362eef286581c67c8d384369d03873aad0807843|2026-11-11
+1175|gamai-trust-layer-rush|gamAI Trust Layer / rush|https://github.com/gamai-io/evidence-first-agent-runtime|2026-10-22T11:20:12Z|github-repository-search|0e02276df1c99c572949bec59fb8e7d20609a109|2026-11-11
+1176|cuijiejie-open-agent-harness|Open Agent Harness|https://github.com/cuijiejie/open-agent-harness|2026-11-04T05:53:33Z|github-repository-search|9673ebb1ab77e89042a95e6c64cf19e2e2794943|2026-11-11
+1177|heaw|heaw|https://github.com/DaDozlov/harness-agent|2026-11-03T09:17:15Z|github-repository-search|dfff7b2bfbd6fb08cb754461124ac8dab2053622|2026-11-11
+1178|hyperscale-agent-meta-harness|Hyperscale Agent Meta Harness|https://github.com/aws-samples/sample-hyperscale-agent-meta-harness|2026-10-27T13:33:20Z|github-repository-search|3f80c19d2007415b97dd446f7b55d00349dc714d|2026-11-11
+1179|tiny-agent|tiny-agent|https://github.com/HowProgrammingWorks/Agent|2026-08-28T13:50:08Z|github-repository-search|d4822a9de234ff5dd7a2c7e40f1e2333b10c7827|2026-11-11
+1180|tirx-harness|TIRx Harness|https://github.com/mlc-ai/TIRx-harness|2026-09-29T16:30:57Z|github-repository-search|370b7461a4424edbd22238f6e6882b2a71e0ad5d|2026-11-11
+1181|botler-agent|botler-agent|https://github.com/crossoverJie/botler-agent|2026-08-20T01:55:18Z|github-repository-search|6dd4986fd236f75053f15905f66adcb0df9a8431|2026-11-11
+1182|sailry|Sailry|https://github.com/sailry/sailry-harness|2026-09-30T10:17:01Z|github-repository-search|eaad1b7f18e448c8c4e9e9286e19560c8a351ae1|2026-11-11
+1183|mist|mist|https://github.com/mist-agent-harness/mist-agent|2026-08-13T09:09:29Z|github-repository-search|4e87b332140ce3d2eabeff7b4e16532c2c56a6be|2026-11-11
+1184|wittycode|WittyCode|https://github.com/WittyRyuji/WittyCode|2026-11-11T08:25:53Z|github-repository-search|67af7d8fb0851cd4623c7b94993deddcb766ec1f|2026-11-11
+1185|endo|Endo|https://github.com/longsurf-ai/endo|2026-10-14T22:42:46Z|github-repository-search|bd7ec037f63d52766af5c80c82b8e185dd8b5380|2026-11-11
+1186|soduwork|SoduWork|https://github.com/mdiri-ai/SoduWork|2026-10-29T02:43:14Z|github-repository-search|97b9c2118a966869a862ef3aa3181ccb77c3dd3b|2026-11-11
+1187|roboharness|RoboHarness|https://github.com/BinceQu/RoboHarness|2026-10-07T04:39:45Z|github-repository-search|69b811646beaf6409194fc505ee70fb45e12da44|2026-11-11
+1188|line-harness|Line Harness|https://github.com/LineLuLan/line-harness|2026-11-07T09:53:17Z|github-repository-search|63c98c60b18cfe603381890e104a043627b35ccf|2026-11-11
+1189|dsh-superagent|dsh-superagent|https://github.com/deepseek-ai/dsh-superagent-prototype|2026-10-31T09:32:46Z|github-repository-search|8c32a9dc5d72c033816c6a8110b37f40cf94fba4|2026-11-13
+1190|helixharness|HelixHarness|https://github.com/didi/helixharness|2026-10-27T08:14:08Z|github-repository-search|8b23069fb464104ce556798ec69737f7eba469b3|2026-11-13
+1191|agent-autoloop|Agent Autoloop|https://github.com/KKKKhazix/agent-autoloop|2026-11-03T08:02:11Z|github-repository-search|55189165943bcdd39b113faceb97b8e1eeacabbd|2026-11-13
+1192|happyhands|HappyHands|https://github.com/ShuaiMXu/happyhands|2026-10-25T14:10:24Z|github-repository-search|d469a02cb9b98c5f1a85b05201f5401bbec20ebf|2026-11-13
+1193|sapper-v2|sapper-v2|https://github.com/N1nEmAn/sapper-v2|2026-10-30T15:12:35Z|github-repository-search|7b75e6f1f5d5b4ae0c55878b0dd0994d9b08f1fb|2026-11-13
+1194|ai-scientist-v3|AI-Scientist-v3|https://github.com/SakanaAI/AI-Scientist-v3|2026-10-11T13:20:48Z|manual-discovery|df8313889a004f8a44a472e19a833cd547bb828a|2026-11-14
+1195|akmatori|Akmatori|https://github.com/akmatori/akmatori|2025-12-29T22:53:58Z|manual-discovery|be62d926fe6d92dceb5cf12e9a95cb587433cdf1|2026-11-14
+1196|mu|mu|https://github.com/qybaihe/mu|2026-09-22T11:56:05Z|github-repository-search|ba0aeb2d2a6f6caa5809f7bb314642827bc11a96|2026-11-15
+1197|comet|Comet|https://github.com/rpamis/comet|2026-05-14T09:22:35Z|github-repository-search|78b1b11ae75648c6f387e01d889f2ef097d6e8df|2026-11-15
+1198|flujo|FLUJO|https://github.com/mario-andreschak/FLUJO|2025-02-26T20:23:56Z|github-repository-search|968a495afe85ae93f078738812a0985f615dae71|2026-11-15
+1199|lemma|Lemma|https://github.com/lemma-work/lemma-platform|2026-06-23T12:53:55Z|github-repository-search|56dc83dd583821be83e01561b00484ac9efcf454|2026-11-15
+1200|devspace|DevSpace|https://github.com/Waishnav/devspace|2026-06-14T16:57:27Z|github-repository-search|559781284677e5b128aa44a2c95f8bdb0c72b7c0|2026-11-15
+1201|agentrove|Agentrove|https://github.com/Mng-dev-ai/agentrove|2025-12-15T00:46:56Z|github-repository-search|a1cfe4999f50646b00dcab696483d1526071291b|2026-11-15
+1202|intentd|Intentd|https://github.com/intent-hq/intentd|2026-06-17T13:26:39Z|github-repository-search|1d20c2aefafe69395e1a2ec5a82fee988743a564|2026-11-15
+1203|sovereign|Sovereign|https://github.com/HexaField/sovereign|2026-03-11T10:05:19Z|github-repository-search|a485bb260556b11140606f6de194459902a9977c|2026-11-15
+1204|houston|Houston|https://github.com/theogmiguel/houston|2026-09-19T02:43:31Z|github-repository-search|ade380fd1a4696c232c4f1fc671331b9a1ee08f3|2026-11-15
+1205|agenticos|AgenticOS|https://github.com/patil-shubham-dev/AgenticOS|2026-05-18T17:50:45Z|github-repository-search|d9c91c66cc3d32f78074ffc96cfd365f6368a80b|2026-11-15
+1206|swarm-agent-kit|Swarm Agent Kit|https://github.com/moseleydev/swarm-kit|2026-03-26T10:19:53Z|github-repository-search|56cc87688feaaa4ac9ded2e5ee65b7e7ceeb34cb|2026-11-16
+1207|praktor|Praktor|https://github.com/mtzanidakis/praktor|2026-02-13T13:59:23Z|github-repository-search|194025ff7f1451bb20d301bb8dc26818133eb450|2026-11-16
+1208|daytona-background-agents|Daytona Background Agents|https://github.com/jamesmurdza/background-agents|2026-03-02T08:51:12Z|github-repository-search|1b4d4d76be8e3e9bedec77ac0fc4f6124715d4e3|2026-11-16
+1209|wuu|Wuu|https://github.com/blueberrycongee/wuu|2026-04-06T18:59:44Z|github-repository-search|5ef7adcb8a967346ec98d2da693b92d8a4200fc9|2026-11-16
+1210|armada|Armada|https://github.com/jchristn/Armada|2026-03-09T06:13:50Z|github-repository-search|bc1114bc72dfb491793f02ddf9bb2fff381d1bb2|2026-11-16
+1211|docatlas-harness|DocAtlas Harness|https://github.com/microsoft/DocAtlas-Harness|2026-07-10T09:44:07Z|github-repository-search|183be5498432b0e911e6e74daa177f8b6fd2532f|2026-11-16
+1212|samizdat|Samizdat|https://github.com/samizdat-code/samizdat|2026-08-21T20:22:35Z|github-repository-search|6202b4fc4ce7b6d67025ef321b49d86d178f15a0|2026-11-16
+1213|uh-universal-harness|UH — Universal Harness|https://github.com/Antoine-Thomas/UH-Universal-Harness|2026-11-11T18:00:19Z|github-repository-search|5b63113bc6096779500bb1c99e624919bcf48fc0|2026-11-16
+1214|librecode|LibreCode|https://github.com/omarluq/librecode|2026-04-06T00:41:00Z|github-repository-search|1e7ba321306bc5e01a58f4ee9c53f18178f2cb96|2026-11-16
+1215|openevolve|OpenEvolve|https://github.com/algorithmicsuperintelligence/openevolve|2025-05-15T11:46:52Z|github-repository-search|88efea9ea1c5698bb4a5db037bf3cd78644802d5|2026-11-16
+1216|byob|byob|https://github.com/Scronkfinkle/byob|2026-11-09T23:59:19Z|github-repository-search|f32aa7a31bdf696e8ab1dbb686db151ba402738b|2026-11-16
+1217|pine-trie|pine·trie|https://github.com/halecraft/pinetrie|2026-10-26T20:32:10Z|github-repository-search|0f4483f4aa86058347448f616848b475cb8c0fa5|2026-11-16
+1218|vigent|vigent|https://github.com/farming-labs/vigent|2026-11-07T00:59:11Z|github-repository-search|16a071f366c6507c7f275008e3af4009488884cc|2026-11-16
+1219|poco|Poco|https://github.com/poco-ai/poco-claw|2026-01-08T10:48:17Z|github-repository-search|f4055e64f66e547a687206bac6e1891a97409448|2026-11-16
+1220|orloj|Orloj|https://github.com/OrlojHQ/orloj|2026-03-14T23:50:50Z|github-repository-search|43173acfcf777e77c834f0cb87edee53d06f235a|2026-11-16
+1221|legion|Legion|https://github.com/software-mansion/legion|2025-12-29T21:50:17Z|github-repository-search|24322c80bf194fe392e3f282ac1a4434aecd5696|2026-11-16
+1222|pydantic-deep|Pydantic Deep|https://github.com/vstorm-co/pydantic-deepagents|2025-11-29T14:36:36Z|github-repository-search|650b592b6accd7dc994226abbaa0cf717527e457|2026-11-16
+1223|sol-pi|SoL-Pi|https://github.com/NVlabs/SoL-Pi|2026-09-02T14:48:47Z|github-repository-search|219568034fa54ed121ede80961655e33dfb9d0e3|2026-11-16
+1224|conardli-easy-agent|Easy Agent|https://github.com/ConardLi/easy-agent|2026-04-10T14:25:59Z|github-repository-search|48314ccec4b3bbbd119ceebb4c62eebc90bc8d3c|2026-11-16
+1225|gocode|gocode|https://github.com/AlleyBo55/gocode|2026-04-01T09:21:38Z|github-repository-search|d941b2af44f4c71fcf279e815fcfb785eab51c2a|2026-11-16
+1226|fetch|Fetch|https://github.com/Traves-Theberge/Fetch|2026-02-01T20:25:27Z|github-repository-search|efb6e0b4a8b72e436929b44a355a29d02e72a221|2026-11-16
+1227|openvlharness|OpenVLHarness|https://github.com/uclanlp/OpenVLHarness|2026-10-15T06:01:30Z|github-repository-search|c080224d31774fcf1b3c0f55abb71d143f7f3501|2026-11-16
+1228|hivemind|Hivemind|https://github.com/Emiyaaaaa/HiveMind|2025-08-28T09:15:44Z|github-repository-search|05f7d3e79cd24f75b432bcddfe5aa0877eb5a64b|2026-11-16
+1229|kybern|Kybern|https://github.com/Tresnanda/kybern|2026-09-03T05:00:25Z|github-repository-search|7489196e4d63cde31a97e705e57f0dcdab889338|2026-11-17
+1230|sloop|Sloop|https://github.com/hamish-mackie/sloop|2026-07-15T11:58:40Z|github-repository-search|0d86a9193e80e9527f6ad3b09904030d6a2877ed|2026-11-17
+1231|polar-prorl-agent-server|Polar (ProRL Agent Server)|https://github.com/NVIDIA-NeMo/ProRL-Agent-Server|2025-09-24T04:07:13Z|github-repository-search|ff9a83605ba0b44fed1331ec60cc9d9f31b1e1d1|2026-11-17
+1232|browsentic|Browsentic|https://github.com/imshaikot/browsentic|2026-07-24T23:02:32Z|github-repository-search|9c0892a457e86cf2a5c3d1f4a8eea7eeb0900632|2026-11-17
+1233|hive-workflow-engine|Hive (workflow engine)|https://github.com/ivankuznetsov/hive|2026-04-25T11:22:04Z|github-repository-search|9229e25af42398979a8b11ff923e98471f55f543|2026-11-17
+1234|conductor-agents-security-harness|Conductor Agents — Security Harness|https://github.com/conductor-oss/conductor-agents|2026-06-28T05:41:37Z|github-repository-search|f03f18a0e399d3613600ecb56b82afff66e417d6|2026-11-17
+1235|arestrix|Arestrix|https://github.com/frankalcantara/Arestrix|2026-10-03T03:30:58Z|github-repository-search|a8e1075f7303b977426565d0ae88707acdab6416|2026-11-17
+1236|agt|agt|https://github.com/blacsheep/agt|2026-10-13T03:39:26Z|github-repository-search|14ff89edc8f4f3c9e7be2c45ae11c903a794f5f0|2026-11-17
+1237|raxol-agent|Raxol Agent|https://github.com/DROOdotFOO/raxol-agent|2026-11-13T23:02:40Z|github-repository-search|e5b500988139674f39d957309b1db34988edc08a|2026-11-17
+1238|bowra|Bowra|https://github.com/Bowra/Bowra|2026-10-28T10:56:09Z|github-repository-search|c6f444b112c57f686ef7d0b7a0c814663e667293|2026-11-17
+1239|af4j|AF4J|https://github.com/datallmhub/agentflow4j|2026-04-29T12:38:27Z|github-repository-search|f9a7353f43f8a760d4f2d589f8d8eaf7e1c9a506|2026-11-17
+1240|eta|eta|https://github.com/0xfe-project/eta|2026-10-06T12:55:08Z|github-repository-search|6b62da886b225391a157c7486e93b85aef73a17c|2026-11-17
+1241|runtime-ai-scientist|Runtime AI Scientist|https://github.com/systemind-team/Runtime-AI-Scientist|2026-09-14T17:28:16Z|github-repository-search|16dc9399b21ebe4deffac25e40129341cc1ecef1|2026-11-17
+1242|fleet|Fleet|https://github.com/sbluemin/fleet-harness|2026-03-17T13:12:17Z|github-repository-search|2d763d6f2ea831b19c6cbbcf345ace054348105d|2026-11-17
+1243|hivegate|HiveGate|https://github.com/hivegate-ai/hivegate|2026-05-27T22:02:00Z|github-repository-search|96b918ba7834a2aaa914fbe3f0e1b40d4e6497f0|2026-11-17
+1244|agensh|Agensh|https://github.com/microsoft/Agensh|2026-08-27T02:56:13Z|github-repository-search|2dae4e14a653da48549fd9aa093f834841475d6c|2026-11-18
+1245|rojak|Rojak|https://github.com/StreetLamb/rojak|2024-12-26T04:33:26Z|github-repository-search|51966e6b8b03e8908eed80aafe0f63cdfee80b5f|2026-11-18
+1246|codex-orchestrator|Codex Orchestrator|https://github.com/kingbootoshi/codex-orchestrator|2026-01-17T05:56:49Z|github-repository-search|035d5813a1d93c4d8385ee4d5ff09a9416f6a749|2026-11-18
+1247|omegacode|omegacode|https://github.com/SawyerHood/omegacode|2026-06-05T21:40:36Z|github-repository-search|748d686a7950b3466e8d7fd014db32c4fb9fccf5|2026-11-18
+1248|nano-workforce|Nano Workforce|https://github.com/nanobpm/nano-workforce|2026-07-27T19:27:52Z|github-repository-search|db6e2f220d8d2a8512897df9cb279e79d6d5cd16|2026-11-18
+1249|frenzymath-archon|Archon|https://github.com/frenzymath/Archon|2026-03-22T16:49:05Z|github-repository-search|3fe2618870808d8c20912ab8b5aff80af275a1de|2026-11-18
+1250|phi-agent|phi-agent|https://github.com/hibuka-labs/phi-agent|2026-07-26T11:07:12Z|github-repository-search|7c9b17c40d0ecdc04f3e51ca3c5fe7be77b1421a|2026-11-18
+1251|metaswarm|metaswarm|https://github.com/dsifry/metaswarm|2026-02-02T07:13:32Z|github-repository-search|4bbb10abd301b9ec9d63371e296049cbc6043baa|2026-11-18
+1252|azure-agent-landing-zone-orchestrator|Azure Agent Landing Zone Orchestrator|https://github.com/Azure/agent-app-orchestrator|2023-06-27T14:29:47Z|github-repository-search|72909db145ca41b954e18261d89e50318bed592a|2026-11-18
+1253|konductor|Konductor|https://github.com/aws-solutions/konductor|2023-03-28T14:29:27Z|github-repository-search|09c34858ca2e704fb8572c91389a87255b1e1075|2026-11-18
+1254|green-agent|Green Agent|https://github.com/w512/Green-Agent|2026-09-05T17:45:58Z|index-addition|c829587716280cda6f98417f4fbc878acf86418b|2026-11-18
+1255|ainz|Ainz|https://github.com/wess/ainz|2026-09-02T00:04:07Z|index-addition|26e02248344307679d510593138c9eb9601feb9e|2026-11-18
+1256|pyxis|Pyxis|https://github.com/arthjean/pyxis|2026-06-15T13:02:55Z|index-addition|690665d686a1f6a44d4281b360a965ac338deffb|2026-11-18
+1257|harness-jordi-mar-al|Harness (Jordi Marçal)|https://github.com/jordimarsal/harness|2026-05-14T13:52:35Z|index-addition|2aa8ffde95ebe78f4f99f991b262530d5acc02a3|2026-11-18
+1258|tigrimosr|TigrimOSR|https://github.com/Sompote/TigrimOSR|2026-04-29T22:39:00Z|index-addition|e6056e803c81547f04a65178f0c0994fc36e016a|2026-11-18
+1259|self-evolving-agent-harness|Self-Evolving Agent Harness|https://github.com/tylerelyt/self-evolving-agent-harness|2026-09-15T03:16:47Z|index-addition|5e2663e7b1f9679f1cb122f244d492ee28b6ccbe|2026-11-18
+1260|k-brain|K-brain|https://github.com/Stack-Cairn/K-brain|2026-09-17T09:36:04Z|index-addition|3d7224343894861dc52a98f250d62faa84a3df0f|2026-11-18
+1261|limen|Limen|https://github.com/overment/limen|2026-08-14T06:24:37Z|index-addition|f1e3a54a6cd9c2baa4cf3d2acd2d1e640b1d5a75|2026-11-18
+1262|oar|OAR|https://github.com/botiverse/oar|2026-08-05T06:55:45Z|index-addition|a58672d52acb25f286c67831e114c1738588064c|2026-11-18
+1263|pi-fabric|Pi Fabric|https://github.com/fabric-runtime/pi-fabric|2026-07-13T14:35:18Z|index-addition|b166b4c72c58c74c7aa8c81aeda46e344d89eb68|2026-11-18
+1264|smart|SMART|https://github.com/awslabs/social-messaging-agent-runtime-toolkit|2026-10-01T02:59:03Z|index-addition|2068968416fffc891d6d7ea42c641ff636c90f64|2026-11-18
+1265|doompi|DoomPi|https://github.com/AgiFlow/doompi|2026-08-22T11:14:53Z|index-addition|c3f057ab58a94667fb6f5c1e94c5a31e43bf84cf|2026-11-18
+1266|mini-dsh|mini-DSH|https://github.com/BeforeLanding/mini-DSH|2026-09-24T08:20:17Z|index-addition|0bff45e3463c38647bc0fb766e1687c31a07b1c9|2026-11-18
+1267|looper-nexu|Looper|https://github.com/nexu-io/looper|2026-04-11T02:48:29Z|index-addition|efc199d6d584e9cffca3464e190f060cc1b71f39|2026-11-18
+1268|venastine-research-harness|Venastine Research Harness|https://github.com/YahyaHammad/Venastine-Research-Harness|2026-07-09T14:26:20Z|index-addition|bcf78619b56ec8bffead629673f074b9a0a34a8c|2026-11-18
+1269|ub-agents|ub-agents|https://github.com/uberblick-ai/ub-agents|2026-10-01T12:17:03Z|index-addition|883bc1e4a241a573facaeb025489be59e7cb3428|2026-11-18
+1270|openagent|OpenAgent|https://github.com/openagt/openagent|2026-06-25T15:51:24Z|index-addition|f1461867acb5161efe5293b28dcb0dfb13c2f1af|2026-11-18
+1271|openoutbound|OpenOutbound|https://github.com/xyluxx/openoutbound|2026-09-27T08:16:07Z|index-addition|bc158cac6548ab54699442d159cc2130570b9a78|2026-11-18
+1272|miniclaude|MiniClaude|https://github.com/zmylol/MiniClaude|2026-06-29T10:05:39Z|index-addition|186ccb09f485aab9c5b60c8b7cc92351898de363|2026-11-18
+1273|tetriz-harness|Tetriz Harness|https://github.com/tetriz-ai/tetriz-harness|2026-10-15T08:02:34Z|index-addition|2351654be1cb1a042387cad227a7f039d4260664|2026-11-18
+1274|autohelix|AutoHelix|https://github.com/awslabs/AutoHelix|2026-07-07T21:58:46Z|index-addition|7ccc11341f16cfaa9039945b8bcb67684dba7a34|2026-11-18
+1275|rightcommit|rightcommit|https://github.com/rightcommit/rightcommit|2026-11-01T23:47:26Z|index-addition|d909627d71e010572202dfa4c3fe8019e296ae79|2026-11-18
+1276|happy-agent|Happy Agent|https://github.com/slopus/happy-agent|2026-07-04T16:23:33Z|index-addition|bd2bd009c30ca7202f793bd9189ecadc495aeae7|2026-11-18
+1277|pine|PINE|https://github.com/pmndre/pine|2026-11-10T23:18:48Z|index-addition|c9dbfd129a8574459e37cfa834662b0fa8ca8a1b|2026-11-18
+1278|open-cloud-agents|Open Cloud Agents|https://github.com/open-cloud-agents/ocagents|2026-10-23T10:01:47Z|index-addition|116f89171931e16cd7194122354815937b6ebef3|2026-11-18
+1279|octopus-si-os|Octopus SI OS|https://github.com/miuuyy/Octopus-SI-OS|2026-10-09T08:28:38Z|index-addition|68fd20dc7432909f964f9378b52b71b508e0185f|2026-11-18
+1280|orcha|Orcha|https://github.com/open-orcha/orcha|2026-06-16T23:56:36Z|index-addition|1ad8ce3bbce2c21bc916509e805c893e16d24c3d|2026-11-18
+1281|weora|Weora|https://github.com/yuzhiyang1/weora|2026-11-09T06:37:28Z|index-addition|b860b68d1aeff13d0b90394d3468bc9c60eff456|2026-11-18
+1282|auto-research-agent|Auto-research agent|https://github.com/rohanarun/Auto-research-agent|2026-10-13T16:44:50Z|index-addition|bdd59df709d0b5353856b1cc39e116226c57f5d4|2026-11-18
+1283|dsh-visual-workflow|dsh Visual Workflow|https://github.com/GZX2211/dsh-Visual-Workflow|2026-08-15T20:22:02Z|index-addition|4cd99b20713ef2a488522ccf5a95807274a1a6ab|2026-11-18
+1284|opencode-team|OpenCode Team|https://github.com/sametcelikbicak/opencode-team|2026-10-22T14:23:31Z|index-addition|02f9845682369d3435660bfee8b448168fd83268|2026-11-18
+1285|maat|Maat|https://github.com/mohannadrabie/maat|2026-08-23T03:19:16Z|index-addition|bf57b4b5013960b2aa34eb8c707f77d587f5b93e|2026-11-18
+1286|agystack|agystack|https://github.com/jtaroreh/agystack|2026-09-08T00:59:45Z|index-addition|93f43a58ade41ca8271499d3497154b2c6c3619d|2026-11-18
+1287|gascity|Gas City|https://github.com/gastownhall/gascity|2026-02-22T01:40:16Z|index-addition|03f6fe825cf0a54c677c241e4aaa7e76dade28a5|2026-11-18
+1288|llmcore|llmcore|https://github.com/araray/llmcore|2025-05-08T00:16:14Z|manual-discovery|1bd7540267a0a6cc26a069bf6211ea4824f20321|2026-11-19
+1289|namiagent|NamiAgent|https://github.com/aa1143/NamiAgent|2026-10-30T11:03:30Z|index-addition|13cdae0ac62571fc4e6e320d31651a01353de489|2026-11-19
+1290|mumei-agent|Mumei Agent|https://github.com/mumei-lang/mumei-agent|2026-03-20T11:56:01Z|manual-discovery|c9fc09cd22302ab5590ca2b2d664b8423bf7949d|2026-11-19
+1291|runvil-harness|runvil-harness|https://github.com/cppalliance/runvil-harness|2026-11-12T12:47:57Z|index-addition|ee199e3ae04366e02c61488c096f2981c057ff0b|2026-11-19
+1292|mybot|MyBot|https://github.com/yexi-by/MyBot|2025-12-28T20:13:00Z|manual-discovery|9449bed56bb9ae34ec0646111046a2d69001f6ab|2026-11-19
+1293|the-harness|the-harness|https://github.com/EvolvingLMMs-Lab/the-harness|2026-11-07T04:36:33Z|index-addition|2aa4105ce8c8ab143be95969fb1cc5944248e8fd|2026-11-19
+1294|metaforge|MetaForge|https://github.com/FidelOdok/MetaForge|2026-02-12T07:51:29Z|manual-discovery|6f39fdcfec4599e2cd68780432c26e6a4c14af96|2026-11-19
+1295|forceharness|ForceHarness|https://github.com/showlab/ForceHarness|2026-11-16T14:03:00Z|index-addition|733407c1ea90d8b474dff7809d9349d0f5f0b1d5|2026-11-19
+1296|emrg|EMRG|https://github.com/argszero/emrg|2026-07-18T00:42:17Z|manual-discovery|cd30b38e33c0b12765df5d1bf5e0ec5228d1d9b8|2026-11-19
+1297|penharness|PenHarness|https://github.com/morphllm/PenHarness|2026-11-11T23:38:12Z|index-addition|83c540fa9fe9f65b75d949b44e9199f02eb2bea6|2026-11-19
+1298|box-agent|Box Agent|https://github.com/Raccoon-Office/Box-Agent|2026-03-23T10:46:50Z|index-addition|060edcd2b551a05cd3c68b2c861f97b67a63a653|2026-11-20
+1299|timon|Timon|https://github.com/ai-timon/timon|2026-11-06T17:30:24Z|index-addition|15794bf8db23cb620a40645f273c9b18d7a4b030|2026-11-20
+1300|cogitator|Cogitator|https://github.com/cogitator-ai/Cogitator-AI|2025-12-29T22:04:18Z|index-addition|67b4fde644f648bc1df02a1ab38b211cf2171fbd|2026-11-20
+1301|garudust-agent|Garudust Agent|https://github.com/garudust-org/garudust-agent|2026-04-26T15:47:17Z|index-addition|905e7797fc1f71782c88e3af0ff7dfb7b9aca61a|2026-11-20
+1302|crossagents|CrossAgents|https://github.com/L1nkkkk/CrossAgents|2026-10-21T00:25:27Z|index-addition|3699662a2bae328ef2226fb8229e7d2b3d1f388f|2026-11-20
+1303|coven|Coven|https://github.com/OpenCoven/coven|2026-04-27T05:18:06Z|index-addition|8efc5657fabd2f8ff657a13e4d5f412c2803c159|2026-11-20
+1304|marius-agent-harness|agent-harness (Marius-Juston)|https://github.com/Marius-Juston/agent-harness|2026-10-11T07:31:57Z|index-addition|2c07a9c07da73bc8c981680a5c08fe9d8ed25f8c|2026-11-20
+1305|nemo-relay|NeMo Relay|https://github.com/NVIDIA/NeMo-Relay|2026-03-31T23:22:24Z|index-addition|e65fbbf5455014430feeaf5f25090af979df4779|2026-11-20
+1306|piglet|Piglet|https://github.com/mcpcpc/piglet|2026-11-15T17:41:21Z|index-addition|5d3179c06a7a3f1e541f5012884d98c7fddd41f1|2026-11-20
+1307|orchestrix|Orchestrix|https://github.com/aswin-kevin/orchestrix|2026-11-18T18:53:49Z|index-addition|34447e81f54a605cb780d534d8557573add273a3|2026-11-20
+1308|iphone-agent-harness|iPhone Agent Harness|https://github.com/cccat6/iphone-agent-harness|2026-10-17T16:57:20Z|index-addition|b6e8ec900ce3eb902ad3dff3553a5adf3efc2e2f|2026-11-20
+1309|keel|Keel|https://github.com/agent-sh/keel|2026-11-20T13:44:01Z|index-addition|1d78b0c70653325abe9eea2886d445458e22d467|2026-12-08
+1310|theseus|Theseus|https://github.com/zeroaltitude/theseus|2026-09-25T23:19:37Z|index-addition|58196a8655dc3fedcbb771c5be51a5944c28d9bf|2026-11-20
+1311|argentgo|argentgo|https://github.com/2118505078xyh1/argentgo|2026-11-19T06:42:30Z|index-addition|0230ad0cff78aee5c97d182b62f753e2fdb85d71|2026-11-20
+1312|featherweight|featherweight|https://github.com/aadhithya/featherweight|2026-11-18T09:02:08Z|index-addition|fc27810cc57580b9fa2fad41c311ca9abc22927c|2026-11-20
+1313|owner-operator|Owner Operator|https://github.com/lhotwll217/owner-operator|2026-06-04T04:58:41Z|index-addition|430e152441af7e2d72fdd392feab627ab2a36f8d|2026-11-20
+1314|coding-agent-harness|Coding Agent Harness|https://github.com/Breno-J-Oliveira/coding_agent_harness|2026-11-20T15:05:25Z|index-addition|7289baab4ada4e8b7d4ff5ba6e81d7bd0f99a05a|2026-11-20
+1315|codercraft|CoderCraft|https://github.com/sandraschi/codercraft|2026-11-05T11:49:56Z|index-addition|37a3b81ab052213c93a974f68e2264c28dc3b134|2026-11-20
+1316|prometadev-ui-harness|UI Harness|https://github.com/ProMetaDev/ui-harness|2026-11-16T13:12:18Z|index-addition|a20efcec26292af8457cb372b4f657f53574eda2|2026-11-20
+1317|phimint|phimint|https://github.com/hibuka-labs/phimint|2026-10-07T06:44:01Z|index-addition|5db119c9338f7f5844e927a36455fbdddf5f03a4|2026-11-20
+1318|shob|Shob|https://github.com/olovalabs/shob|2026-11-01T05:09:39Z|index-addition|381989bb4491d84e3053973df7ef97dbd67aed76|2026-11-20
+1319|ompdeck|OmpDeck|https://github.com/lavinhoque33/omp-deck|2026-10-22T02:59:59Z|index-addition|792cbff3d8c2ab041e03dcc33c5583fba38b4694|2026-11-20
+1320|mar|MAR|https://github.com/myagentroam/mar|2026-10-21T07:43:57Z|index-addition|a4bd266e50a662f12e939fea43121912e39e0780|2026-11-20
+1321|inferpal|Inferpal|https://github.com/EstaxNet/Inferpal|2026-05-18T23:09:44Z|index-addition|c9888bd709cb1516f8dbb3164883e15e2fd2a650|2026-11-20
+1322|dmoka-mini-harness|mini-harness|https://github.com/dmoka/mini-harness|2026-11-22T18:55:51Z|index-addition|4563935c87c4e22514a6ee3842fc51fc34ebe2fb|2026-11-24
+1323|provable-harness|provable-harness|https://github.com/0x471/provable-harness|2026-11-21T23:28:59Z|index-addition|c9055e9e5c010997c5ae174ae165b1ec5de9320e|2026-11-24
+1324|h|H|https://github.com/parlant/harness|2026-11-23T09:43:31Z|index-addition|a45a50835d9fc51712a3afe0a2f97e8970781a0e|2026-11-24
+1325|hexagon|Hexagon|https://github.com/NexusFox88/Hexagon|2026-11-20T04:17:47Z|index-addition|0998e49765d803fe4cd9b22f2b4c529190b975cc|2026-11-24
+1326|filament|Filament|https://github.com/invertibleMatrix/filament|2026-11-21T16:12:28Z|index-addition|380c620ba6cc037c39c2d994dfb55a2a5478649f|2026-12-08
+1327|mas-office|MAS Office|https://github.com/weixijia/mas-office|2026-11-06T18:51:25Z|index-addition|5a768ecac2260ba4cb21c5450593ad1b7d190041|2026-11-20
+1328|pipkin|Pipkin|https://github.com/garywu000/pipkin|2026-11-22T01:20:16Z|index-addition|46f759914189847d24cece8f1f42cb8de647a1ff|2026-11-27
+1329|anvil|Anvil|https://github.com/deeeeone/Anvil|2026-11-21T19:09:55Z|index-addition|276aa0fcf2bb4bf31dd1940b1b71935d9e0c7754|2026-11-27
+1330|zhifox|ZhiFox|https://github.com/Akxan/zhifox-agent-harness|2026-11-20T10:36:30Z|index-addition|0111a8477e4e199b9579d3e0c65b4505fb2eebe9|2026-11-27
+1331|byo-agent|byo-agent|https://github.com/lambeta/byo-agent|2026-11-19T05:56:47Z|index-addition|fde01bea33e93b31ecace32e5f1d656ce454ac25|2026-11-27
+1332|mare|mare|https://github.com/signalridge/mare|2026-11-24T13:13:47Z|index-addition|d126cc1f508f44e05e5e6f7e27d4f019d84dd2d9|2026-11-27
+1333|bluecollar|bluecollar|https://github.com/yeomyeonggeori/bluecollar|2026-08-02T16:02:05Z|index-addition|1aad1e6f77e7d81d9664df2e4461344aeac1a574|2026-11-27
+1334|forgeline|Forgeline|https://github.com/Nabwinsaud/forgeline|2026-11-23T07:28:31Z|index-addition|2a2d2b7d9ffcb7183f7b77261eb1f54a1fd729ad|2026-11-27
+1335|vesper|Vesper|https://github.com/Kernel-Hunter/vesper|2026-11-10T09:34:50Z|index-addition|82454abe5225a54101944bf6905dfefbc0000819|2026-11-27
+1336|rigger|Rigger|https://github.com/Borcioo/rigger-claude-code|2026-11-13T16:27:15Z|index-addition|eda9361632b4097add3ba2c102f756a5e8ceb739|2026-11-27
+1337|zhiming|ZhiMing|https://github.com/stanGSA/ZhiMing|2026-10-12T17:59:38Z|index-addition|9e092aecf37f9d7b92cbb22a67594721ce86b57b|2026-11-27
+1338|ulei|ulei|https://github.com/pasekahq/ulei|2026-11-16T11:39:08Z|index-addition|6f0132775c0bd13264c0abfb74ff367aa5e46160|2026-11-27
+1339|penelope|Penelope|https://github.com/LaertesAI/Penelope|2026-11-24T18:46:29Z|index-addition|99ffa8fb41a4dfc944efb995a0264956f2d983d7|2026-11-27
+1340|clara-code|Clara Code|https://github.com/ClarkQAQ/clara-code|2026-11-11T13:46:28Z|index-addition|9a9708dcc8828c934fadd22f32e053681a2718b8|2026-11-27
+1341|beastron|Beastron|https://github.com/baokhang83/beastron|2026-11-18T04:36:28Z|index-addition|6fc36dcef46ee2b000e7c1fee07ad1d2b24b7561|2026-11-27
+1342|dolly|Dolly|https://github.com/rozenmd/dolly|2026-11-11T09:40:33Z|index-addition|d77ef9ff2eca1aa379ed3260eaf52a164be05d4d|2026-11-27
+1343|ple-harness|PLE Harness|https://github.com/afei8732-hub/ple-harness|2026-11-27T19:19:09Z|index-addition|1fa2ad473f5f4fc48b7be01b0b933c6fa3f486c9|2026-11-28
+1344|duo|Duo|https://github.com/kkkarthik6/duo-agents-harness|2026-11-24T02:59:54Z|index-addition|ab366d9ed0dfd327b9ed536e234ff2ce219351a4|2026-11-28
+1345|hadal|Hadal|https://github.com/T-Crypt/hadal|2026-11-16T13:48:34Z|index-addition|b6eea00a3058491f185c0bcc76ac550caa54e098|2026-11-28
+1346|serra|Serra|https://github.com/isacssw/serra|2026-11-20T10:12:36Z|index-addition|fb356389548b8691685a552c527b4a3ef19091d5|2026-11-28
+1347|zeroburn|ZeroBurn|https://github.com/thoufeeque22/zeroburn|2026-11-20T20:15:56Z|index-addition|5f4f3fc8991677d0bd3ceb8ef01f2ee3d08e6d2d|2026-11-28
+1348|omega|OMega|https://github.com/code10/OMega|2026-11-15T06:18:23Z|index-addition|d9189cea97eff90d0b5d2563e082081491e5d8f8|2026-11-28
+1349|jucode-cli|JuCode CLI|https://github.com/luo-ca/JuCode-CLI-OSS|2026-11-22T10:39:55Z|index-addition|c012eb09d7ebee3fd0d7536330052e86c2c2193e|2026-11-28
+1350|ai-agent-harness|AI Agent Harness|https://github.com/RameshKatla/ai-agent-harness|2026-11-26T16:00:23Z|index-addition|691f09f7659fa9e0c3741f93e4e8e69293ac7aa5|2026-11-28
+1351|atlas-ade|Atlas ADE|https://github.com/The-Anthropocene/ade|2026-11-16T13:53:07Z|index-addition|b719450d92b86e546b0bd8b8ddc4d66d050e0064|2026-11-28
+1352|alpacawork|AlpacaWork|https://github.com/alpacakit/alpacawork|2026-11-19T06:11:24Z|index-addition|6bebae6f24cba458a27514a36d301a116486223f|2026-11-28
+1353|avalon-harness|Avalon Harness|https://github.com/GeneralReasoning/avalon-harness|2026-11-18T16:57:15Z|index-addition|817220ed3847ff70bca5f5eba7a8f9a713039775|2026-11-28
+1354|thread|thread|https://github.com/Phytonking/thread|2026-11-01T19:02:58Z|index-addition|b5516679c749da4410feda7c6b4b3cc67f4b4f06|2026-11-28
+1355|wenninghan-omniharness|OmniHarness|https://github.com/WenNinghan/OmniHarness|2026-11-14T07:09:24Z|index-addition|482c7e75582fa25700f71e339f55b4fd43bfba0f|2026-11-28
+1356|towa|towa|https://github.com/gfx-labs/towa|2026-11-11T06:57:47Z|index-addition|831b8cdf063d904fde4c8dab4a2856dfbde1c90d|2026-11-28
+1357|vieforge|VieForge|https://github.com/vieforge/vieforge|2026-11-26T02:36:33Z|index-addition|9a4b7665326909f6ffd8e0e89dbf16505d0ad373|2026-11-28
+1358|xarencode|XarenCode|https://github.com/adamelhadrii/xarencode|2026-11-24T22:57:32Z|index-addition|3ace631e90b1580ee903bc0586a9c16fcd688f90|2026-11-28
+1359|ni-agent|Ni Agent|https://github.com/zhimoe/ni-agent|2026-11-25T07:04:22Z|index-addition|1d2fdc5e8cbdc959d5e22fd3e6c823bc0c48101c|2026-11-28
+1360|tern-sanyam-wadhwa|Tern (Sanyam Wadhwa)|https://github.com/SanyamWadhwa07/tern|2026-11-25T18:53:24Z|index-addition|82f77c085d28ee395af076dd0da455aa0623a651|2026-11-28
+1361|forge-debarshi29|Forge (debarshi29)|https://github.com/debarshi29/forge|2026-11-21T06:47:51Z|index-addition|05e355d343fa7dbce81738cb060d88d4a2a362d5|2026-11-28
+1362|chiron|Chiron|https://github.com/qsrahman/chiron|2026-11-19T07:49:56Z|index-addition|dbf764c9e99aa666dcd66f9d8359c068f5b486d4|2026-11-28
+1363|dcode|DCode|https://github.com/dikaofcx/dcode|2026-11-28T09:31:20Z|index-addition|a28f4c907ac4cf999aa24909f461d24e98bf2a91|2026-11-28
+1364|minimal-code|Minimal Code|https://github.com/Undertaker-afk/minimal-code|2026-11-27T22:48:10Z|index-addition|13c89d164d2295b6165bac6c32de87b374ee4f5e|2026-11-28
+1365|jiaoag|Jiaoag|https://github.com/kennethfan/jiaoag|2026-11-11T01:54:31Z|index-addition|c487f64b47365e3cce883b724c970d5ace39c33b|2026-11-28
+1366|win7harness|WIN7Harness|https://github.com/MC5lan/WIN7Harness|2026-11-20T10:22:02Z|index-addition|db83942a00204c129a9eaa585cfc1de1a66e8b31|2026-11-28
+1367|carumine-localharness|LocalHarness|https://github.com/carumine/localharness|2026-11-28T08:47:01Z|index-addition|dae93ff8433035df58598b1a793aa4be2fdf72e0|2026-11-28
+1368|barb|Barb|https://github.com/tdotlab/barb|2026-11-21T16:43:42Z|index-addition|1c911d0a549c99135a67a5a584df556442d47548|2026-11-28
+1369|hrn-lunateque|hrn (lunateque)|https://github.com/lunateque/hrn|2026-11-27T13:47:33Z|index-addition|1b2044d009641dd08b9bf320fa4ee5ad6080c0ad|2026-11-28
+1370|kvalah|kvalah|https://github.com/AranAragan/kvalah|2026-11-23T09:18:40Z|index-addition|e7b022d439a403c48d03b9f5aaa4351207046250|2026-11-28
+1371|clam|clam|https://github.com/dh1011/clam|2026-11-26T20:46:23Z|index-addition|d19b91eee2654636eac407281c96799f0502263e|2026-11-28
+1372|yonty-bot|Yonty Bot|https://github.com/DwDestiny/yonty-bot|2026-11-21T17:57:06Z|index-addition|b9192a20487e5b94ec9c20a2d39d93f9945fd6e6|2026-11-28
+1373|janus|Janus|https://github.com/janus-sh/Janus|2025-03-09T18:45:54Z|index-addition|d986b349ea73e48a93cf7b905e48a678e2dc674e|2026-11-29
+1374|clio|CLIO|https://github.com/SyntheticAutonomicMind/CLIO|2026-01-18T16:28:55Z|index-addition|0ee4bc23bfb730daf2a609e7aaa09dcb9ea6fd88|2026-11-29
+1375|eagent|eagent|https://github.com/ericflo/eagent|2026-09-07T01:18:43Z|github-repository-search|4d1f5dc8a10c097f608191b3bb8a1e639d3499c9|2026-11-29
+1376|miyu|Miyu|https://github.com/miyu-agent/miyu|2026-04-24T12:07:08Z|index-addition|2e179f368faf15898acf7ae29bc8e356aa6b988c|2026-11-29
+1377|orb|Orb|https://github.com/OrdalieTech/orb|2026-07-21T08:37:34Z|github-repository-search|446b18253d64b10423d7dd66057eacc622d94fe5|2026-11-29
+1378|don-t-be-michael|Don't Be Michael|https://github.com/agentvivekkumar/dontbemichael|2026-09-15T03:39:15Z|index-addition|386ca65d09f00b1b89fdcaf94e05ee29dbec70f9|2026-11-29
+1379|vibeframe|VibeFrame|https://github.com/vericontext/vibeframe|2026-02-01T06:58:09Z|index-addition|0eec94c3b44cf3290e28b963aa111ab699db3867|2026-11-29
+1380|divvy|Divvy|https://github.com/esrrhs/divvy|2020-11-20T02:27:11Z|github-repository-search|799d9c168fbf8d26b92ff81e574d212bc43cf953|2026-11-29
+1381|orch-guria-studio|Orch (Guria Studio)|https://github.com/Guria-Studio/orch|2026-08-21T18:21:33Z|github-repository-search|871aa673532631e8983f2b888334933cd561e0c1|2026-11-29
+1382|abacus|Abacus|https://github.com/empero-org/abacus|2026-06-22T12:59:40Z|github-repository-search|f14a3292680867dd619a44e437b2d31b3b34f623|2026-11-29
+1383|nightgauge|Nightgauge|https://github.com/nightgauge/nightgauge|2026-07-22T00:33:02Z|github-repository-search|4d9d461770f3f35eb8e38b05a2b9f8529b732894|2026-11-29
+1384|sigit-code|siGit Code|https://github.com/getsigit/sigit|2026-03-19T11:51:12Z|github-repository-search|a34c74e5279858972818a58d747d60d853f43557|2026-11-29
+1385|voff|voff|https://github.com/orhun/voff|2026-09-05T23:22:13Z|github-repository-search|412f7bc0686fdbd596f72db3adb2cb9490ee3129|2026-11-29
+1386|tycho|Tycho|https://github.com/XaineChaeson/tycho|2026-11-26T10:37:23Z|github-repository-search|ff9794547bfdd46d94dd1f36bced67ce311433dc|2026-11-29
+1387|sarto|Sarto|https://github.com/Rladmsrl/Sarto|2026-11-26T06:39:11Z|github-repository-search|1962d517eca920f77d198db9a9eabf1b7b9d6312|2026-11-29
+1388|mini-coding-agent-go|Mini Coding Agent Go|https://github.com/aiongo/mini-coding-agent-go|2026-08-23T12:40:38Z|github-repository-search|90cdb71e46a93e8a9a30ddf972350db3650a1609|2026-11-29
+1389|pitago|pitago|https://github.com/cavaldos/pitago|2026-09-19T15:05:41Z|github-repository-search|c8e621096895eef327cf807eade2f68973beaef5|2026-11-29
+1390|atrox|Atrox|https://github.com/se4thvin/Atrox|2026-11-28T23:51:56Z|github-repository-search|297f83189f34966fb99252efb9db83d971296f05|2026-11-29
+1391|kander|Kander|https://github.com/dualface/kander|2026-09-05T20:23:17Z|github-repository-search|9818ed6414919aa97ceafc43098dc22e4460da90|2026-11-29
+1392|kelir|kelir|https://github.com/adhikasp/kelir|2026-11-28T08:54:59Z|github-repository-search|678662989001d8529419ef04e699bec5c821a142|2026-11-29
+1393|diderot|Diderot|https://github.com/bluesky-social/diderot|2026-11-20T23:39:20Z|github-repository-search|3b8db09c3cbf8e87a1a4b419a29f7d46fa0ae89c|2026-11-29
+1394|everpeace|Everpeace|https://github.com/VinceTree/Everpeace|2026-09-13T09:48:41Z|github-repository-search|2102c096a6f86d2d02688376b94fd4999a60f1b0|2026-11-29
+1395|mission-agent|mission-agent|https://github.com/Gabriele333/mission-agent|2026-11-26T06:40:39Z|github-repository-search|c2a0c6c8a6fe1b3d23ee2bc47383a65691c087ff|2026-11-29
+1396|cnoc|Cnoc|https://github.com/finbheara/cnoc|2026-11-26T20:26:15Z|github-repository-search|71747e8b3c424aafb916276369694c8b67ffc30b|2026-11-29
+1397|overseer|overseer|https://github.com/Ephasme/overseer|2026-11-24T13:52:20Z|github-repository-search|595e28c35ade764cc30171e1c3c16396b9a6f9b9|2026-11-29
+1398|cpervisor|cpervisor|https://github.com/hoyt-dynamic-laboratories/cpervisor|2026-11-29T16:59:18Z|github-repository-search|e17ba4d552dc18ebabb6a5d9bccf5dd44139bb80|2026-11-30
+1399|rewind|Rewind|https://github.com/Venu005/rewind|2026-11-30T06:58:02Z|github-repository-search|8b26523619806a821a7d1bbe64317816002ed065|2026-11-30
+1400|dot|Dot|https://github.com/BasaltIsBetter/dot|2026-11-27T11:51:47Z|github-repository-search|443c6af5619aa59b799803e0f75501d4d8db9617|2026-11-30
+1401|oi|oi|https://github.com/egoist/oi|2026-11-29T17:20:04Z|github-repository-search|f83520fe499c3ff72426077d8b0fac04fd9e5f72|2026-12-08
+1402|q3code|q3code|https://github.com/notque/q3code|2026-11-29T18:00:17Z|github-repository-search|ca7c85bc9bccd7516ff016e23ad2401cc9f47abc|2026-11-30
+1403|entropy|Entropy|https://github.com/aagedal/entropy|2026-11-28T00:06:48Z|github-repository-search|cf12e13b4a13963737bb6a0f0817c25d108e0fc0|2026-11-30
+1404|long|Long|https://github.com/yululiangcmr222-del/long|2026-11-30T08:34:55Z|github-repository-search|9406e4d869358e10c9666ef7d21dbc8dd564bf9b|2026-11-30
+1405|harness-lab|Harness Lab|https://github.com/FarukValjevac/Harness-Lab|2026-11-29T16:52:24Z|github-repository-search|e4f9a89ad7bf985971a07f026e507528ae3b7283|2026-11-30
+1406|jobharness|jobharness|https://github.com/bblurock/jobharness|2026-11-28T16:57:21Z|github-repository-search|27c09af6b6640184b07837192eb32307412eb75a|2026-11-30
+1407|mosh|mosh|https://github.com/robertguss/mosh|2026-11-28T02:41:47Z|github-repository-search|3a97127e862dd1682137c0212163ad650a0d8eb3|2026-11-30
+1408|codai|Codai|https://github.com/meysamhadeli/codai|2024-10-15T00:07:32Z|github-repository-search|4bcf61110a259dcd2c1c17fe223e70368df2faba|2026-11-30
+1409|dimetron-pi-go|Pi Go|https://github.com/dimetron/pi-go|2026-03-16T11:10:21Z|github-repository-search|660b916773cf40e96b384ac8fccaccaf5ae68e7c|2026-11-30
+1410|liza|Liza|https://github.com/liza-mas/liza|2026-01-17T14:17:24Z|github-repository-search|6d54d61e15d79e5e37c814dfc262ae0e1143ac68|2026-11-30
+1411|kelos|Kelos|https://github.com/kelos-dev/kelos|2026-02-01T04:03:17Z|github-repository-search|a47fae03166104ecabda69d662645f474a681355|2026-11-30
+1412|omp-web|OMP Web|https://github.com/ompweb-dev/ompweb|2026-08-10T13:18:21Z|github-repository-search|b377b0d221c5605860d65634f00c5da68a3666bb|2026-11-30
+1413|quecto-harness|Quecto Harness|https://github.com/jesdga95/quecto-harness|2026-10-13T16:46:37Z|github-repository-search|d42141fa96accbbd748529296a828cf425fcfb82|2026-11-30
+1414|mlx-code|mlx-code|https://github.com/JosefAlbers/mlx-code|2026-03-08T20:44:22Z|github-repository-search|35fe28b71d88cb93a46bbe08f6b2acc9a86014a5|2026-11-30
+1415|qqcode|QQcode|https://github.com/qnguyen3/qqcode|2025-12-12T16:17:16Z|github-repository-search|be6a96ce73998b00f12217255d612d907800fe7e|2026-11-30
+1416|codesmith|CodeSmith|https://github.com/camilesing/CodeSmith|2026-06-08T09:21:21Z|github-repository-search|95d409df404800b20816eb4143d0652536e32cc0|2026-11-30
+1417|gents|Gents|https://github.com/gents-ai/gents|2026-04-08T22:19:17Z|github-repository-search|47070b580b22e79750ebeded0ef8ef05b2e74dd7|2026-11-30
+1418|mini-coding-agent-python|Mini Coding Agent (Python)|https://github.com/ARUNAGIRINATHAN-K/mini-coding-agent|2026-09-29T05:19:01Z|github-repository-search|7ae8081b14c839ff5b17d5cb607cd52f84b4bb8b|2026-11-30
+1419|apinex-cli|APInex CLI|https://github.com/Apinex-AI/APInex-CLI|2026-10-22T10:46:31Z|github-repository-search|a12aa71e8baa867d68476824073d8330294283cb|2026-11-30
+1420|crowbot|crowbot|https://github.com/emlinhax/crowbot-cli|2026-10-02T22:19:46Z|github-repository-search|1a47b44cfa4c007dfe21fb1e5af2613f59835f7b|2026-11-30
+1421|codemini-cli|Codemini CLI|https://github.com/havingautism/Codemini-CLI|2026-03-27T16:44:26Z|github-repository-search|8392bb7a1a9c9b43de6415ee2e0a14af0a81a80c|2026-11-30
+1422|ob-1|OB-1|https://github.com/Overbrilliant/ob-1|2026-06-25T12:27:44Z|github-repository-search|e2dace7f56528887342afcc4338324b762c86869|2026-11-30
+1423|bunny-byte|Bunny Byte|https://github.com/LISAooo1234/Bunny-Byte|2026-06-06T08:35:39Z|github-repository-search|2506c0c0ecb05a0784601b7fac8e35d02a4385a6|2026-12-01
+1424|codethon-cli|CodeThon CLI|https://github.com/zubershk/CodeThon-CLI|2026-05-27T00:10:18Z|github-repository-search|14e4e9f49079d53ab18673ea695e0abd68c2a622|2026-12-01
+1425|ae|ae|https://github.com/clemens33/ae|2026-02-14T20:32:45Z|github-repository-search|04c646b9f5c95898cd1944812c7929143f96e301|2026-12-01
+1426|roasbeef-loom|Loom|https://github.com/Roasbeef/loom|2026-08-23T23:06:35Z|github-repository-search|acbf853d0000171217d618e4b36b0b9693f02606|2026-12-01
+1427|casm|casm|https://github.com/michaloo/casm|2026-08-06T11:43:11Z|github-repository-search|5249830a052bc373e12d9719e14008f4ca72d962|2026-12-01
+1428|hivemill|Hivemill|https://github.com/volekerb/hivemill|2026-10-28T10:44:32Z|github-repository-search|9b5f449b212d188fc6235a8d758afe6ffa3ddd92|2026-12-01
+1429|q|q|https://github.com/coinerd/q|2026-04-07T22:32:32Z|github-repository-search|eab4715ce77e897849696388e151459106a7ba7d|2026-12-01
+1430|pawagent|PawAgent|https://github.com/Phoeehnn/PawAgent|2026-11-13T08:43:34Z|github-repository-search|f4af5f7c6bd6eead33d455ff8cc6a89d4436490f|2026-12-01
+1431|ato|ATO|https://github.com/Aias00/agent-task-orchestrator|2026-11-16T03:17:00Z|github-repository-search|44ee7d3ebc858e9e5f286a28fa8de3793e71cbb5|2026-12-08
+1432|formwork|Formwork|https://github.com/makariim/formwork|2026-09-09T20:32:44Z|github-repository-search|11cf438ccad29a5f4f64e575552bcec3dd34e61f|2026-12-01
+1433|proof-harness|Proof Harness|https://github.com/dionyziuz/proof_harness|2026-10-16T09:35:54Z|github-repository-search|ccd9ac4998666303aac7a293df471be0332404ae|2026-12-02
+1434|mash|mash|https://github.com/diffen/mash-harness|2026-11-28T08:00:23Z|github-repository-search|9ff8e4a77cdacd983fa73990f1dcf824536ce869|2026-12-02
+1435|lasso|Lasso|https://github.com/elanmed/lasso|2026-02-17T16:10:17Z|github-repository-search|b8f2a21a3f48b7637f0682eb99f222d5a0781b9a|2026-12-02
+1436|litemiyu|LiteMiyu|https://github.com/miyu-agent/litemiyu|2026-11-20T01:37:30Z|github-repository-search|e20509e243b55aac807b7d7ed0d45cde60262d66|2026-12-02
+1437|concord|Concord|https://github.com/bqp007/concord-agent-harness|2026-11-20T08:36:27Z|github-repository-search|b7cc249fd2c701a96033d5f7bfa5bfe23e7eccfd|2026-12-02
+1438|lovia|Lovia|https://github.com/cymoo/lovia|2026-05-22T17:52:11Z|github-repository-search|6d6714611241c735e5c2da3cd317dd83d3cbc45a|2026-12-03
+1439|zero-harness|zero-harness|https://github.com/devinjones812/zero-harness|2026-11-18T05:31:18Z|github-repository-search|117b87986fff430e2c324da021d09b787cbb06c8|2026-12-02
+1440|anyswarm|AnySwarm|https://github.com/AnySwarm/anyswarm|2026-10-17T13:36:37Z|github-repository-search|fc813766544bda53e602a0c38d1f2515f24aa228|2026-12-03
+1441|mecha|Mecha|https://github.com/ljchang/mecha|2026-08-02T18:34:01Z|github-repository-search|d1db21a6a787ad871fb0c87bbf8468ddebd0707d|2026-12-03
+1442|smolpaw|smolpaw|https://github.com/aurora7795/smolpaw|2026-10-23T22:13:07Z|github-repository-search|344106fb87fc1ac7482f729cde2a41abc72b78df|2026-12-03
+1443|freehand|FreeHand|https://github.com/microsoft/FreeHand|2026-11-17T09:07:41Z|github-repository-search|ba4c0a5cd185b03b1cec4a973429ff9d2a06ff0f|2026-12-03
+1444|tole|tole|https://github.com/codecoradev/tole|2026-08-26T03:37:27Z|github-repository-search|00c0196e34523126fadf4701c833f95de1cb4cc0|2026-12-03
+1445|wombat-go|Wombat Go|https://github.com/hoobean1996/wombat-go|2026-08-25T13:32:21Z|github-repository-search|db1a77a525ce039a6427c7ab251641b8d62398a1|2026-12-03
+1446|jani|Jani|https://github.com/ifinsta/jani|2026-10-24T23:17:32Z|github-repository-search|65da0617af140b98f6b330e207d0742ee4675f90|2026-12-03
+1447|jas-agent|jas-agent|https://github.com/jasonli0226/jas-agent|2026-10-27T17:43:45Z|github-repository-search|57a525ccc0489c3a669f747607e26dcab0ca4ef7|2026-12-03
+1448|matthew-jiang-rho|Matthew Jiang Rho|https://github.com/matthewyjiang/rho|2026-06-21T06:30:54Z|github-repository-search|2a1b74fb86b53964081334b12c9abe8eb4d60881|2026-12-03
+1449|werkbank|Werkbank|https://github.com/juandroo1/werkbank|2026-12-03T19:24:54Z|github-repository-search|3b4bf9b07064a2cff776c8132d8d2593d8b63902|2026-12-04
+1450|oxide-code|oxide-code|https://github.com/hakulab/oxide-code|2026-04-01T07:42:21Z|github-repository-search|22c4a7dcc0e4dfac1b2b2e9e30fcb9492057107e|2026-12-03
+1451|nanqiaomi-auto-harness|NanQiaoMi Auto Harness|https://github.com/NanQiaoMi/auto-harness|2026-11-14T05:03:43Z|github-repository-search|2312f076a69353d3e0581d3fbb32c2a6a60cb61f|2026-12-04
+1452|restate-harness|Restate Harness|https://github.com/restatedev/harness|2026-09-18T10:50:06Z|github-repository-search|08706de553d4f84131df4d8d1559de739aa6e592|2026-12-04
+1453|rheech-harness|Rheech Harness|https://github.com/rheech22/harness|2026-11-08T14:53:49Z|github-repository-search|6d550f00bc0283c67783fb4f15f4297503f0b24d|2026-12-04
+1454|hearth|Hearth|https://github.com/haijiawe/hearth|2026-11-19T12:50:25Z|github-repository-search|693c5cba0cf8f5e5bc139d83504a577b1224c9f8|2026-12-04
+1455|chaty|Chaty|https://github.com/Fangyuan025/Chaty|2026-06-04T20:07:22Z|github-repository-search|c7600c821aa7f6c84410f83f4615adad8b543f99|2026-12-04
+1456|pyharness|pyharness|https://github.com/Onenightcarnival/pyharness|2026-10-29T17:13:03Z|github-repository-search|c1851cec619ec2fcc34be44445cb61bd10da2ae4|2026-12-04
+1457|vera-harness|Vera Harness|https://github.com/Aiden-ML/Vera-Harness|2026-11-18T04:06:32Z|github-repository-search|f8c21e97230aa7092f6f6cf905d2f134416ec47c|2026-12-04
+1458|stardust-agent|Stardust Agent|https://github.com/zds-xiaoxin/stardust|2026-11-25T12:17:04Z|github-repository-search|91d714dbeea35730162ac6c81b148f831b09f5aa|2026-12-04
+1459|sillage|Sillage|https://github.com/MarlBurroW/sillage|2026-07-27T22:27:36Z|github-repository-search|9be520a35be61cae3e0c5bfa1573d1d6cac9f8c9|2026-12-04
+1460|oh-my-crab|oh-my-crab|https://github.com/JoakimCarlsson/oh-my-crab|2026-11-02T19:12:04Z|github-repository-search|60d79c1c64482a6f6545530b509e13291ed017a5|2026-12-04
+1461|broco|broco|https://github.com/yanauto/broco|2026-09-23T14:09:35Z|github-repository-search|9a7caaa2f0fe887c3aad6ea79e3fb415b0de6439|2026-12-04
+1462|open-max|Open Max|https://github.com/Max17190/open-max|2026-07-02T01:13:16Z|github-repository-search|8b303a426e88b1d7de57bf7f7c3956f2259baad1|2026-12-05
+1463|medha-agent|Medha Agent|https://github.com/kashyaprajharsh/medha-agent|2026-07-26T19:16:41Z|github-repository-search|36684d5ab5ce69b0e70eecda2b452456f0508569|2026-12-05
+1464|gaurav-pandey-agent-harness|Gaurav Pandey Agent Harness|https://github.com/mailpandeygaurav-arch/agent-harness|2026-12-05T08:51:51Z|github-repository-search|87fd1d8e0d1e687dbe1c82294ae09bbd8d19153b|2026-12-05
+1465|agentlink|AgentLink|https://github.com/reefbarman/agentlink|2026-02-23T02:03:11Z|github-repository-search|65ba9b07d462d4fec6b34e5fcd3279a87b994ac2|2026-12-05
+1466|baton|Baton|https://github.com/billy-enrizky/baton|2026-10-12T21:12:43Z|github-repository-search|efc077bfd8d6324f00f652c9ede55d255eaf297a|2026-12-05
+1467|airlock|Airlock|https://github.com/lemonadesaltbagel/airlock|2026-10-24T23:31:51Z|github-repository-search|4cb5ee82a1cd194b4280ebdaef33d4b09cc9b758|2026-12-06
+1468|opencode-rust|OpenCode Rust|https://github.com/vakandi/opencode-rust|2026-10-13T03:36:43Z|github-repository-search|f42f20151f8eccefe4d2ea92f55955b7ee9e3ff1|2026-12-06
+1469|tower|Tower|https://github.com/beautifulrem/tower|2026-10-26T10:15:49Z|github-repository-search|e73f6ef5c5faa3517b20eebb369c07e1ce7cb152|2026-12-06
+1470|dsh-agent-teams|DSH Agent Teams|https://github.com/NanmiCoder/dsh-agent-teams|2026-08-12T13:41:50Z|github-repository-search|354129c229e5b0a1690112512e2526a739953d93|2026-12-06
+1471|franco|Franco|https://github.com/GortexAI/franco|2026-10-15T18:41:56Z|github-repository-search|03562ef1d2d27f4832a60132511b8a65c21f8d4f|2026-12-06
+1472|yi|Yi|https://github.com/jackmaxwil/yi|2026-09-27T03:12:29Z|github-repository-search|72a3841cf9541fc49987bf0676dca776c88ac523|2026-12-06
+1473|python-agent-harness|Python Agent Harness|https://github.com/beacoder/python-agent-harness|2026-08-05T16:11:22Z|github-repository-search|fd001c2dfe200fea6c1e11c4d47e64e24f012334|2026-12-06
+1474|loop|Loop|https://github.com/JimmyDi/loop|2026-09-16T00:55:32Z|github-repository-search|a260c6fad45dd6e718a34665ad795ff7e8727e63|2026-12-06
+1475|shellboy|Shellboy|https://github.com/tya5/shellboy|2026-10-24T23:44:10Z|github-repository-search|19d498ef9029e9a1b938a34fd8cd5fcef5aad668|2026-12-06
+1476|karox|KaroX|https://github.com/kar0777/KaroX|2026-07-10T16:38:35Z|github-repository-search|46fe2d69a284d8e73b1cd926104c60a6e1f916b2|2026-12-06
+1477|wippen|Wippen|https://github.com/Sumire-no-kai/Wippen|2026-11-29T08:25:38Z|github-topic-agent-harness|f6c3dbf21e995c44227e5fea8168416648a4a7a0|2026-12-07
+1478|urist|Urist|https://github.com/nordicnode/urist|2026-11-26T04:28:54Z|github-topic-agent-harness|0cbf8b63db7829ac117fe8f1061ec0c370c90623|2026-12-07
+1479|jeito|jeito|https://github.com/alehdezp/jeito|2026-09-22T19:49:57Z|github-topic-agent-harness|e6f58bd673d5e48c6271ea9dca4473ea314ee413|2026-12-07
+1480|teamrig|teamrig|https://github.com/teamrig/teamrig|2026-10-14T09:55:49Z|github-topic-agent-harness|b727f3b5bab06262b9f8553a2ff4c4de4b8ccb7e|2026-12-07
+1481|mishmeret|Mishmeret|https://github.com/esafern/mishmeret|2026-10-30T09:58:11Z|github-topic-agent-harness|b7dd451c4cd2f6df96aa636a61e7f8afc7980730|2026-12-07
+1482|gst-harness|GST Harness|https://github.com/Nerolithos/GST-Harness|2026-12-05T14:10:27Z|github-repository-search|426eefb058737496854713ace256c69743ccef77|2026-12-06
+1483|agentspace|AgentSpace|https://github.com/hugoev/AgentSpace|2026-12-07T04:18:39Z|github-repository-search|c622a565059bada1d58b06e9eba5f7ac92fb22b4|2026-12-08
+1484|intergentum|Intergentum|https://github.com/VBDUnit/intergentum|2026-11-19T10:25:37Z|github-repository-search|6a7395a45ad574162a1c6fc6b140001717a651b9|2026-12-06
+1485|damask-harness|Damask Harness|https://github.com/maximus2526/damask-harness|2026-12-06T12:15:22Z|github-repository-search|b3d774aa056c1f93b8415fc02a765e6fbc5ec92a|2026-12-08
+1486|allen|Allen|https://github.com/National-Compute/allen|2026-12-02T20:52:02Z|github-repository-search|31d4671ebf9996b51d8d3a9dee386767b7b6d068|2026-12-08
+1487|panesmith-harness|Panesmith Harness|https://github.com/astaldo-dev/harness|2026-12-03T20:46:04Z|github-repository-search|6df8ce4c084404ee91370f5e69ef42c116fa05ec|2026-12-08
+1488|evocrew|EvoCrew|https://github.com/Zuckli/evocrew|2026-12-03T05:01:23Z|github-repository-search|d324c061ff9faf750afa8968e8cc36d4afd3c54e|2026-12-06
+1489|noegenesis-harness|Noegenesis Harness|https://github.com/noegenesis-lab/harness|2026-12-02T09:34:20Z|github-repository-search|8297e742a3a7757b14e27300d93a944acfeb3122|2026-12-08
+1490|justrua|JustRUA|https://github.com/ZefanW/JustRUA|2026-11-06T10:56:21Z|github-repository-search|3a23247c8301cbc1042b5c9427967e8fc15a82e6|2026-12-06
+1491|gewuyou-harness|Gewuyou Harness|https://github.com/GeWuYou/gewuyou-harness|2026-12-06T03:13:31Z|github-repository-search|6cfb991f40c98951272d0a5b4d1283239c49aaf4|2026-12-08
+1492|prometheus-cad|Prometheus CAD|https://github.com/wilsonchenghy/prometheus-cad-harness|2026-12-02T00:08:04Z|github-repository-search|7ef6d599055d870c79eae2a344cc6745e96f7ca9|2026-12-08
+1493|harnesswalk|Harnesswalk|https://github.com/vynci/harnesswalk|2026-10-30T18:13:19Z|github-repository-search|74553938249f55ac0fdaba7d8b86f2b6eb68e619|2026-12-06
+1494|brood|Brood|https://github.com/dextermiguel/brood|2026-12-05T17:36:23Z|github-repository-search|80bf262a625b252d7caeccc188e9af73909fa758|2026-12-08
+1495|lintel|Lintel|https://github.com/najdimhmd/lintel|2026-12-08T08:28:20Z|github-repository-search|31cea11c184565ffdb609f10b959582a703aeec9|2026-12-08
+1496|syndatis-agent|Syndatis Agent|https://github.com/Syndatis/agent|2026-12-07T17:32:22Z|github-repository-search|258a32e96b351e3a31b040017a3584ef6841bb8486a0068b2479e32825fd0057|2026-12-08
+1497|meridian-agent|Meridian Agent|https://github.com/AimenSayoud/meridian-agent|2026-12-08T13:02:19Z|github-repository-search|993c5f8fdcd14fd54dc2443db6ec2f9794eca6ea|2026-12-08
+1498|horizon-agents|Horizon Agents|https://github.com/jiachenma4-max/Horizon-Agents|2026-12-06T06:31:56Z|github-repository-search|d46dc0ef9bd908f9afa6d317bcf36a29ef1ab188|2026-12-08
+1499|revit-harness|Revit Harness|https://github.com/revitbridge/revit-harness|2026-12-04T09:16:02Z|github-repository-search|44f7f77a4643be192b300a6b8022e1ec51fa2f25|2026-12-08
+1500|icolink|icolink|https://github.com/Octangulus-1130/icolink|2026-12-06T08:16:31Z|github-repository-search|4136f4d4ebc3b05292fc1a124b0966be3c65f8a1|2026-12-08
+1501|codant|Codant|https://github.com/devnomad-byte/codant|2026-12-06T07:44:23Z|github-repository-search|d129353b7e98ad7b584dd7f226f481b280c5fb55|2026-12-08
+1502|gameright|GameRight|https://github.com/ViraXVespa/GameRight|2026-12-07T06:09:04Z|github-repository-search|8f9a7ab348542f5cda8a2479cb6488cc8b1f3489|2026-12-08
+1503|invincible-agent|Invincible Agent|https://github.com/amiriteorg/invincible-agent|2026-12-06T00:05:28Z|github-repository-search|7b4dff90609f13e1225829cfadca229d31c0f072|2026-12-08
+1504|agent-kit|Agent Kit|https://github.com/curedbylethe/agent-kit|2026-12-04T10:08:06Z|github-repository-search|7f7c96c0937005d5077a8c1d9d7e4e10ca66d887|2026-12-08
+1505|ple-agent-harness|PLE Agent Harness|https://github.com/bangfadli121-arch/ple-agent-harness|2026-12-08T13:38:39Z|github-repository-search|b49ffc0f86f37e2d6b9b35c09342b4e89b78bbfd|2026-12-08
+1506|hespa|Hespa|https://github.com/rawprogress/hespa|2026-12-08T14:05:15Z|github-repository-search|48d98ee2377002232c96cf79edfbd1c2dd4ecd45|2026-12-08
+1507|agent-harness-1nm|Agent Harness (1nm)|https://github.com/1nm/agent-harness|2026-12-08T01:06:42Z|github-repository-search|252c9d3faba2144284d8b679494b9ba4cfef9f5a|2026-12-09
+1508|free-agent-harness|Free Agent Harness|https://github.com/manhduonghn/free-agent-harness|2026-12-09T01:58:23Z|github-repository-search|506a93c2c89ccacfcf4ec45f65c273995ebc7b21|2026-12-09
+1509|quip|Quip|https://github.com/sam0x17/quip|2026-12-08T03:53:45Z|github-repository-search|cd7836bd86682e0f22f34fcb8a4f1ac69ebe5c4e|2026-12-09
+1510|plexus|Plexus|https://github.com/wuliRothschild/Plexus|2026-12-08T18:02:20Z|github-repository-search|eb77c0b07dfcb4933481932c1837d8eb6a8c48fb|2026-12-09
+1511|docketship|docketship|https://github.com/docketship/docketship|2026-12-09T03:42:38Z|github-repository-search|d63b2564d929f9c257df87ba9df2f095cd1e567a|2026-12-09
+1512|tongs|Tongs|https://github.com/midagedev/tongs|2026-12-09T12:49:56Z|github-repository-search|3575535d09048184de3d0224437c3c4588f93011|2026-12-09
+1513|design-harness|Design Harness|https://github.com/aneettadvs/design-harness|2026-12-09T13:30:21Z|github-repository-search|b2fb880cc53e36a15493a1e1a097851be86b01f5|2026-12-09
+1514|onetoolpi|OneToolPi|https://github.com/TheMrFishCommits/OneToolPi|2026-12-08T10:11:13Z|github-repository-search|35cce47ac5552272baba17ba12dbd72639c310e2|2026-12-09
+1515|eskwisit-harness-kit|Harness Kit|https://github.com/eskwisit/harness-kit|2026-12-08T08:17:01Z|github-repository-search|fa81c87786d85e919ad6dc4c500af1e4f62a4e21|2026-12-09
+1516|anvil-tranmanhtoan|Anvil (tranmanhtoan)|https://github.com/tranmanhtoan/anvil|2026-12-09T10:57:32Z|github-repository-search|ec42e28181cc8b247a8bb5656c3cbbcdb5d20f65|2026-12-09
+1517|xagent|xagent|https://github.com/atbe/xagent|2026-12-05T22:19:29Z|github-repository-search|86f42e0f9899aa20db85b74015a96e503ef6e32f|2026-12-10
+1518|agentmux|agentmux|https://github.com/adam0307a/agentmux|2026-12-07T22:17:10Z|github-repository-search|23ff6458a4654e952d70c8cb583bf0ff52398ea2|2026-12-10
+1519|poe2-foundry|PoE2 Foundry|https://github.com/11wonder/poe2-foundry|2026-12-07T12:14:23Z|github-repository-search|7ed78f24e1454bb1ac35247a80ec5f12ecfd055d|2026-12-10
+1520|crossnode|CrossNode|https://github.com/ATtacK030130/CrossNode|2026-12-06T20:13:33Z|github-repository-search|36c86bfef41d0877a41158adb164e49c5d6859a1|2026-12-10
+1521|anywhereai|AnywhereAI|https://github.com/Fanzy27/AnywhereAI|2026-12-05T11:20:23Z|github-repository-search|11ec379ac3d3b971e36ae3d3bd589ab2c18fab47|2026-12-10
+1522|cuse|Cuse|https://github.com/cynkin/harness|2026-12-06T20:21:05Z|github-repository-search|96ada83c4c08815283141036351808d831c73dcc|2026-12-07
+1523|ajia-harness|Ajia Harness|https://github.com/TsaiWinky/ajia-harness|2026-12-01T09:22:35Z|github-repository-search|7f0ebf37dd94f59e1f7187c677e728fed65dd13f|2026-12-07
+1524|hermit|Hermit|https://github.com/DojoCodingLabs/hermit|2026-11-26T07:29:37Z|github-repository-search|97b5d3678dd3b94187a0aa367a618d4edcb48cda|2026-12-07
+1525|autonomous-software-agency|Autonomous Software Agency|https://github.com/ArjunKheni/autonomous-software-agency|2026-12-01T01:04:56Z|github-repository-search|b107d2bac6aa0d5d972cff518eb2d9b69ecef1ac|2026-12-07
+1526|masslab-sii-harness2|Harness2|https://github.com/MassLab-SII/Harness2|2026-11-30T10:54:16Z|github-repository-search|642645866a231625c12b7b118b64bec6ffc50ef4|2026-12-07
+1527|xrad-agent|xrad-agent|https://github.com/CallMeDiegoJr/xrad-agent|2026-12-08T17:02:18Z|github-repository-search|c19f8f1900a2ae40ac172a22611bc39c52f8df2b|2026-12-11
+1528|poly|Poly|https://github.com/IluvatarLabs/poly|2026-12-08T03:58:02Z|github-repository-search|c2f336e69e41e5f4951a87af7e3b68c38667b02f|2026-12-11
+1529|worklyn|Worklyn|https://github.com/worklyn-ai/worklyn|2026-12-10T07:50:03Z|github-repository-search|cc7b674a2a8661020eb637cb8a976d6407a9c166|2026-12-11
+1530|presales-harness|Presales Harness|https://github.com/WZ2819365003/presales-harness|2026-12-11T02:02:38Z|github-repository-search|ac94134163fafa698ca35c9eab72b05556ff0070|2026-12-11
+1531|lattice|Lattice|https://github.com/actava-ai/lattice|2026-12-08T06:35:03Z|github-repository-search|6269e151068e3168faa882d9924366dbeed3455bb1a0a307f87e177c7dc78fcd|2026-12-11
+1532|drash|Drash|https://github.com/timhwang/drash|2026-12-10T18:22:09Z|github-repository-search|e3b4311fa85d368fff56eeecf860b6b07c99e8da|2026-12-12
+1533|mayank953-multi-agent-harness|Multi-Agent Harness|https://github.com/mayank953/multi-agent-harness|2026-12-11T06:04:44Z|github-repository-search|4f5cc323aa05cac2ce5426d49861d7991f5d2397|2026-12-12
+1534|tpo-harness|TPO Harness|https://github.com/oraragon/TPO_Harness|2026-12-11T17:12:48Z|github-repository-search|f4b1373ac0b6b502ec5ba85e2c816123340f1862|2026-12-12
+1535|too-many-agents|Too Many Agents|https://github.com/himanshu5trpth/too-many-agents|2026-12-11T00:53:34Z|github-repository-search|9d6fbfefbaa06b887c6d37e8c3999226bf1191b9|2026-12-12
+1536|dustinkaiwang-super-agent|Super Agent|https://github.com/DustinKaiWang/super-agent|2026-12-10T02:10:13Z|github-repository-search|ce2f9d7d6fe8ed5dcc967f3cc3bce35f2fbe4d3c|2026-12-12
+1537|harness-2kfi|Harness (2kfi)|https://github.com/2kfi/harness|2026-12-10T14:02:19Z|github-repository-search|14f08a2332b45fe25a64fc872dd2b94d61f975ee|2026-12-12
+1538|li-yazhou-tau|Tau|https://github.com/li-yazhou/tau|2026-12-06T12:21:33Z|github-repository-search|1d427cd7064275ed19666f7fecde55a7d87d2454|2026-12-12
+1539|ratchet|Ratchet|https://github.com/manobhisriram/Ratchet|2026-12-06T04:15:05Z|github-repository-search|fc0bcf1ffba4c59163b22872d9b00edfcec6244b|2026-12-12
+1540|ibexx|Ibexx|https://github.com/aykk/ibexx|2026-12-04T18:29:36Z|github-repository-search|edad880c6ae4277813f9f3228ed834381fc3f868|2026-12-12
+1541|switchyard|Switchyard|https://github.com/mercurial-systems/switchyard|2026-12-11T23:36:52Z|github-repository-search|1e7d06481ff3463252387a4178181a97b4dc22fc|2026-12-12
+1542|harness-colinqd|Harness (colinqd)|https://github.com/colinqd/Harness|2026-12-12T11:32:04Z|github-repository-search|3147123a0055aeacf8522ff388b0011c808fc0f6|2026-12-13
+1543|kura|Kura|https://github.com/charliie-dev/kura|2026-12-12T17:04:34Z|github-repository-search|fd1189b12bb1455cea529f430e40f41653d132cd|2026-12-13
+1544|khudi|Khudi|https://github.com/dsqstudio/khudi|2026-12-12T08:43:14Z|github-repository-search|66a21f6f27f4823c236fa76ffba0d76488e171cd|2026-12-13
+1545|dynamic-agent-harness|Dynamic Agent Harness|https://github.com/Magor510/dynamic-agent-harness|2026-12-12T17:51:25Z|github-repository-search|1dcb3b0117c3aa92f399bbf453dc7d0b52bec66d|2026-12-13
+1546|dio-agent|DIO Agent|https://github.com/fercandid10/dio-agent|2026-12-13T03:12:57Z|github-repository-search|17387e9377a51e23735fd0e22669e45a7b2b190a|2026-12-13
+1547|agent-harness-zhifan-li001|Agent Harness (zhifan-li001)|https://github.com/zhifan-li001/agent-harness|2026-12-14T11:24:33Z|github-repository-search|ed603d42d0aa48010b1eb12d42ec1d17c73a3e7f|2026-12-14
+1548|forgeagent|ForgeAgent|https://github.com/tangjh-hub/ForgeAgent|2026-12-14T08:06:51Z|github-repository-search|2fb5ee1f3b023581113b861642a7d9688caa6393|2026-12-14
+1549|finops-agent-harness|FinOps Agent Harness|https://github.com/chenyeDestroyer/finops-agent-harness|2026-12-14T03:28:26Z|github-repository-search|a8f5d62e4bd07e63eff5385f14a9d191684f0fcd|2026-12-14
+1550|local-agent-harness-jorden-parker|Local Agent Harness (jorden-parker)|https://github.com/jorden-parker/local-agent-harness|2026-12-14T11:35:42Z|github-repository-search|641f483b86f9cdd7728853c125639de492910970|2026-12-14
+1551|agent-harness-bench-chaizedong73-arch|Agent Harness Bench (chaizedong73-arch)|https://github.com/chaizedong73-arch/agent-harness-bench|2026-12-13T08:28:51Z|github-repository-search|deceecb8c6e3c9102655e3e676c3e48dd56c69de|2026-12-14
+1552|ply|Ply|https://github.com/theolundqvist/plywake|2026-12-14T21:17:27Z|github-repository-search|e2af87b0da97845d080d5c206ff1e44a8baf86f1|2026-12-15
+1553|light-harness|Light Harness|https://github.com/xwara881-eng/light-harness|2026-12-13T18:31:20Z|github-repository-search|4b4f73e4a1051a0b76be91145818c029f06e0a6a|2026-12-15
+1554|minimal-harness-hoveychen|Minimal Harness (hoveychen)|https://github.com/hoveychen/minimal-harness|2026-12-15T07:53:52Z|github-repository-search|675245600a70c1bf9eca846dad4087d8bb652d15|2026-12-15
+1555|harness-hosty|Harness (Hosty)|https://github.com/alex-de-haas/harness|2026-12-15T12:10:59Z|github-repository-search|413b84c814dc64b72f264f896e15db0a93c661d1|2026-12-15
+1556|squadron|Squadron|https://github.com/Nutomic/squadron|2026-11-20T09:01:42Z|github-repository-search|99234eb023487cfd2e6959e38989708d8a0c3260|2026-12-15
+1557|harnaissance|Harnaissance|https://github.com/lucianodiisouza/harnaissance|2026-12-01T19:36:53Z|github-repository-search|e0afd561659ca30c637be2b162120ecfd66d588c|2026-12-16
+1558|agert|AgeRT|https://github.com/wanghao9610/AgeRT|2026-12-01T04:14:00Z|github-repository-search|ca082f088bbbb4edbec64485d23b8e7bda43cb0b|2026-12-16
+1559|one-tool-agent|One Tool Agent|https://github.com/family-digital/one-tool-agent|2026-12-11T02:52:58Z|github-repository-search|738ed7786f56afeff63eb0f329ff485cad50a988|2026-12-17
+1560|axyharness|AxyHarness|https://github.com/khanasadi/AxyHarness|2026-12-14T22:31:22Z|github-repository-search|d662045f3b64f3864c5699ddc82b1b0d7175abf5|2026-12-17
+1561|atomharness|AtomHarness|https://github.com/BWR-hhh/AtomHarness|2026-12-15T07:47:18Z|github-repository-search|711e98b7195a98f26e4435bb19916fa0e6186ea8|2026-12-17
+1562|fishharness|FishHarness|https://github.com/bianwuqiong/fish-harness|2026-12-15T14:03:14Z|github-repository-search|08499656e2ee25af3e840d53baed2f85000463eb|2026-12-17
+1563|agentharness-simhadriuttareni|AgentHarness (simhadriuttareni)|https://github.com/simhadriuttareni/AgentHarness|2026-12-16T09:55:12Z|github-repository-search|a4ebc0751b61a745e887efafc038ebe4df08b3fa|2026-12-17
+1564|rookcode|rookcode|https://github.com/tails1154/rookcode|2026-12-15T03:31:44Z|github-repository-search|434353aa10575952d10def691350d2e41fb691f1|2026-12-18
+1565|hashgentic|HashGentic|https://github.com/Hash-7777/HashGentic-CLI|2026-12-14T14:21:28Z|github-repository-search|2fd37a035989c2d145607a6b2ce8574cd4f3126c|2026-12-18
+1566|code-agent-harness-alonsovndev|Code Agent Harness (alonsovndev)|https://github.com/alonsovndev/code-agent-harness|2026-12-16T09:49:37Z|github-repository-search|0399f442a84091526bc96f111964519b63395722|2026-12-18
+1567|mlevolver|MLEvolver|https://github.com/HKUST-KnowComp/MLEvolver|2026-12-14T11:20:43Z|github-repository-search|d4012fc73e1ee471a9826dd28f3aa04ea33258c2|2026-12-18
+1568|xenide|XENIDE|https://github.com/XNCORP/XENIDE-HARNESS|2026-12-18T01:59:00Z|github-repository-search|af97450a3c049bfa19279a000c00083ecc16449a|2026-12-18
+1569|pdlcflow|pdlcflow|https://github.com/pdlc-os/pdlcflow|2026-06-05T08:00:01Z|github-repository-search|b93c0db0d71adcb68b8e2ffbf079a229d31a1c9b|2026-12-19
+1570|aws-ai-pdlc-amazon-quick|AWS AI-PDLC (Amazon Quick)|https://github.com/aws-samples/sample-AI-PDLC-using-AmazonQuick|2026-08-19T21:41:28Z|github-repository-search|0db571d7cf0d90fb2e808b5aeb6eceb84d03943d|2026-12-19
+1571|bmad-method|BMad Method|https://github.com/bmad-code-org/BMAD-METHOD|2025-04-13T14:54:25Z|github-repository-search|466d3822ba28eeff215d08a52500b2aa4df06cf3|2026-12-19
+1572|pdlc-autopilot|PDLC Autopilot|https://github.com/vishnujayvel/pdlc-autopilot|2026-02-07T02:47:10Z|github-repository-search|5136a08be3031d4114459e2ceab6b3d9066817e8|2026-12-19
+1573|idea-harness|idea-harness|https://github.com/devarispbrown/idea-harness|2026-08-31T21:35:57Z|github-repository-search|df0a283c330ac628745458e32d82728098133959|2026-12-19
+1574|gauss|Gauss|https://github.com/michael-berardi/gauss|2026-12-09T23:31:42Z|github-topic-agent-harness|94d8883d18a0cf1e81e76b721651bae82e8ed302|2026-12-20
+1575|necro-agent|Necro Agent|https://github.com/dneuhaus76/necro-agent|2026-11-07T11:08:27Z|github-topic-agent-harness|69f39ee523882f9f8ad8ceed772c5b859ed96a99|2026-12-20
+1576|theharness|TheHarness|https://github.com/codesbysaravana/theharness|2026-12-05T17:51:56Z|github-topic-agent-harness|e3236f22cc08d7c5ef1249281ffed7dcfb5c6d07|2026-12-20
+1577|pipal|Pipal|https://github.com/PipalAI/pipal|2026-11-29T17:50:52Z|github-topic-agent-harness|0b059150f51c9b269fbe74ae41b64f5fa930f2c7|2026-12-20
+1578|dosagent|DOSAGENT|https://github.com/aoresnik/dosagent|2026-11-14T19:37:00Z|github-topic-agent-harness|55da92210cbe55af42a5c01101244107b98b412b|2026-12-20
+1579|sllh|SLLH|https://github.com/Gubir34/self-learning-llm-harness|2026-12-20T19:07:28Z|github-repository-search|31322546499eeb8ef40e5b385b90b2d92f74cad6|2026-12-21
+1580|inkfall|Inkfall|https://github.com/inkfall-app/inkfall|2026-12-21T13:57:18Z|github-repository-search|718fd6581e3dfee1f3c2da3461417a58dbba26c9|2026-12-21
+1581|nived-factory|Nived Factory|https://github.com/shashanihumanth/nived-factory|2026-12-19T17:00:51Z|github-repository-search|a303a7aead25d350d8e802e184337d227a53a80b|2026-12-21
+1582|migration-agent-brusia|Migration Agent (brusia)|https://github.com/brusia/migration-agent|2026-12-21T08:46:16Z|github-repository-search|09f81421930dfd61ea54e7ff1ea94f86c40a1a98|2026-12-21
+1583|supersonic-cli|Supersonic CLI|https://github.com/supersonic-hq/supersonic-cli|2026-12-20T07:05:15Z|github-repository-search|7488d8eadbadd33ecf6ad47b466789483d39ec6a|2026-12-21
+1584|entropy-quat3rnion|Entropy (Quat3rnion)|https://github.com/Quat3rnion/entropy|2026-12-04T06:58:51Z|github-repository-search|7bf08fc73f0ccdc57601ad77ba6c671c52884023|2026-12-16
+1585|unified-research-harness|Unified Research Harness|https://github.com/Bool1020/unified-research-harness|2026-12-02T14:54:11Z|github-repository-search|40ae46ac4b3c337312dfecbf53fbf3e830b6b03f|2026-12-16
+1586|pralite|Pralite|https://github.com/Nayerim-AI/pralite|2026-12-07T06:41:27Z|github-repository-search|e2b2545ffa598faa540c753915211d6e8be04c89|2026-12-16
+1587|agent-runtime-ayesha-akram|Agent Runtime (Ayesha Akram)|https://github.com/ayesha-akram-dev/agent-runtime|2026-12-17T08:38:59Z|github-repository-search|d61326508efc770c8a3d58895fb7ab006a559fa5|2026-12-24
+1588|agent-runtime-sharmis-tp|Agent Runtime (sharmis-tp)|https://github.com/sharmis-tp/agent-runtime|2026-12-23T13:39:48Z|github-repository-search|d1ebb252ec9fe2b92b45dd894ebdf90a296d672a|2026-12-24
+1589|poly-agent-harness|Poly Agent Harness|https://github.com/renshuomeng/poly-agent-harness|2026-12-20T09:24:47Z|github-repository-search|b3e7529293f7782e503ccf84dd66227b50b966d7|2026-12-24
+1590|agent-runtime-eval|Agent Runtime Eval|https://github.com/renshuomeng/agent-runtime-eval|2026-12-20T09:25:10Z|github-repository-search|4eaa6b124ab66a2adaf57abc274111b864494ef6|2026-12-24
+1591|neopi|NeoPi|https://github.com/kukuvs/NeoPi|2026-12-21T19:19:02Z|github-repository-search|30dcc1405a3054b57790719a9cca4f7881ef03a0|2026-12-24
+1592|agentic-harness-ibadmh|Agentic Harness (ibadmh)|https://github.com/ibadmh/Agentic-Harness|2026-12-24T17:58:09Z|github-repository-search|6b077bd2497a3553fe8541299c5348e29c72f1b5|2026-12-25
+1593|agenttape|AgentTape|https://github.com/waqas-rashid1/agent-tape|2026-12-24T12:10:53Z|github-repository-search|0aac7de24873551e94f2deed6143947276b332a3|2026-12-25
+1594|rust-agent-harness-jagadeesh|Rust Agent Harness (Jagadeesh)|https://github.com/jagadeesh1991/rust-agent-harness|2026-12-25T03:13:20Z|github-repository-search|4be8c1dba6d66bd4526bedeb1535cd85db77da3b|2026-12-25
+1595|agent-memory-harness|Agent Memory Harness|https://github.com/Amitkumar4920/Agent-memory-harness|2026-12-24T19:08:29Z|github-repository-search|1dc6ead4af4c122505b992d5b3a7dc58999373d4e5585506093f7349fc83ece0|2026-12-25
+1596|agent-orchestration-lab|Agent Orchestration Lab|https://github.com/Starksm/agent-orchestration|2026-12-24T10:49:34Z|github-repository-search|1bcf328babd02f593d2e66ee8b056bd62f122395|2026-12-25
+1597|underkill|Underkill|https://github.com/lanesket/underkill-agent|2026-12-26T08:27:05Z|github-repository-search|a85cdd8fe2c27997965604c28a58907115ced0bd|2026-12-26
+1598|nano-harness-willyii|nano-harness (willyii)|https://github.com/willyii/nano-harness|2026-12-24T18:12:02Z|github-repository-search|2d56e9527d57687141227fb2701481bd6cbb32ea|2026-12-26
+1599|agentic-rag-harness-dline666|Agentic RAG Harness (Dline666)|https://github.com/Dline666/agentic-rag-harness|2026-12-24T05:14:41Z|github-repository-search|f28a6de9c9f92dd68b2081ff8579fb8ccbb4102e|2026-12-26
+1600|agent-harness-yv|Agent Harness (yv)|https://github.com/yv/agent_harness|2026-12-25T12:02:02Z|github-repository-search|20c4a2750ef09e1da1d7606646fe5a5ab95a352e|2026-12-26
+1601|mini-harness-isostress|mini-harness (isostress)|https://github.com/isostress/mini-harness|2026-12-25T12:53:41Z|github-repository-search|1f8265afe4a8f97fe237f240a63e3040f41fdd87|2026-12-26
+1602|agent-harness-visshal|Agent Harness (visshal)|https://github.com/visshal/agent-harness|2026-12-26T22:24:19Z|github-repository-search|6eb90e5cc9f82b3725d855d05473ff532a0d69e2|2026-12-27
+1603|titan-coding-agent|TITAN Coding Agent|https://github.com/shaurya-afk/TITAN-Coding-Agent-Harness|2026-12-25T16:10:05Z|github-repository-search|f1c042df3e5d1e45d41096a600f0b53beba1ee78|2026-12-27
+1604|mini-agent-thecnfor|mini-agent (Thecnfor)|https://github.com/Thecnfor/mini-agent|2026-12-25T15:04:12Z|github-repository-search|6c8f9938e2d79170e1870dc11ed23e92bf072385|2026-12-27
+1605|cairn-harness|Cairn Harness|https://github.com/olegmarchan/cairn-harness|2026-12-26T16:02:08Z|github-repository-search|da1359626d966c97167570815cbadda4c37015a9|2026-12-27
+1606|gaia-harness|Gaia Harness|https://github.com/renonreis/gaia-harness|2026-12-26T20:17:13Z|github-repository-search|d7c47aa2c8de051ed8fcb7ea4e68303a7a42e977|2026-12-27
