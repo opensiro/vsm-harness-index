@@ -4,8 +4,11 @@ import json
 import sys
 import tempfile
 import unittest
+from http.client import IncompleteRead, RemoteDisconnected
+from io import BytesIO
 from pathlib import Path
-from unittest.mock import patch
+from unittest.mock import call, patch
+from urllib.error import HTTPError
 
 SCRIPT = Path(__file__).resolve().parents[1] / "scripts/github_stars.py"
 spec = importlib.util.spec_from_file_location("github_stars", SCRIPT)
@@ -25,6 +28,42 @@ def fixture(stars):
 
 
 class GitHubStarsTests(unittest.TestCase):
+    def test_disconnect_before_headers_retries_the_same_repository(self):
+        replies = [RemoteDisconnected(), BytesIO(b'{"stargazers_count": 8}')]
+        with patch.object(mod.urllib.request, "urlopen", side_effect=replies) as get, \
+                patch.object(mod.time, "sleep") as sleep:
+            self.assertEqual(mod.request_stars("x/a", "token"), (8, "ok"))
+        self.assertEqual([c.args[0].full_url for c in get.call_args_list],
+                         ["https://api.github.com/repos/x/a"] * 2)
+        sleep.assert_called_once_with(1)
+
+    def test_partial_body_is_discarded_before_retry(self):
+        truncated = BytesIO()
+        with patch.object(truncated, "read", side_effect=IncompleteRead(b'"stargazerCount":9')), \
+                patch.object(mod.urllib.request, "urlopen",
+                             side_effect=[truncated, BytesIO(b'"stargazerCount":0')]), \
+                patch.object(mod.time, "sleep") as sleep:
+            self.assertEqual(mod.request_stars("x/a", None), (0, "ok"))
+        self.assertTrue(truncated.closed)
+        sleep.assert_called_once_with(1)
+
+    def test_repeated_disconnect_stops_after_four_attempts(self):
+        with patch.object(mod.urllib.request, "urlopen", side_effect=RemoteDisconnected) as get, \
+                patch.object(mod.time, "sleep") as sleep:
+            with self.assertRaisesRegex(RuntimeError, "after retries for x/a") as failure:
+                mod.request_stars("x/a", "token")
+        self.assertIsInstance(failure.exception.__cause__, RemoteDisconnected)
+        self.assertEqual(get.call_count, 4)
+        self.assertEqual(sleep.call_args_list, [call(1), call(2), call(4)])
+
+    def test_404_stays_missing_without_retry(self):
+        missing = HTTPError("https://github.com/x/a", 404, "missing", {}, None)
+        with patch.object(mod.urllib.request, "urlopen", side_effect=missing) as get, \
+                patch.object(mod.time, "sleep") as sleep:
+            self.assertEqual(mod.request_stars("x/a", None), (None, "not_found"))
+        get.assert_called_once()
+        sleep.assert_not_called()
+
     def test_bins_cover_all_boundaries_without_overlap(self):
         data = fixture([0, 1, 4, 5, 9, 10, 24, 25, 49, 50, 99, 100,
                         249, 250, 499, 500, 999, 1000, 2499, 2500,
