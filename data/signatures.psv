@@ -1506,3 +1506,4 @@ catalog_position|harness_id|signature
 1606|gaia-harness|A single-task Rust harness records a model-written contract and returns clean-worktree check failures to its coder, while the operator controls paused decisions, cancellation and final merge.
 1607|ops-agent-harness-arnozeng|Cloudflare Durable Object drives a D1-persisted model-selected operations loop with task-local service and knowledge tools and a human-gated incident write
 1608|deep-agents-research|Document-scoped Deep Agents graph chooses retrieval and submission tools and feeds deterministic quote and schema rejection back into bounded model retries
+1611|agent-harness-umuo|Python streaming model and typed tool feedback loop with an explicitly composed shared provider cooldown that delays sibling Agent dispatch after rate limiting
