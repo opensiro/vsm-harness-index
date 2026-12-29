@@ -1507,3 +1507,4 @@ catalog_position|harness_id|signature
 1607|ops-agent-harness-arnozeng|Cloudflare Durable Object drives a D1-persisted model-selected operations loop with task-local service and knowledge tools and a human-gated incident write
 1608|deep-agents-research|Document-scoped Deep Agents graph chooses retrieval and submission tools and feeds deterministic quote and schema rejection back into bounded model retries
 1611|agent-harness-umuo|Python streaming model and typed tool feedback loop with an explicitly composed shared provider cooldown that delays sibling Agent dispatch after rate limiting
+1612|laptop-detective|Windows diagnostic CLI gives Gemini sequential host observations and persists evidence reports while retaining operator approval for workspace writes
