@@ -724,6 +724,7 @@ Harness names link to canonical Index assessments; **source** links open the ups
 | 5 | <a id="swarms"></a>[Swarms](assessments/sw/swarms.md) ([source](https://github.com/kyegomez/swarms)) | 2023-Q2 | 2/6 | 1/5 | 1 | 0 | 3 | `A C A ? ? ?` |
 | 5 | <a id="camel-workforce"></a>[CAMEL Workforce](assessments/ca/camel-workforce.md) ([source](https://github.com/camel-ai/camel)) | 2023-Q1 | 2/6 | 1/5 | 1 | 0 | 0 | `A C A — — —` |
 | 5 | <a id="go-micro"></a>[Go Micro](assessments/go/go-micro.md) ([source](https://github.com/micro/go-micro)) | 2015-Q1 | 2/6 | 1/5 | 1 | 1 | 0 | `A — — C A(P) —` |
+| 6 | <a id="agent-harness-poc-aniruddhakate17"></a>[Agent Harness POC (aniruddhakate17)](assessments/ag/agent-harness-poc-aniruddhakate17.md) ([source](https://github.com/aniruddhakate17/Agent_Harness)) | 2026-Q4 | 1/6 | 0/5 | 1 | 1 | 0 | `A — P C — —` |
 | 6 | <a id="laptop-detective"></a>[Laptop Detective](assessments/la/laptop-detective.md) ([source](https://github.com/ajlalm/agent-harness)) | 2026-Q4 | 1/6 | 0/5 | 0 | 0 | 0 | `A — — — — —` |
 | 6 | <a id="deep-agents-research"></a>[Deep Agents Research](assessments/de/deep-agents-research.md) ([source](https://github.com/sunnymurali/Deep_agents_Harness)) | 2026-Q4 | 1/6 | 0/5 | 0 | 0 | 0 | `A — — — — —` |
 | 6 | <a id="coding-agent-harness-ismailcelik"></a>[Coding Agent Harness (ismailcelik)](assessments/co/coding-agent-harness-ismailcelik.md) ([source](https://github.com/ismailcelik-tr/coding-agent-harness)) | 2026-Q4 | 1/6 | 0/5 | 0 | 0 | 0 | `A — — — — —` |
