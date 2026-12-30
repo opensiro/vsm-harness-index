@@ -1512,3 +1512,4 @@ catalog_position|harness_id|signature
 1614|agent-harness-poc-aniruddhakate17|Synthetic support harness combines model-owned actions with operator-controlled batch release and cross-store reconciliation of reported refunds
 1616|agent-sdk-harness-hairglasses|Claude SDK planner and isolated item workers close scoped artifact actions with fresh read-only diff audit and fail-closed verdict feedback
 1617|agent-harness-demo-codezzzsleep|MiniMax-compatible terminal loop commits tool-call effects and conversation results to a persistent session before compacting context for the next turn
+1618|questbunny-research-harness|Single-query model-directed public-web research follows recorded leads and separately classifies raw-quote support from the exact returned pages and excerpts
