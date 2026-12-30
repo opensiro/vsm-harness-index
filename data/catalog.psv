@@ -1615,3 +1615,4 @@ catalog_position|harness_id|project_name|repository|repository_created_at|source
 1614|agent-harness-poc-aniruddhakate17|Agent Harness POC (aniruddhakate17)|https://github.com/aniruddhakate17/Agent_Harness|2026-12-29T10:39:00Z|github-repository-search|e16eb514b5488186f437b0c99909a027cb74dfd5|2026-12-29
 1615|agent27|Agent27|https://github.com/viejo27/agent27|2026-12-29T03:08:21Z|github-repository-search|71d03731fe725e3c3c5f63ae496562df73804b50|2026-12-29
 1616|agent-sdk-harness-hairglasses|Agent SDK Harness (hairglasses)|https://github.com/hairglasses-oss/agent-sdk-harness|2026-12-27T03:18:33Z|github-repository-search|109d1711eb28531bccea37c004b8e896c73b49b5|2026-12-29
+1617|agent-harness-demo-codezzzsleep|Agent Harness Demo (codezzzsleep)|https://github.com/codezzzsleep/agent-harness-demo|2026-12-28T14:22:40Z|github-repository-search|f7657105f3dd178cd5ce11b00749f2e8abf16d40|2026-12-30
