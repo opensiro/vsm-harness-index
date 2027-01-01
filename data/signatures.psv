@@ -1517,3 +1517,4 @@ catalog_position|harness_id|signature
 1621|strands-harness-slide-agent|AgentCore slide harness returns renderer checks and page images to a Bedrock model for direct draft revisions before guarded PDF and PowerPoint export
 1622|agent-harness-rick-1-svg|Standalone v1 Ollama script closes a single model-selected file observation batch by feeding results to a final response
 1623|custom-agent-harness-shreyasladhe|Ink coding assistant loops over OpenRouter tool choices with approval-gated workspace effects and persisted conversational feedback
+1624|safe-order-agent-harness|Ollama order triage and separate browser acquisition share a freshness-qualified catalog handoff with operator confirmation and paused-run resumption
