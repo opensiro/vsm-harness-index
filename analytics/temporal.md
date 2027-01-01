@@ -4,8 +4,8 @@ Deterministic descriptive cohorts derived from canonical included assessments an
 
 - **Period meaning:** GitHub repository creation quarter from `data/catalog.psv:repository_created_at`
 - **Quarter convention:** Q1 Jan-Mar, Q2 Apr-Jun, Q3 Jul-Sep, Q4 Oct-Dec
-- **Current year:** 2026 is marked **YTD**
-- **Current quarter:** 2026-Q4 is marked **partial**
+- **Current year:** 2027 is marked **YTD**
+- **Current quarter:** 2027-Q1 is marked **partial**
 
 Repository creation time selects cohorts only. VSM states come from standalone canonical assessments. These projections describe ownership arrangements; they are not product-quality, maturity, or viability rankings.
 
@@ -41,7 +41,7 @@ Strict counts include literal `A` only; `A(P)` remains visible as a distinct sta
 | 2026-Q1 | 193 | 193/193 (100.0%) | 34/193 (17.6%) | 54/193 (28.0%) | 49/193 (25.4%) | 22/193 (11.4%) | 0/193 (0.0%) |
 | 2026-Q2 | 264 | 264/264 (100.0%) | 40/264 (15.2%) | 63/264 (23.9%) | 74/264 (28.0%) | 20/264 (7.6%) | 0/264 (0.0%) |
 | 2026-Q3 | 365 | 365/365 (100.0%) | 72/365 (19.7%) | 58/365 (15.9%) | 109/365 (29.9%) | 31/365 (8.5%) | 5/365 (1.4%) |
-| 2026-Q4 (partial) | 441 | 441/441 (100.0%) | 119/441 (27.0%) | 47/441 (10.7%) | 130/441 (29.5%) | 21/441 (4.8%) | 0/441 (0.0%) |
+| 2026-Q4 | 442 | 442/442 (100.0%) | 119/442 (26.9%) | 47/442 (10.6%) | 130/442 (29.4%) | 21/442 (4.8%) | 0/442 (0.0%) |
 
 ## Quarterly base `A` share
 
@@ -75,7 +75,7 @@ Base ownership follows ranking semantics: `A(P)` collapses to base `A`; `C`, `C(
 | 2026-Q1 | 193 | 193/193 (100.0%) | 34/193 (17.6%) | 75/193 (38.9%) | 49/193 (25.4%) | 29/193 (15.0%) | 1/193 (0.5%) |
 | 2026-Q2 | 264 | 264/264 (100.0%) | 40/264 (15.2%) | 82/264 (31.1%) | 74/264 (28.0%) | 26/264 (9.8%) | 2/264 (0.8%) |
 | 2026-Q3 | 365 | 365/365 (100.0%) | 72/365 (19.7%) | 97/365 (26.6%) | 109/365 (29.9%) | 39/365 (10.7%) | 9/365 (2.5%) |
-| 2026-Q4 (partial) | 441 | 441/441 (100.0%) | 119/441 (27.0%) | 121/441 (27.4%) | 130/441 (29.5%) | 33/441 (7.5%) | 0/441 (0.0%) |
+| 2026-Q4 | 442 | 442/442 (100.0%) | 119/442 (26.9%) | 121/442 (27.4%) | 130/442 (29.4%) | 33/442 (7.5%) | 0/442 (0.0%) |
 
 ## Annual strict `A` share
 
@@ -92,7 +92,7 @@ Base ownership follows ranking semantics: `A(P)` collapses to base `A`; `C`, `C(
 | 2023 | 40 | 40/40 (100.0%) | 5/40 (12.5%) | 7/40 (17.5%) | 4/40 (10.0%) | 1/40 (2.5%) | 0/40 (0.0%) |
 | 2024 | 54 | 54/54 (100.0%) | 4/54 (7.4%) | 10/54 (18.5%) | 4/54 (7.4%) | 4/54 (7.4%) | 0/54 (0.0%) |
 | 2025 | 129 | 129/129 (100.0%) | 23/129 (17.8%) | 27/129 (20.9%) | 27/129 (20.9%) | 10/129 (7.8%) | 0/129 (0.0%) |
-| 2026 (YTD) | 1263 | 1263/1263 (100.0%) | 265/1263 (21.0%) | 222/1263 (17.6%) | 362/1263 (28.7%) | 94/1263 (7.4%) | 5/1263 (0.4%) |
+| 2026 | 1264 | 1264/1264 (100.0%) | 265/1264 (21.0%) | 222/1264 (17.6%) | 362/1264 (28.6%) | 94/1264 (7.4%) | 5/1264 (0.4%) |
 
 ## Annual base `A` share
 
@@ -109,6 +109,6 @@ Base ownership follows ranking semantics: `A(P)` collapses to base `A`; `C`, `C(
 | 2023 | 40 | 40/40 (100.0%) | 5/40 (12.5%) | 7/40 (17.5%) | 4/40 (10.0%) | 2/40 (5.0%) | 0/40 (0.0%) |
 | 2024 | 54 | 54/54 (100.0%) | 4/54 (7.4%) | 11/54 (20.4%) | 4/54 (7.4%) | 6/54 (11.1%) | 0/54 (0.0%) |
 | 2025 | 129 | 129/129 (100.0%) | 23/129 (17.8%) | 34/129 (26.4%) | 27/129 (20.9%) | 16/129 (12.4%) | 1/129 (0.8%) |
-| 2026 (YTD) | 1263 | 1263/1263 (100.0%) | 265/1263 (21.0%) | 375/1263 (29.7%) | 362/1263 (28.7%) | 127/1263 (10.1%) | 12/1263 (1.0%) |
+| 2026 | 1264 | 1264/1264 (100.0%) | 265/1264 (21.0%) | 375/1264 (29.7%) | 362/1264 (28.6%) | 127/1264 (10.0%) | 12/1264 (0.9%) |
 
 The current year and quarter are incomplete observation windows. Compare closed periods directly; treat YTD/partial rows as provisional temporal slices.
