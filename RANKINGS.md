@@ -725,6 +725,7 @@ Harness names link to canonical Index assessments; **source** links open the ups
 | 5 | <a id="swarms"></a>[Swarms](assessments/sw/swarms.md) ([source](https://github.com/kyegomez/swarms)) | 2023-Q2 | 2/6 | 1/5 | 1 | 0 | 3 | `A C A ? ? ?` |
 | 5 | <a id="camel-workforce"></a>[CAMEL Workforce](assessments/ca/camel-workforce.md) ([source](https://github.com/camel-ai/camel)) | 2023-Q1 | 2/6 | 1/5 | 1 | 0 | 0 | `A C A — — —` |
 | 5 | <a id="go-micro"></a>[Go Micro](assessments/go/go-micro.md) ([source](https://github.com/micro/go-micro)) | 2015-Q1 | 2/6 | 1/5 | 1 | 1 | 0 | `A — — C A(P) —` |
+| 6 | <a id="safe-order-agent-harness"></a>[Safe Order Agent Harness](assessments/sa/safe-order-agent-harness.md) ([source](https://github.com/Sohil8639/safe-order-agent-harness)) | 2026-Q4 | 1/6 | 0/5 | 1 | 0 | 0 | `A C — — — —` |
 | 6 | <a id="agent-harness-rick-1-svg"></a>[Agent Harness (Rick-1-svg)](assessments/ag/agent-harness-rick-1-svg.md) ([source](https://github.com/Rick-1-svg/agent-harness)) | 2026-Q4 | 1/6 | 0/5 | 0 | 0 | 0 | `A — — — — —` |
 | 6 | <a id="custom-agent-harness-shreyasladhe"></a>[Custom Agent Harness (ShreyasLadhe)](assessments/cu/custom-agent-harness-shreyasladhe.md) ([source](https://github.com/ShreyasLadhe/custom-agent-harness)) | 2026-Q4 | 1/6 | 0/5 | 0 | 0 | 0 | `A — — — — —` |
 | 6 | <a id="strands-harness-slide-agent"></a>[Strands Harness Slide Agent](assessments/st/strands-harness-slide-agent.md) ([source](https://github.com/yuu551/strands-harness-slide-agent)) | 2026-Q4 | 1/6 | 0/5 | 0 | 0 | 0 | `A — — — — —` |
